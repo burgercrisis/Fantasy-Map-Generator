@@ -149,7 +149,7 @@ export const europeNameBases: NameBase[] = [
     d: "nic-GH",
     m: 0,
     b: "Lashio,Hsipaw,Kyaukme",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Bustocco-Legnanese",
@@ -2249,7 +2249,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Chur,St. Moritz,Samedan",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Sursilvan",
@@ -3309,7 +3309,7 @@ export const europeNameBases: NameBase[] = [
     d: "nic-GH",
     m: 0,
     b: "Goroka,Asaro,UpperAsaro",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Eastern Estonian",
@@ -3619,7 +3619,7 @@ export const europeNameBases: NameBase[] = [
     d: "nic-GH",
     m: 0,
     b: "Port Moresby,Lae,Madang",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Korowai",
@@ -3819,7 +3819,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Saransk,Ruzaevka,Ardatov",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Western Moksha",
@@ -3829,7 +3829,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Saransk,Ruzaevka,Ardatov",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Syktyvkar",
@@ -4139,7 +4139,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Yoshkar-Ola,Cheboksary,Kazan",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Ob-Ugric",
@@ -4999,7 +4999,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Syktyvkar,Ukhta,Vorkuta",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "North Vagilsk",
@@ -5159,7 +5159,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Kiruna,Lulea,Gällivare",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Southeastern Tavastian",
@@ -5469,7 +5469,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Quebec City,Montreal,Sept-Iles",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Jersey Dutch",
@@ -5479,7 +5479,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0.26,
     b: "Saint Helier,St. Brelade,St. Saviour",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Namibian Black German",
@@ -5499,7 +5499,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Mogadishu,Genale,Villabruzi,Mogadiscio",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Vedda",
@@ -5569,7 +5569,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Sarpsborg,Fredrikstad,Halden",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Bozal Spanish",
@@ -5579,7 +5579,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Havana,Santiago de Cuba,Matanzas",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Duvle-Wano Pidgin",
@@ -5589,7 +5589,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Jayapura,Wamena,Timika",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Français Tirailleur",
@@ -5599,7 +5599,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Dakar,Saint-Louis,Thiès",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Italian Eritrean",
@@ -5609,7 +5609,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Asmara,Massawa,Keren",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Mediterranean Lingua Franca",
@@ -5619,7 +5619,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Malta,Tunis,Algiers",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Michif",
@@ -5639,7 +5639,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Hamburg,Bremen,Lubeck",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Mohawk Dutch",
@@ -5649,7 +5649,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Albany,New York,Chicago",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Negerhollands",
@@ -5659,7 +5659,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Charlotte Amalie,St. Thomas,St. John",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Negro Dutch",
@@ -5669,7 +5669,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Paramaribo,Albina,Nieuw Nickerie",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Russenorsk",
@@ -5679,7 +5679,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Murmansk,Arkhangelsk,Norilsk",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Simplified Italian of Libya",
@@ -5689,7 +5689,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Tripoli,Benghazi,Misrata",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Skepi Dutch Creole",
@@ -5699,7 +5699,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Georgetown,New Amsterdam,Linden",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "West Greenlandic Pidgin",
@@ -5709,7 +5709,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Nuuk,Sisimiut,Ilulissat",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Beni Snous dialect",
@@ -5719,7 +5719,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Tlemcen,Oran,Algiers",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Andi",
@@ -5739,7 +5739,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Makhachkala,Grozny,Vladikavkaz",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Botlikh",
@@ -5759,7 +5759,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Nalchik,Vladikavkaz,Grozny",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Mingrelian",
@@ -5769,7 +5769,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Zugdidi,Poti,Batumi",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Rutul",
@@ -5799,7 +5799,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Baku,Ganja,Sumqayit",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tindi",
@@ -5819,7 +5819,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Sochi,Adler,Krasnodar",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Almosan",
@@ -5829,7 +5829,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Montreal,Quebec City,Ottawa",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Cingali",
@@ -5839,7 +5839,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Zurich,Geneva,Basel",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Csángó",
@@ -5859,7 +5859,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Moscow,St. Petersburg,Novosibirsk",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Jåkkåkaska",
@@ -5869,7 +5869,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Jokkmokk,Kiruna,Gällivare",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kainuu",
@@ -5879,7 +5879,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Kajaani,Oulu,Kuopio",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kamassian proper",
@@ -5889,7 +5889,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Krasnoyarsk,Abakan,Minusinsk",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kiknur",
@@ -5909,7 +5909,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Syktyvkar,Ukhta,Vorkuta",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Komi-Zyryan",
@@ -5919,7 +5919,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Syktyvkar,Ukhta,Vorkuta",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kozymodemyan",
@@ -5939,7 +5939,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Petrozavodsk,Kondopoga,Sortavala",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Lipsha",
@@ -5959,7 +5959,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Syktyvkar,Ukhta,Vorkuta",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Ludza",
@@ -5979,7 +5979,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Yaroslavl,Kostroma,Vladimir",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Meshcherian",
@@ -5989,7 +5989,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Ryazan,Vladimir,Moscow",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Muromian",
@@ -5999,7 +5999,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Murom,Nizhny Novgorod,Vladimir",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Northeast Hungary",
@@ -6009,7 +6009,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Debrecen,Miskolc,Nyiregyhaza",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Northeastern coastal Estonian",
@@ -6019,7 +6019,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Tallinn,Narva,Rakvere",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Northern Ludic",
@@ -6029,7 +6029,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Petrozavodsk,Kondopoga,Sortavala",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Northern Veps",
@@ -6039,7 +6039,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Petrozavodsk,Kondopoga,Sortavala",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Ob Mansi",
@@ -6049,7 +6049,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Khanty-Mansiysk,Surgut,Nizhnevartovsk",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Päijänne Tavastia",
@@ -6059,7 +6059,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Lahti,Jyväskylä,Hämeenlinna",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Pite Sami",
@@ -6069,7 +6069,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Arjeplog,Arvidsjaur,Jokkmokk",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Ruija",
@@ -6089,7 +6089,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Riga,Liepaja,Ventspils",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Sea Sami",
@@ -6099,7 +6099,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Tromsø,Alta,Hammerfest",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Sernur-Morkin",
@@ -6119,7 +6119,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Novosibirsk,Omsk,Tomsk",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Siberian Ingrian Finnish",
@@ -6129,7 +6129,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Novosibirsk,Omsk,Tomsk",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Skolt Sami",
@@ -6139,7 +6139,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Inari,Sevettijärvi,Näätämö",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "South Estonian",
@@ -6149,7 +6149,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Tartu,Võru,Valga",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "South Vagilsk",
@@ -6159,7 +6159,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Tobolsk,Tyumen,Surgut",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Southeastern Finnish",
@@ -6169,7 +6169,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Helsinki,Kouvola,Kotka",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Southern Karelian",
@@ -6179,7 +6179,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Petrozavodsk,Kondopoga,Sortavala",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Southern Mansi",
@@ -6189,7 +6189,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Khanty-Mansiysk,Surgut,Nizhnevartovsk",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Southern Tavastian",
@@ -6199,7 +6199,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Hämeenlinna,Tampere,Lahti",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Southern Veps",
@@ -6209,7 +6209,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Petrozavodsk,Kondopoga,Sortavala",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Taygi",
@@ -6229,7 +6229,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Murmansk,Arkhangelsk,Norilsk",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tisza-Körös",
@@ -6239,7 +6239,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Szeged,Debrecen,Bekescsaba",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Torne Valley",
@@ -6249,7 +6249,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Tornio,Haparanda,Lulea",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tuzha",
@@ -6269,7 +6269,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Umeå,Lycksele,Vilhelmina",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Upper Sysola",
@@ -6279,7 +6279,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Syktyvkar,Ukhta,Vorkuta",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Uralic-Yukaghir",
@@ -6289,7 +6289,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Yakutsk,Magadan,Khabarovsk",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Vym",
@@ -6299,7 +6299,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Syktyvkar,Ukhta,Vorkuta",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Western Uusimaa",
@@ -6309,7 +6309,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Helsinki,Espoo,Vantaa",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Western Votic",
@@ -6319,7 +6319,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Tallinn,Narva,Rakvere",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Yaran",
@@ -6359,7 +6359,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Pori,Tampere,Rauma",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Yoshkar-Olin",
@@ -6369,7 +6369,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Yoshkar-Ola,Cheboksary,Kazan",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Zyuzdino",
@@ -6379,7 +6379,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Moscow,Ryazan,Tula",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Anglo-Norman",
@@ -6389,7 +6389,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "London,Paris,Rouen",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Brianzöö",
@@ -6399,7 +6399,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Milan,Monza,Como",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Canzés",
@@ -6409,7 +6409,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Milan,Como,Lecco",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Castilian Spanish",
@@ -6419,7 +6419,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Madrid,Toledo,Segovia",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Castúo",
@@ -6429,7 +6429,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Badajoz,Caceres,Mérida",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Cremunés",
@@ -6439,7 +6439,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Cremona,Mantua,Brescia",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Crișana",
@@ -6449,7 +6449,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Oradea,Arad,Timisoara",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Icelandic",
@@ -6459,7 +6459,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Reykjavik,Akureyri,Isafjordur",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Irish",
@@ -6469,7 +6469,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Dublin,Cork,Galway",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Italo-Australian",
@@ -6479,7 +6479,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Sydney,Melbourne,Adelaide",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Judeo-Aragonese",
@@ -6489,7 +6489,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Zaragoza,Huesca,Teruel",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Lower Sorbian",
@@ -6499,7 +6499,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Cottbus,Leipzig,Dresden",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Maltese Italian",
@@ -6509,7 +6509,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Valletta,Sliema,Mdina",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Moldavian",
@@ -6519,7 +6519,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Chisinau,Balti,Tiraspol",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Molisan",
@@ -6529,7 +6529,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Campobasso,Termoli,Isernia",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Monégasque",
@@ -6539,7 +6539,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Monaco,Monte Carlo,La Condamine",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Moselle Romance",
@@ -6559,7 +6559,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Oviedo,Gijon,Aviles",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Podlachian",
@@ -6569,7 +6569,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Bialystok,Lublin,Brest",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Polabian",
@@ -6579,7 +6579,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Lüneburg,Hamburg,Berlin",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Pomeranian",
@@ -6589,7 +6589,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Gdansk,Szczecin,Koszalin",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Ripuarian (Platt)",
@@ -6599,7 +6599,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Cologne,Düsseldorf,Aachen",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Romani",
@@ -6609,7 +6609,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Skopje,Belgrade,Sofia",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Serbo-Croatian",
@@ -6619,7 +6619,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Belgrade,Zagreb,Sarajevo",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Silesian German",
@@ -6629,7 +6629,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Katowice,Wroclaw,Opole",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Slovincian",
@@ -6649,7 +6649,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Stockholm,Gothenburg,Malmö",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Upper Saxon",
@@ -6659,7 +6659,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Dresden,Leipzig,Chemnitz",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Valdôtain",
@@ -6669,7 +6669,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Aosta,Courmayeur,Saint-Vincent",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Walser German",
@@ -6679,7 +6679,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Brig,Sion,Martigny",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "West Polesian",
@@ -6689,7 +6689,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Brest,Lublin,Bialystok",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Wisconsin Walloon",
@@ -6699,7 +6699,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Madison,Milwaukee,Green Bay",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Wymysorys",
@@ -6709,7 +6709,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Bielsko-Biała,Żywiec,Wadowice",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Yenish",
@@ -6719,7 +6719,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Strasbourg,Colmar,Mulhouse",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Zeelandic",
@@ -6729,7 +6729,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Middelburg,Vlissingen,Goes",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "old-spanish",

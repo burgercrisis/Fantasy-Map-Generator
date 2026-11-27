@@ -9,7 +9,7 @@ export const asiaNameBases: NameBase[] = [
     d: "kstp",
     m: 0,
     b: "Qiongzhong,Baoting,Wuzhishan",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Arabic",
@@ -169,7 +169,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Kuala Lumpur,Ipoh,Penang",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Mah Meri",
@@ -269,7 +269,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Campbell Bay,Car Nicobar",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Katchal Nicobarese",
@@ -279,7 +279,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Katchal,Campbell Bay",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kenaboi",
@@ -289,7 +289,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Alor Gajah,Kampung Ulu Kenaboi",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Minangkabau",
@@ -329,7 +329,7 @@ export const asiaNameBases: NameBase[] = [
     d: "klmnprstbdgjwhcfy",
     m: 0,
     b: "Kuala Lumpur,Ipoh,Penang",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Singaporean Mandarin",
@@ -369,7 +369,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Ternate,Tidore,Sofifi",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Barlavento Creoles",
@@ -479,7 +479,7 @@ export const asiaNameBases: NameBase[] = [
     d: "nic-GH",
     m: 0,
     b: "Yilan,Taipei,Hualien",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Burmish",
@@ -539,7 +539,7 @@ export const asiaNameBases: NameBase[] = [
     d: "nic-GH",
     m: 0,
     b: "Okinoerabu,Naze,Amami",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tokunoshima",
@@ -659,7 +659,7 @@ export const asiaNameBases: NameBase[] = [
     d: "nic-GH",
     m: 0,
     b: "Manama,Muharraq,Riffa",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Bukharian Arabic",
@@ -889,7 +889,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0.85,
     b: "Vingt-Cinq,La Fourche,Ste Rita",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Ahom",
@@ -939,7 +939,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Port Blair,Mayabunder,Diglipur",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Akhvakh",
@@ -989,7 +989,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Maaloula,Jubb'adin,Bakhah",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Iranian Persian",
@@ -1119,7 +1119,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Okhaldhunga,Ramechhap,Dolakha",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Thulung",
@@ -1209,7 +1209,7 @@ export const asiaNameBases: NameBase[] = [
     d: "nic-GH",
     m: 0,
     b: "Guiyang,Anshun,Zunyi",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tai Dam",
@@ -1219,7 +1219,7 @@ export const asiaNameBases: NameBase[] = [
     d: "nic-GH",
     m: 0,
     b: "Son La,Dien Bien,Lai Chau",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tai Ya",
@@ -1229,7 +1229,7 @@ export const asiaNameBases: NameBase[] = [
     d: "nic-GH",
     m: 0,
     b: "Funing,Guangnan,Wenshan",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Taishanese",
@@ -1249,7 +1249,7 @@ export const asiaNameBases: NameBase[] = [
     d: "nic-GH",
     m: 0,
     b: "Tongren,Rebgong,Hezuo",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Amdo Tibetan",
@@ -1349,7 +1349,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 2,
     b: "Hailar,Qiqihar,Zhalantun",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Oirat",
@@ -1369,7 +1369,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Ejina,Xinjiang,Alxa",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Hindko, Northern",
@@ -1429,7 +1429,7 @@ export const asiaNameBases: NameBase[] = [
     d: "Hu (also Kongge / Kun'ge / Kon Keu) is a language of the Angkuic branch of Austroasiatic (Palaungic), spoken in Yunnan (China) and adjacent northern Myanmar (Shan State).",
     m: 0,
     b: "Na Huipa,Na Ban,Man Bang Tang",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "U (Pouma)",
@@ -1479,7 +1479,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Huangyandong,Malindong,Dazhendong",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Baekje Korean",
@@ -1549,7 +1549,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Na Khê,Bạch Đích,Fanpo",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Chadong",
@@ -1569,7 +1569,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Baise,Hechi,Guilin",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Nuoxi Naxi Yao",
@@ -1579,7 +1579,7 @@ export const asiaNameBases: NameBase[] = [
     d: "nic-GH",
     m: 0,
     b: "Guiyang,Anshun,Zunyi",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Baima",
@@ -1589,7 +1589,7 @@ export const asiaNameBases: NameBase[] = [
     d: "nic-GH",
     m: 0,
     b: "Chengdu,Lhasa,Kangding",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Baisha Hlai",
@@ -1679,7 +1679,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Hulunbuir,Manzhouli,Zhalantun",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Bargut Buryat",
@@ -1689,7 +1689,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Hulunbuir,Manzhouli,Zhalantun",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Barwar",
@@ -1709,7 +1709,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Bijil,Barzan,Shahe,Nerim",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Bathari",
@@ -1719,7 +1719,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Sharbithat,Shwaymiya,Liqbi,Sawqara",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Bats",
@@ -1759,7 +1759,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Quetta,Karachi,Turbat",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Badeshi",
@@ -1769,7 +1769,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Swat,Dir,Shangla,Alai",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tuvan",
@@ -1779,7 +1779,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Kyzyl,Abakan,Krasnoyarsk",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Ili Turki",
@@ -1799,7 +1799,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Qiqihar,Harbin,Heihe",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Salar",
@@ -1859,7 +1859,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Vientiane,Luang Prabang,Udon Thani",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tai Muong Vat",
@@ -1889,7 +1889,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Mường Khương,Tung Chung Phố,Nậm Chảy",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Thai Song",
@@ -1899,7 +1899,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Bangkok,Chiang Mai,Nakhon Ratchasima",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "min-zhuang",
@@ -1939,7 +1939,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Shiyajiao,Baini,Fangluocheng,Panzhihua",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Balochi, Makrani",
@@ -1979,7 +1979,7 @@ export const asiaNameBases: NameBase[] = [
     d: "Kuki-Chin (Sino-Tibetan) language primarily spoken in Bangladesh (Chittagong Hill Tracts) and adjacent Northeast India (Mizoram) and Myanmar; settlements called 'Bawmram' (Wikipedia: Bawm_language).",
     m: 0,
     b: "Chittagong,Rangamati,Bandarban",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Bola",
@@ -1999,7 +1999,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Xiapianma,Gangfang,Gulang,Piansihe",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Langsu",
@@ -2019,7 +2019,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Gonglin,Manggang",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Zaiwa",
@@ -2049,7 +2049,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Dali,Kunming,Lijiang",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Heqing Bai lect",
@@ -2079,7 +2079,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Kunming,Chengdu,Guiyang",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Gyalrong",
@@ -2149,7 +2149,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Baise,Hechi,Guilin",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Blang",
@@ -2159,7 +2159,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Menghai,Jinghong,Mengla",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Bhili",
@@ -2179,7 +2179,7 @@ export const asiaNameBases: NameBase[] = [
     d: "nic-GH",
     m: 0,
     b: "Bhopal,Indore,Jabalpur",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Biao Kam-Sui",
@@ -2259,7 +2259,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Shalimu,Zongzila,Xiangdao,Kangyang",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Bonan Manegacha",
@@ -2279,7 +2279,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Heitu,Daode,Budai,Buqu",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Bishnupriya Manipuri",
@@ -2349,7 +2349,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Batera Pain,Batera Bala",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Buginese",
@@ -2389,7 +2389,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Kannur,Kozhikode,Thalassery",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Chakma",
@@ -2409,7 +2409,7 @@ export const asiaNameBases: NameBase[] = [
     d: "nic-GH",
     m: 0,
     b: "Fuzhou,Nanping,Sanming",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Central Tai",
@@ -2429,7 +2429,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Falam,Hakha,Chin",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Khaling",
@@ -2449,7 +2449,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Pipaltar,Bokhapu",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Hinuq",
@@ -2459,7 +2459,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Genukh,Tsunta,Novomonastyrskoye",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kachi Koli",
@@ -2529,7 +2529,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 13,
     b: "Zamboanga,Cavite,Manila",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Chechen",
@@ -2619,7 +2619,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Yanbian,Changchun,Jilin",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Chittagonian",
@@ -2799,7 +2799,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Rakhine,Sittwe,Mrauk U",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Cua",
@@ -2819,7 +2819,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Nadou,Yue,Fuma",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Dadanitic",
@@ -2839,7 +2839,7 @@ export const asiaNameBases: NameBase[] = [
     d: "nic-GH",
     m: 0,
     b: "Nanning,Baise,Guilin",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Damu",
@@ -2849,7 +2849,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Lhasa,Shigatse,Nyingchi",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Dao",
@@ -2899,7 +2899,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Tirodi,Satitola,Amgaon,Chakayeti",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Irula",
@@ -2909,7 +2909,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Ooty,Coonoor,Nilgiris",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Jeseri",
@@ -2979,7 +2979,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Raipur,Bilaspur,Durg",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kodava",
@@ -3039,7 +3039,7 @@ export const asiaNameBases: NameBase[] = [
     d: "nic-GH",
     m: 0,
     b: "Nager,Hunza,Mominabad",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Dameli",
@@ -3059,7 +3059,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Hohhot,Baotou,Ordos",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Dolpo",
@@ -3089,7 +3089,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Sanamxai",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Duruwa",
@@ -3109,7 +3109,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Seoul,Pyongyang,Busan",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "East Bodish",
@@ -3129,7 +3129,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Kon Tum,Pleiku,Dak To",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Dzao Min",
@@ -3149,7 +3149,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Fuzhou,Nanping,Sanming",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Eastern Yugur",
@@ -3199,7 +3199,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Yakutsk,Magadan,Khabarovsk",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Dogri",
@@ -3229,7 +3229,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Linxia,Hezuo,Lanzhou",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tsez",
@@ -3259,7 +3259,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Seoul,Pyongyang,Busan",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Garo",
@@ -3289,7 +3289,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Godoberi,Zibirkhali",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Gejia",
@@ -3309,7 +3309,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Guiyang,Anshun,Zunyi",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Hezhang Buyi",
@@ -3369,7 +3369,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Kathmandu,Pokhara,Biratnagar",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Northern Ghale",
@@ -3399,7 +3399,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Kaili,Taijiang,Leishan",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Hunzib",
@@ -3439,7 +3439,7 @@ export const asiaNameBases: NameBase[] = [
     d: "nic-GH",
     m: 0,
     b: "Rajasthan,Jodhpur,Bikaner",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Gurung",
@@ -3469,7 +3469,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Seoul,Incheon,Suwon",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Hani",
@@ -3499,7 +3499,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Sukajor,Mudajor,Manedihi",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Hazara (Hazaragi)",
@@ -3509,7 +3509,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Quetta,Hazara,Kabul",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Ilocano native-speakers subset",
@@ -3519,7 +3519,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Manila,Baguio,Vigan",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Antillean Creole",
@@ -3549,7 +3549,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Guilin,Liuzhou,Hechi",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Taman",
@@ -3559,7 +3559,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Jakarta,Bandung,Surabaya",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kolami",
@@ -3589,7 +3589,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Kota,Bundi,Baran",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kudiya",
@@ -3679,7 +3679,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Sekong,Lamam,Attapeu",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Jirel",
@@ -3899,7 +3899,7 @@ export const asiaNameBases: NameBase[] = [
     d: "Nadou is a Hlai language spoken by ~4,000 people in two villages (Nàdòu in Xīnlóng Town, Yuè in Bāsuǒ Town) in Dongfang, Hainan, China.",
     m: 0,
     b: "Nadou,Yue,Xinlong,Basuoxiang",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Mising",
@@ -3919,7 +3919,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Bhuj,Anjar,Mandvi",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Dura Tandrange",
@@ -3939,7 +3939,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Qinglong,Zhenning,Puding,Wangmo",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Gongduk",
@@ -4019,7 +4019,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Shillong,Cherrapunji,Tura",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Pnar",
@@ -4179,7 +4179,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Petropavlovsk-Kamchatsky,Nikolskoye,Preobrazhenskoye",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Lakkia-Kam-Sui",
@@ -4209,7 +4209,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Baise,Hechi,Guilin",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Koho",
@@ -4219,7 +4219,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Da Lat,Bao Loc,Di Linh",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Konda",
@@ -4259,7 +4259,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Korlai,Corlaim,Upper Korlai,varcha bhag",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Koya",
@@ -4299,7 +4299,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Malacca,Singapore,Kuala Lumpur",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kumyk",
@@ -4439,7 +4439,7 @@ export const asiaNameBases: NameBase[] = [
     d: "Kayort (Kewat) is a Bengali-Assamese language spoken in the Terai and adjacent lowlands of southern Nepal with ~22,000 speakers. Considered endangered.",
     m: 0,
     b: "Kunming,Chengdu,Guiyang",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kelabit",
@@ -4449,7 +4449,7 @@ export const asiaNameBases: NameBase[] = [
     d: "Kelabit is an Austronesian language spoken in the Kelabit Highlands of Sarawak, Malaysia (and adjacent North Kalimantan, Indonesia) with ~1,500 speakers. One of the most remote languages of Borneo.",
     m: 0,
     b: "Miri,Bario,Long Seridan",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Laven",
@@ -4459,7 +4459,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Sekong,Lamam,Attapeu",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Lavi",
@@ -4469,7 +4469,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Sekong,Lamam,Attapeu",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Laz",
@@ -4499,7 +4499,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Leh,Kargil,Srinagar",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Lepcha",
@@ -4569,7 +4569,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Ilam,Dhankuta,Taplejung",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Yerukala",
@@ -4599,7 +4599,7 @@ export const asiaNameBases: NameBase[] = [
     d: "nic-GH",
     m: 0,
     b: "Imphal,Churachandpur,Ukhrul",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Karenic",
@@ -4679,7 +4679,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Kangding,Yaan,Ganzi",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Naic",
@@ -4719,7 +4719,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Itanagar,Tawang,Ziro",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Gan",
@@ -4769,7 +4769,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Taiyuan,Shanxi,Changzhi",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Hui",
@@ -4869,7 +4869,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Kichang,Koro-Aka,Aka",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Idu-Taraon",
@@ -4879,7 +4879,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Roing,Anini,Dibang Valley",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Zeme",
@@ -4889,7 +4889,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Imphal,Churachandpur,Ukhrul",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Konyak",
@@ -4989,7 +4989,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Arunachal,Itanagar,Ziro",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kathu",
@@ -4999,7 +4999,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Surat Thani,Krabi,Phuket",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Cai-Long",
@@ -5009,7 +5009,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Cao Bang,Lang Son,Thai Nguyen",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Lolo-Burmese",
@@ -5039,7 +5039,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Dhangadhi,Kailali,Kanchanpur",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Lhokpu",
@@ -5059,7 +5059,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Salalah,Al Ghaydah,Socotra",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Georgian",
@@ -5339,7 +5339,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Mumbai,Pune,Nagpur",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Gujarati",
@@ -5599,7 +5599,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Tokyo,Yokohama,Osaka",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Korean Bamboo English",
@@ -5669,7 +5669,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Nainital,Almora,Dehradun",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Miao",
@@ -5759,7 +5759,7 @@ export const asiaNameBases: NameBase[] = [
     d: "Lotha Naga is a Sino-Tibetan language spoken in Wokha District, Nagaland, India, with ~180,000 speakers across 114+ villages.",
     m: 0,
     b: "Wokha,Kohima,Dimapur",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kyrgyz",
@@ -5969,7 +5969,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Baghdad,Basra,Mosul",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Jin Chinese",
@@ -6039,7 +6039,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Halifax,Sydney,Moncton",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Korean",
@@ -6079,7 +6079,7 @@ export const asiaNameBases: NameBase[] = [
     d: "Ai Cham is a Kam-Sui language spoken in Guizhou, China.",
     m: 0,
     b: "Diwo,Boyao,Libo,Gengfang",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Manchu",
@@ -6279,7 +6279,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Sapporo,Asahikawa,Hakodate",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Hyolmo (Yolmo)",
@@ -6309,7 +6309,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Jodhpur",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Jeh",
@@ -6319,7 +6319,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Kon Tum,Quang Nam,Sa Thay,Attapu",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Jizhao",
@@ -6339,7 +6339,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Umerkot,Mirpurkhas,Badin",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Jru'",
@@ -6359,7 +6359,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Kon Tum,Pleiku,Dak To",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kalkoti",
@@ -6369,7 +6369,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Kalkot",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kam Dong",
@@ -6399,7 +6399,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Kon Tum,Pleiku,Dak To",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Katu",
@@ -6409,7 +6409,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Sekong,Lamam,Attapeu",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kayong",
@@ -6419,7 +6419,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Sa Thay,Kon Plong,Kon Tum",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kewarat",
@@ -6439,7 +6439,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Tongliao,Horqin,Hure",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kurumba",
@@ -6449,7 +6449,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Ooty,Wayanad,Gudalur,Coorg",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Lasi",
@@ -6519,7 +6519,7 @@ export const asiaNameBases: NameBase[] = [
     d: "Malasar is a Dravidian language spoken in Kerala/Tamil Nadu, India.",
     m: 0,
     b: "Palakkad,Coimbatore,Thrissur,Ernakulam",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Malpande",
@@ -6529,7 +6529,7 @@ export const asiaNameBases: NameBase[] = [
     d: "Malpande is a dialect of Malasar spoken in Kerala/Tamil Nadu, India.",
     m: 0,
     b: "Palakkad,Coimbatore,Thrissur,Ernakulam",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Malvi",
@@ -6619,7 +6619,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Ooty,Coonoor,Nilgiris",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Mundari",
@@ -6659,7 +6659,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Munnar,Idukki,Thekkady",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Myang Zhuang",
@@ -6679,7 +6679,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Ternate,Tidore,Sofifi",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Northern Khalkha",
@@ -6809,7 +6809,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Mersa Matruh,Alexandria,Siwa",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Yemeni Arabic",
@@ -6859,7 +6859,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Fribourg",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Macanese Patois",
@@ -6879,7 +6879,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Kohima,Dimapur,Wokha",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Nefamese",
@@ -6889,7 +6889,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Itanagar,Ziro,Pasighat",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Oorlams Creole",
@@ -6899,7 +6899,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Windhoek,Swakopmund,Walvis Bay",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Qoqmoncaq",
@@ -6909,7 +6909,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Qinggil,Fuyun,Altay",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Roquetas Pidgin Spanish",
@@ -6919,7 +6919,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "RoquetasDeMar,Almeria",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Taimyr Pidgin Russian",
@@ -6929,7 +6929,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Norilsk,Dudinka,Turukhansk",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tinglish",
@@ -6959,7 +6959,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Balungada,Baulang,AirPanas,AlorArchipelago",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Nuaulu",
@@ -6969,7 +6969,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Ambon,Masohi,Namlea",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Angami Pochuri",
@@ -6999,7 +6999,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Guwahati,Shillong,Tura",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Dali Bai",
@@ -7019,7 +7019,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Tezu,Roing,Anini",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Heqing Bai dialect",
@@ -7059,7 +7059,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Jinghong,Mengla,Menghai",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Longjia Luren",
@@ -7249,7 +7249,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Chengdu,Yaan,Kangding",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Thadou",
@@ -7259,7 +7259,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Imphal,Churachandpur,Ukhrul",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Xiangnan Tuhua",
@@ -7269,7 +7269,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Hengyang,Chenzhou,Shaoyang",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Yitdut Bai",
@@ -7429,7 +7429,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Yangon,Mawlamyine,Bago",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Rakhine",
@@ -7479,7 +7479,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Luang Prabang,Vientiane,Udon Thani",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Turoyo",
@@ -7489,7 +7489,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Mardin,Midyat,Qamishli",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Western Hilali dialects",
@@ -7499,7 +7499,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Sanandaj,Kermanshah,Hamedan",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Western Middle Aramaic",
@@ -7509,7 +7509,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Damascus,Aleppo,Homs",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Western pre-Hilali dialects",
@@ -7519,7 +7519,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Sanandaj,Kermanshah,Hamedan",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Zabidi dialect",
@@ -7529,7 +7529,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Sanaa,Aden,Taiz",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "ˀAzd dialect",
@@ -7539,7 +7539,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Muscat,Sanaa,Riyadh",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Andaman Creole Hindi",
@@ -7549,7 +7549,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Port Blair,Mayabunder,Diglipur",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Cypriot Maronite-Arabic",
@@ -7559,7 +7559,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Nicosia,Limassol,Paphos",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Haflong Hindi",
@@ -7569,7 +7569,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Haflong,Silchar,Guwahati",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Madras Bashai",
@@ -7589,7 +7589,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Jishou,Fenghuang,Huaihua,Zhangjiajie",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kalamian",
@@ -7599,7 +7599,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Coron,El Nido,Puerto Princesa",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Madurese macro entry",
@@ -7609,7 +7609,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Sumenep,Pamekasan,Sampang,Bangkalan",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Makalero",
@@ -7619,7 +7619,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Iliomar,Lospalos,Fuiloro,Samalama",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Makasae",
@@ -7629,7 +7629,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Dili,Baucau,Lospalos",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Makassar",
@@ -7639,7 +7639,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Makassar,Parepare,Bulukumba",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Mian",
@@ -7649,7 +7649,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Yapsiei,Timeilmin,Temsakmin",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Moikodi",
@@ -7659,7 +7659,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Port Moresby,Lae,Madang",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Momina",
@@ -7669,7 +7669,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Kangding,Yaan,Ganzi",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Nakai",
@@ -7679,7 +7679,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Highland Papua,Awimbom village",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Narom",
@@ -7689,7 +7689,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Bakong,Dali',Miri'",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Nduga",
@@ -7699,7 +7699,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Wamena,Jayapura,Timika",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Chagossian Creole",
@@ -7709,7 +7709,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Diego Garcia,Port Louis",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Rodriguan Creole",
@@ -7729,7 +7729,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Copan,Quirigua,Seibal",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Cappadocian Greek",
@@ -7739,7 +7739,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Kayseri,Nevsehir,Urgup",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Hawaiian Pidgin English",
@@ -7749,7 +7749,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Honolulu,Hilo,Kailua",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Micronesian Pidgin English",
@@ -7759,7 +7759,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Palikir,Chuuk,Pohnpei",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Nootka Jargon",
@@ -7769,7 +7769,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Victoria,Vancouver,Nanaimo",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Papua New Guinea Pidgin",
@@ -7779,7 +7779,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Port Moresby,Lae,Madang",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Awadhi",
@@ -7799,7 +7799,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Arkhangelsk,Solombala,Severodvinsk",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Banda Malay",
@@ -7809,7 +7809,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Ambon,Masohi,Namlea",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Be-Jizhao",
@@ -7819,7 +7819,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Baise,Hechi,Guilin",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Betawi",
@@ -7839,7 +7839,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Kaohsiung,Tainan,Pingtung",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Biao Kam Sui",
@@ -7849,7 +7849,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Hechi,Baise,Guilin,Liuzhou",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Classical Tibetan",
@@ -7859,7 +7859,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Lhasa,Shigatse,Nyingchi",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Daman",
@@ -7879,7 +7879,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Murun,Khovsgol,Darlhad,Darkhad",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Ha Em",
@@ -7909,7 +7909,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Quetta,Hazara,Kabul",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Ho (Munda)",
@@ -7919,7 +7919,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Ranchi,Jamshedpur,Dhanbad",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Hokchiu",
@@ -7939,7 +7939,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Oksibil,Batom",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kadar",
@@ -7959,7 +7959,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Sakon Nakhon,Nakhon Phanom",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kam Sui",
@@ -7969,7 +7969,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Hechi,Baise,Guilin,Liuzhou",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Katua",
@@ -7979,7 +7979,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Mang Buk,Kon Tum",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Khalkha Mongolian",
@@ -7989,7 +7989,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Ulaanbaatar,Darkhan,Erdenet",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Khorchin Mongol",
@@ -7999,7 +7999,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Tongliao,Horqin,Hure,Holingol",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Khorchin Mongol alias",
@@ -8009,7 +8009,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Tongliao,Horqin,Hure,Holingol",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Lakkia Kam Sui",
@@ -8019,7 +8019,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Guilin,Liuzhou,Hechi",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Lao-Phutai",
@@ -8029,7 +8029,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Vientiane,Thakhek,Savannakhet,Pakse",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Larantuka Malay",
@@ -8039,7 +8039,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Larantuka,Maumere,Ende",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Lhowa (Lhopa)",
@@ -8049,7 +8049,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Thimphu,Paro,Punakha",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Majhi",
@@ -8069,7 +8069,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Hechi,Baise,Guilin,Liuzhou",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Mala Malasar",
@@ -8079,7 +8079,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Palakkad,Coimbatore,Thrissur",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Malapandaram",
@@ -8089,7 +8089,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Pathanamthitta,Kollam,Thiruvananthapuram",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Maumere Malay",
@@ -8099,7 +8099,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Maumere,Larantuka,Ende",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Megam",
@@ -8119,7 +8119,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Alwar,Bharatpur,Dausa",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Yipma",
@@ -8129,7 +8129,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Wauko,Ande,Mala,Marawaka",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Mnong",
@@ -8159,7 +8159,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Wokha,Kohima,Dimapur",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Nagpuri",
@@ -8179,7 +8179,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Paramaribo,Albina,Nieuw Nickerie",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Northern Thai",
@@ -8189,7 +8189,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Chiang Mai,Chiang Rai,Lampang",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Nyah Kur",
@@ -8199,7 +8199,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Nakhon Ratchasima,Phetchabun,Lopburi",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Nyaheun",
@@ -8219,7 +8219,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Urumqi,Yining,Kashgar,Hotan",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Pahari (Sino-Tibetan)",
@@ -8229,7 +8229,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Shimla,Dharamshala,Kullu",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Pangasinan",
@@ -8269,7 +8269,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Sakon Nakhon,Nakhon Phanom,Mukdahan",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Qifu",
@@ -8299,7 +8299,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Kanchanpur,Kailali",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Raute",
@@ -8309,7 +8309,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Dhangadhi,Kailali,Kanchanpur",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Ravula",
@@ -8359,7 +8359,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Yuzhno-Sakhalinsk,Kholmsk,Korsakov",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Samre",
@@ -8389,7 +8389,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Xinjiang,Ürümqi,Kashgar",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Savi",
@@ -8399,7 +8399,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Sekong,Lamam",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Sedang",
@@ -8419,7 +8419,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Solukhumbu,Namche Bazaar,Lukla",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Shina",
@@ -8449,7 +8449,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Hohhot,Baotou,Ordos",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Shirwi",
@@ -8479,7 +8479,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Hat Yai,Songkhla,Trang",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Southern Tungusic",
@@ -8489,7 +8489,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Khabarovsk,Vladivostok,Komsomolsk",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Sri Lankan Portuguese Creole",
@@ -8499,7 +8499,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Colombo,Galle,Jaffna",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Standard Tibetan",
@@ -8509,7 +8509,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Lhasa,Shigatse,Nyingchi",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Standard Zhuang",
@@ -8519,7 +8519,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Nanning,Guilin,Liuzhou,Baise",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Stieng",
@@ -8549,7 +8549,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Kampong Speu,Phnom Sruoch,Oral,Thpong",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Surgujia",
@@ -8579,7 +8579,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Son La,Dien Bien,Lai Chau",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tai Don",
@@ -8589,7 +8589,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Son La,Lai Chau,Yen Bai",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tai Hang Tong",
@@ -8599,7 +8599,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Phongsaly,Luang Namtha",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tai Khang",
@@ -8609,7 +8609,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Phongsaly,Luang Namtha,Oudomxay",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tai Laing",
@@ -8619,7 +8619,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Myitkyina,Bhamo,Putao",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tai Lue",
@@ -8629,7 +8629,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Jinghong,Mengla,Menghai,Luang Namtha",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tai Nuea",
@@ -8639,7 +8639,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Jinghong,Mengla,Menghai",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tai Pao",
@@ -8649,7 +8649,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Phongsaly,Sam Neua",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tai Song",
@@ -8659,7 +8659,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Nakhon Phanom,Sakon Nakhon,Mukdahan",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tai Thanh",
@@ -8669,7 +8669,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Son La,Thanh Hoa",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tai Yo (Nyaw)",
@@ -8679,7 +8679,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Sakon Nakhon,Nakhon Phanom,Udon Thani",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Takua",
@@ -8699,7 +8699,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Teressa,Katchal,Nancowry,Campbell Bay",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Thai Siamese",
@@ -8709,7 +8709,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Bangkok,Chiang Mai,Nakhon Ratchasima",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Thar",
@@ -8769,7 +8769,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Agartala,Tripura,Unakoti",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tsun-Lao",
@@ -8779,7 +8779,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Vientiane,Luang Prabang,Udon Thani",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Turung",
@@ -8799,7 +8799,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Khabarovsk,Vladivostok,Komsomolsk",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Uilta",
@@ -8819,7 +8819,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Khabarovsk,Vladivostok,Komsomolsk",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Ushojo",
@@ -8839,7 +8839,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Manedihi,Sindhuli",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Vietnamese Central",
@@ -8849,7 +8849,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Hue,Da Nang,Quang Tri",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Vietnamese Hue",
@@ -8859,7 +8859,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Hue,Da Nang,Quang Tri",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Vietnamese Northern",
@@ -8869,7 +8869,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Hanoi,Hai Phong,Nam Dinh",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Vietnamese Southern",
@@ -8879,7 +8879,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Ho Chi Minh City,Can Tho,Vung Tau",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Vietnamese US",
@@ -8889,7 +8889,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Los Angeles,San Jose,Houston",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Vishavan",
@@ -8909,7 +8909,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Bhuj,Anjar,Mandvi",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Wambule",
@@ -8919,7 +8919,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Ramechhap,Dolakha",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Wayanad Chetti",
@@ -8929,7 +8929,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Kalpetta,Sultan Bathery,Mananthavady",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Waziri",
@@ -8949,7 +8949,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Surin,Buri Ram,Sisaket",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Yadgha",
@@ -8959,7 +8959,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Garam Chashma,Drosh,Chitral,Lutkuh",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Yakut",
@@ -8969,7 +8969,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Yakutsk,Magadan,Khabarovsk",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Yang Zhuang",
@@ -8979,7 +8979,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Wenshan,Funing,Guangnan",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Yei Zhuang",
@@ -8989,7 +8989,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Wenshan,Funing,Guangnan",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Zakhchin",
@@ -9009,7 +9009,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Kashgar,Tashkurgan,Yarkand",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Wakhi",
@@ -9019,7 +9019,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Ishkashim,Chitral,Gilgit",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Big Flowery",
@@ -9029,7 +9029,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Bijie,Zhaotong,Weining",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Gangwon Korean",
@@ -9039,7 +9039,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Chuncheon,Wonju,Gangneung",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Gyeonggi / Seoul Korean",
@@ -9049,7 +9049,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Seoul,Incheon,Suwon",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Gyeongsang Korean",
@@ -9059,7 +9059,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Daegu,Busan,Ulsan",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Hamgyŏng Korean",
@@ -9069,7 +9069,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Hamhung,Chongjin,Rason",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Hm Nai",
@@ -9109,7 +9109,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Haeju,Kaesong,Sariwon",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Jeju",
@@ -9129,7 +9129,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Gwangju,Mokpo,Yeosu",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Jiaoliao Mandarin",
@@ -9139,7 +9139,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Qingdao,Yantai,Weihai",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Jilu Mandarin",
@@ -9149,7 +9149,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Shijiazhuang,Baoding,Tangshan",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Mahan Korean",
@@ -9159,7 +9159,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Seoul,Busan,Daegu",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Maojia",
@@ -9189,7 +9189,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Nam Tu Thuong,Van Ban,Lao Cai",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Modern Korean",
@@ -9199,7 +9199,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Seoul,Busan,Daegu",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Munhwaŏ (Standard North Korean)",
@@ -9209,7 +9209,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Pyongyang,Hamhung,Chongjin",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Ná-Meo",
@@ -9229,7 +9229,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Bangkok,Chiang Mai,Nakhon Ratchasima",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "North Korean",
@@ -9239,7 +9239,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Pyongyang,Hamhung,Chongjin",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Numao",
@@ -9249,7 +9249,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Kaili,Taijiang,Leishan",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Pa Na",
@@ -9269,7 +9269,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Seoul,Pyongyang",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Pyojuneo (Standard Korean)",
@@ -9279,7 +9279,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Seoul,Busan,Daegu",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Pyongan Korean",
@@ -9289,7 +9289,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Pyongyang,Hamhung,Chongjin",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Raojia",
@@ -9309,7 +9309,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Lishui,Wenzhou,Jingning",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Silla Korean",
@@ -9319,7 +9319,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Gyeongju,Seoul,Busan",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "South Korean",
@@ -9329,7 +9329,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Seoul,Busan,Daegu",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Southern Min",
@@ -9339,7 +9339,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Xiamen,Quanzhou,Zhangzhou",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Suzhounese",
@@ -9349,7 +9349,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Suzhou,Shanghai,Wuxi",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Taiwanese Mandarin",
@@ -9359,7 +9359,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Taipei,Kaohsiung,Taichung",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Wenzhounese",
@@ -9369,7 +9369,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Wenzhou,Ningbo,Taizhou",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Xixiu",
@@ -9379,7 +9379,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Xixiu,Anshun,Dashanjiao",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Xong",
@@ -9399,7 +9399,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Yangchun,Yangjiang,Jiangmen",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Ye-Maek",
@@ -9409,7 +9409,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Seoul,Pyongyang",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Yeheni",
@@ -9419,7 +9419,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Kaili,Taijiang,Leishan",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Yeongdong Korean",
@@ -9429,7 +9429,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Gangneung,Sokcho,Donghae",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Yeongseo Korean",
@@ -9439,7 +9439,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Chuncheon,Wonju,Gangneung",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Younian",
@@ -9449,7 +9449,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Kaili,Taijiang,Leishan",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Younuo",
@@ -9459,7 +9459,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Jingzhou,Tongdao,Huitong,Hongjiang",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Yukjin Korean",
@@ -9469,7 +9469,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Yanbian,Changchun,Jilin",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Zainichi Korean",
@@ -9479,7 +9479,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Tokyo,Yokohama,Osaka",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "saharan-spanish",
@@ -9499,7 +9499,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Taichung,Tainan,Kaohsiung",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "timor-alor-pantar",
@@ -9589,7 +9589,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Taichung,Tainan,Kaohsiung",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Basay",
@@ -9629,7 +9629,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Dasu,Gujjar Banda,Jalkot,Mahirin",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kurmali",
@@ -9669,7 +9669,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Pagai,Kamikaru,Makri",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Guriaso",
@@ -9679,7 +9679,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Maragin,Wuraboi,Ekas,Mafuara",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Dibiyaso",
@@ -9689,7 +9689,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Bamustu,Makapa,Pikiwa",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Gataʔ (Didey)",
@@ -9719,7 +9719,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Malacca,Ujong Pasir",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "American Indian Pidgin English",
@@ -9729,7 +9729,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Washington,New York,Los Angeles",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Loucheux Jargon",
@@ -9749,7 +9749,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Honolulu,Suva,Port Moresby",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Mi'kmaq",
@@ -9759,7 +9759,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Halifax,Sydney,Moncton",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Budai-Labuan-Taromak Rukai",
@@ -9779,7 +9779,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Maolin,Tona,Kaohsiung,Taiwan",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Mantauran Rukai",
@@ -9789,7 +9789,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Kaohsiung,Tainan,Pingtung",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Marind",
@@ -9799,7 +9799,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Merauke,Kumbe",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Mombum",
@@ -9809,7 +9809,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Merauke,Tanah Miring",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Muyu",
@@ -9819,7 +9819,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Merauke,Jayapura,Timika",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Namiae",
@@ -9829,7 +9829,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Port Moresby,Lae,Madang",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Ngalum",
@@ -9849,7 +9849,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Dekamane,Awna,Gaimo",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Onjob",
@@ -9859,7 +9859,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Koreat,Naukwate",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Pisa",
@@ -9869,7 +9869,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "South Papua,Awyu,Asue Awyu,West Awyu",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Pitkern",
@@ -9879,7 +9879,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Pitcairn Islands,Norfolk Island,Adamstown,Kingston",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Puyuma",
@@ -9889,7 +9889,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Taitung,Hualien,Kaohsiung",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Retta",
@@ -9899,7 +9899,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Pura Island,Ternate Island,Alor archipelago,Retta village",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Rotokas",
@@ -9919,7 +9919,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Kairi,Dumu,Kibiri,Rumuwa",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Sabakor",
@@ -9929,7 +9929,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Buruwai,Madewana",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Shiaxa",
@@ -9939,7 +9939,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Oser,Yenimu,Sjìagha",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Silimo",
@@ -9949,7 +9949,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Wulik,Korop",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Somahai",
@@ -9959,7 +9959,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Rekai,Momuna",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Squliq Atayal",
@@ -9969,7 +9969,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Jianshi,Wufeng",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tainae",
@@ -9979,7 +9979,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Famba,Paiguna,Pio",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tembagla",
@@ -9989,7 +9989,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Miyemu,Tembalo,Bo-Ung",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tobian",
@@ -9999,7 +9999,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Koror,Melekeok,Airai",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tokano",
@@ -10009,7 +10009,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Port Moresby,Lae,Madang",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tsaukambo",
@@ -10019,7 +10019,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Biwage,Tsakwambo,Kotogüt",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Uare",
@@ -10029,7 +10029,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Kwale,Garihe,Garia",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Umanakaina",
@@ -10039,7 +10039,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Gwedena",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Waffa",
@@ -10049,7 +10049,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Port Moresby,Lae,Madang",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Wersing",
@@ -10059,7 +10059,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Dili,Baucau,Lospalos",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Wolani",
@@ -10069,7 +10069,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Enarotali",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Wolio",
@@ -10089,7 +10089,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Merauke,Jayapura,Timika",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Yareba",
@@ -10099,7 +10099,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Port Moresby,Lae,Madang",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Yaweyuha",
@@ -10109,7 +10109,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Okapa,Kainantu",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Pyu",
@@ -10119,7 +10119,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Pyay,Bagan, Mandalay",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Sümi",
@@ -10129,7 +10129,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Zunheboto,Kohima,Dimapur",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tibeto Kanauri",
@@ -10139,7 +10139,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Shimla,Kinnaur,Kullu",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Araona",
@@ -10159,7 +10159,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Sao Luis,Belem,Manaus",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Sirionó",
@@ -10169,7 +10169,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Santa Cruz,Trinidad,San Ignacio",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Bijiang Bai language",
@@ -10189,7 +10189,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Nong'an,Okjeo,Galsa,Xuantu",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Koda",
@@ -10219,7 +10219,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Tokyo,Yokohama,Osaka",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kili",
@@ -10229,7 +10229,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Tongjiang,Jiejinkou",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Ambonese Malay",
@@ -10239,7 +10239,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Ambon,Masohi,Namlea",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Baba Malay",
@@ -10249,7 +10249,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Malacca,Singapore,Kuala Lumpur",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Atayal",
@@ -10259,7 +10259,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Taipei,Hsinchu,Taichung",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Cheke Holo",
@@ -10269,7 +10269,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Honiara,Gizo,Auki",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Isbukun Bunun",
@@ -10289,7 +10289,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Yogyakarta,Surakarta,Semarang",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Northern and Central Bunun",
@@ -10309,7 +10309,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Ontenu village,Kainantu",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Paiwan",
@@ -10319,7 +10319,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Pingtung,Kaohsiung,Taitung",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Rapa Nui",
@@ -10329,7 +10329,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Easter Island,Hanga Roa,Isla de Pascua",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Rukai",
@@ -10339,7 +10339,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Kaohsiung,Pingtung,Taitung",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Saaroa",
@@ -10349,7 +10349,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Taoyuan,Kaochung,Kaohsiung",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Saisiyat",
@@ -10399,7 +10399,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Manki",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tangko",
@@ -10409,7 +10409,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Kawemaot",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Teiwa",
@@ -10419,7 +10419,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Dili,Baucau,Lospalos",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Thao",
@@ -10429,7 +10429,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Ita Thaw,Barawbaw,Shtafari,Taiwan",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tifal",
@@ -10439,7 +10439,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Tifalmin,Urapmin,Atbalmin",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Ts'ole' Atayal",
@@ -10449,7 +10449,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Taipei,Hsinchu,Taichung",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tsou",
@@ -10459,7 +10459,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Chiayi,Alishan,Nantou",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Turaka",
@@ -10469,7 +10469,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Kapotaki",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Uab Meto",
@@ -10479,7 +10479,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Dawan",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Waimoa",
@@ -10489,7 +10489,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Kairui,Midiki,Waima'a,Northeast East Timor",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Walak",
@@ -10499,7 +10499,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Wamena,Kurima,Obia",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Wambon",
@@ -10509,7 +10509,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Merauke,Tanah Miring,Kimaam",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Wano",
@@ -10519,7 +10519,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Wamena,Jayapura,Timika",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Wayan",
@@ -10529,7 +10529,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Merauke,Jayapura,Timika",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Yagwoia",
@@ -10539,7 +10539,7 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Port Moresby,Lae,Madang",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Yekora",
@@ -10569,7 +10569,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Mymensingh,Dhaka,Chittagong",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Northern Itelmen",
@@ -10589,7 +10589,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Serea",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Burushaski",
@@ -10639,6 +10639,6 @@ export const asiaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0.1,
     b: "Alor,Kupang,Maumere",
-    status: "COMPLETE"
+    status: "WAITING"
   }
 ];

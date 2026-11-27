@@ -259,7 +259,7 @@ export const southAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Leticia,Iquitos,Bogota",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Resígaro",
@@ -269,7 +269,7 @@ export const southAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Pucaurquillo,Nuevo Andoas,Pebas",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Trinitario",
@@ -289,7 +289,7 @@ export const southAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Riberalta,Guayaramerín,Reyes",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Miraña",
@@ -319,7 +319,7 @@ export const southAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Salta,Jujuy,Formosa",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tiriyó",
@@ -329,7 +329,7 @@ export const southAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Paramaribo,Albina,Nieuw Nickerie",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Xavante",
@@ -369,7 +369,7 @@ export const southAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Leticia,Iquitos,Bogota",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Cubeo",
@@ -479,7 +479,7 @@ export const southAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Bluefields,Corn Island,Rama",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Chimila",
@@ -489,7 +489,7 @@ export const southAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Santa Marta,Riohacha,Valledupar",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Piaroa",
@@ -629,7 +629,7 @@ export const southAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Panama City,Colon,David",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Ona",
@@ -649,7 +649,7 @@ export const southAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Ushuaia,Punta Arenas,Puerto Williams",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Qawasqar",
@@ -659,7 +659,7 @@ export const southAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Puerto Natales,Punta Arenas,Puerto Williams",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Cabiyari",
@@ -709,7 +709,7 @@ export const southAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Riberalta,Guayaramerín,Trinidad",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Guarani",
@@ -1089,7 +1089,7 @@ export const southAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Paramaribo,Albina,Nieuw Nickerie",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Pidgin Ngarluma",
@@ -1209,7 +1209,7 @@ export const southAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Paramaribo",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Matawai",
@@ -1399,7 +1399,7 @@ export const southAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Salta,Jujuy,Formosa",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tsimané",
@@ -1429,7 +1429,7 @@ export const southAmericaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Leticia,Iquitos,Bogota",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Wiwa",
@@ -1469,7 +1469,7 @@ export const southAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Iquitos,Pucaurquillo,Nuevo Andoas",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kawésqar",
@@ -1479,7 +1479,7 @@ export const southAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "PuertoEdén,PuntaArenas,PuertoNatales",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Southern-Quechua",

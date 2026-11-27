@@ -49,7 +49,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrm",
     m: 0.42,
     b: "Boston,Portland,Providence",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Newfoundland French",
@@ -149,7 +149,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0.32,
     b: "Madawaska,Edmundston,Campbellton",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "American Finnish",
@@ -189,7 +189,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0.57,
     b: "St. Louis,New Orleans,Mobile",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Muskrat French",
@@ -239,7 +239,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Anchorage,Fairbanks,Nome",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tlicho",
@@ -289,7 +289,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Prescott,Camp Verde,Payson",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Mohawk",
@@ -319,7 +319,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0.15,
     b: "Syracuse,Utica,Rome",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Onondaga",
@@ -329,7 +329,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Syracuse,Utica,Rome",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Seneca",
@@ -369,7 +369,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0.45,
     b: "Kingstown,Georgetown,Barrouallie",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Virgin Islands Creole",
@@ -399,7 +399,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0.1,
     b: "Unalaska,Adak,Atka",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Quebec French",
@@ -429,7 +429,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Sault Ste. Marie,Thunder Bay,Kenora",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Broken Slavey",
@@ -509,7 +509,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Vancouver,Seattle,Portland",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Chorotega",
@@ -569,7 +569,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Charleston,Savannah,Beaufort",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Isthmus Zapotec",
@@ -599,7 +599,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "",
     m: 0.28,
     b: "Edmonton,Prince Albert,Saskatoon",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Ojibwe",
@@ -609,7 +609,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "abcdefghijkmnopswxyz'",
     m: 0.42,
     b: "Thunder Bay,Sault Ste. Marie,Kenora",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Yupik",
@@ -759,7 +759,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Vancouver,Seattle,Portland",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Innu",
@@ -899,7 +899,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Anchorage,Kenai,Soldotna",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Chipewyan",
@@ -909,7 +909,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Fort Chipewyan,Fort McMurray,Edmonton",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Holikachuk",
@@ -919,7 +919,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Aniak,Grayling,Holy Cross",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Koyukon",
@@ -939,7 +939,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "McGrath,Takotna,Nikolai",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Upper Tanana",
@@ -959,7 +959,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Anadarko,Carnegie,Hobart",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tewa",
@@ -969,7 +969,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Santa Fe,Espanola,Taos",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Choctaw",
@@ -989,7 +989,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Okmulgee,Muskogee,Tulsa",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Mikasuki",
@@ -999,7 +999,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Miami,Tampa,Naples",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Comanche",
@@ -1009,7 +1009,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Lawton,Altus,Anadarko",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Hopi",
@@ -1019,7 +1019,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Flagstaff,Tuba City,Kykotsmovi",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Shoshoni",
@@ -1029,7 +1029,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Lander,Riverton,Rock Springs",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kalaallisut",
@@ -1069,7 +1069,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrtk",
     m: 0.1,
     b: "Kodiak,Anchorage,Homer",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Inuinnaqtun",
@@ -1079,7 +1079,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrtk",
     m: 0,
     b: "Cambridge Bay,Kugluktuk,Gjoa Haven",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Q'eqchi'",
@@ -1339,7 +1339,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrtk",
     m: 0,
     b: "Inuvik,Tuktoyaktuk,Aklavik",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Blackfoot",
@@ -1389,7 +1389,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "The Valley,Stoney Ground,Blowing Point",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Bahamian Creole (dedicated)",
@@ -1439,7 +1439,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Basseterre,Charlestown,Philipsburg",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Limonese Creole (dedicated)",
@@ -1519,7 +1519,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Moncton,Dieppe,Shediac",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kaqchikel",
@@ -1559,7 +1559,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Iqaluit,Rankin Inlet,Cambridge Bay",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Apache",
@@ -1569,7 +1569,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Fort Apache,Whiteriver,Cibecue",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Zuni",
@@ -1599,7 +1599,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Sherbrooke,Montreal,Quebec City",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Belizean Creole",
@@ -1669,7 +1669,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0.16,
     b: "Bluefields,Corn Island,Rama",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tobagonian Creole",
@@ -1769,7 +1769,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Iqaluit,Rankin Inlet,Cambridge Bay",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Pidgin Hawaiian",
@@ -1789,7 +1789,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Sydney,Newcastle,Wollongong",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "West Greenlandic Eskimo Pidgin",
@@ -1839,7 +1839,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Needles,Lake Havasu City,Bullhead City",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Dene",
@@ -1849,7 +1849,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Yellowknife,Hay River,Fort Smith",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Southern Tepehuan",
@@ -1889,7 +1889,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Salt Lake City,Denver,Albuquerque",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Pima",
@@ -1989,7 +1989,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Raleigh,Durham,Chapel Hill",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Pipil (Nawat)",
@@ -1999,7 +1999,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "San Salvador,Santa Ana,Sonsonate",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Guna",
@@ -2019,7 +2019,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Tok,Glennallen,Chistochina",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Ch'ol",
@@ -2109,7 +2109,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Cordova,Valdez,Anchorage",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Fox",
@@ -2129,7 +2129,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Peach Springs,Kingman,Flagstaff",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Hitnü",
@@ -2179,7 +2179,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Santa Cruz,Ascuncion,Filadelfia",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Cocopah",
@@ -2209,7 +2209,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Basseterre,Cayon,Sandy Point",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Spanglish (dedicated)",
