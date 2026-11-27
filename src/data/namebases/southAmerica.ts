@@ -258,7 +258,7 @@ export const southAmericaNameBases: NameBase[] = [
     max: 12,
     d: "lnrt",
     m: 0,
-    b: "Peru,Loreto,Iquitos,Putumayo,Ampiyacu,Bora,Pucaurquillo,Nuevo Andoas,Pebas,Caballo Cocha",
+    b: "Leticia,Iquitos,Bogota",
     status: "COMPLETE"
   },
   {
@@ -268,7 +268,7 @@ export const southAmericaNameBases: NameBase[] = [
     max: 12,
     d: "lnrt",
     m: 0,
-    b: "Peru,Loreto,Putumayo,Ampiyacu,Bora,Pucaurquillo,Nuevo Andoas,Pebas",
+    b: "Pucaurquillo,Nuevo Andoas,Pebas",
     status: "COMPLETE"
   },
   {
@@ -288,7 +288,7 @@ export const southAmericaNameBases: NameBase[] = [
     max: 12,
     d: "lnrt",
     m: 0,
-    b: "Reyes,San Borja,La Paz,Bolivia,Beni,Rurrenabaque,San Ignacio de Moxos,Trinidad,Yucumo,Santa Ana del Yacuma,San Andrés,Loreto,Baures,Huacaraje,San Joaquín,San Javier,San Ramón,Puerto Siles,Exaltación,Magdalena,Gonzaga,San Pedro,San Pablo,San Juan,San Miguel",
+    b: "Riberalta,Guayaramerín,Reyes",
     status: "COMPLETE"
   },
   {
@@ -318,7 +318,7 @@ export const southAmericaNameBases: NameBase[] = [
     max: 12,
     d: "lnrt",
     m: 0,
-    b: "Tartagal,Embarcacion,SalvadorMazza,Aguaray,CampoDuran,GeneralMosconi,Ballivian,Pocitos,Yacuiba,VillaMontes,EntreRios,MonteQuemado,PampaDeLosGuanacos,SantiagoDelEstero,Embarcación,CampoDurán,Ballivián,EntreRíos,PalosBlancos,Villamontes,Caraparí,SanFrancisco,Boyuibe,Camiri,Yauri,Llalli,Cabanillas,Juli,Eucaliptus,Ventilla,Ilave,Saylla,SantaAna,Satipo,Saposoa,Contumaza,Ica,SantoTomas,Ocoruro,BermejoRiver,SaltaProvince",
+    b: "Salta,Jujuy,Formosa",
     status: "COMPLETE"
   },
   {
@@ -328,7 +328,7 @@ export const southAmericaNameBases: NameBase[] = [
     max: 12,
     d: "lnrt",
     m: 0,
-    b: "Kwamalasamutu,Paloemeu,Apetina,Tepoe,GranRio,Sipaliwini,PeleluTepu,Alalapadu,Amatopo,Kasuela,Kuruni,Sakuru,VierGebroeders,SãoJoãoDaBaliza,TumukHumak,Kuyuwini,Maripa,Lucie,Wanapan,Arawai,Kasikasima,Pelele,Tutu,Kwemai,Wayambo,Brazil,Pará,Oriximiná,Nhamundá,Trombetas,Mapuera,Jatapu,Santarém,Óbidos,Alenquer",
+    b: "Paramaribo,Albina,Nieuw Nickerie",
     status: "COMPLETE"
   },
   {
@@ -368,7 +368,7 @@ export const southAmericaNameBases: NameBase[] = [
     max: 12,
     d: "lnrt",
     m: 0,
-    b: "Mitu,Pacoa,Papua,Acaricuara,Monforth,SanFelipe,Yavarate,PuertoColombia,LaPedrera,PanaPana,Cacahual,Tiquie,SanRafael,VillaAndrea,Araracuara,Mitú,Papúa,Carurú,Tarapacá,Comeyafu,SanLuis,PuertoNariño,Batallas,Yunguyo,Oropesa,LaConvencion,RioNegro,Juanjui,Cascas,Nazca,Colquemarca,Tahuapalca,Samane,Paucarcolla,Laja,Vlacha,Tiwanaku,Aimgo,Analcu,Apaggo,Adomgo,Abacu,Afubgo,Adulgo,Abagcu,Aabcu,Alikgo,Afemgo,Anitgo,Abamcu,Adadcu,Aburgo,Macunacu,Macunazu,Macunala",
+    b: "Leticia,Iquitos,Bogota",
     status: "COMPLETE"
   },
   {
@@ -478,7 +478,7 @@ export const southAmericaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "RamaCay,Bluefields,ElBluff,KukraHill,LaCruzDeRioGrande,Karawala,Tasbapauni,Haulover,Waspam,PuertoCabezas,Bilwi,Prinzapolka,Siuna,Rosita,Kumina,LaCruzDeRíoGrande,Bonanza,LagunaDePerlas,Mukra,MonkeyPoint,TodoSantos,RamaCayCreole,RamaCayIsland,BluefieldsLagoon,CaribbeanCoast,RamaTerritory,Nicaragua,Chibchan",
+    b: "Bluefields,Corn Island,Rama",
     status: "COMPLETE"
   },
   {
@@ -488,7 +488,7 @@ export const southAmericaNameBases: NameBase[] = [
     max: 12,
     d: "lnrt",
     m: 0,
-    b: "Sabanas de San Ángel,El Copey,Santa Marta,Valledupar,Gaira,Fundación,El Difícil,La Peña,Monterrubio,San Ángel,María Angola,Río Frío,Sierra Nevada de Santa Marta,Mompox,Ciénaga de Zapatosa,Ariguaní,Cesar River,Magdalena River,Issa Oristunna,Ette Buteriya,Itti Takke,Naara Kajmanta,Diwana",
+    b: "Santa Marta,Riohacha,Valledupar",
     status: "COMPLETE"
   },
   {
@@ -628,7 +628,7 @@ export const southAmericaNameBases: NameBase[] = [
     max: 12,
     d: "lnrt",
     m: 0,
-    b: "PuertoObaldia,Mulatupo,PuertoArdilla,PlayonChico,Nargana,Alijgandi,Achutupo,Ustupo,Mamartupo,LaMiel,CerroAlgodon,Carreto,Jaque,SantaFe,Yaviza,Cana,Carti,Tigre,Pinas,BocaChica,Sambu,LaPalma,RioHondo,Platanares,Maje,Istmina,Pizarro,Juradó,Río Sucio,Buenaventura,Bogotá,Chocó,Darién,San Juan River,Baudó River,Noanamá,Burujón,Papagayo,Cabeceras,Malaguita,Puerto Pizario,Docampadó,Togoromá,Pichimá,Orpúa,Ijuá,Sivirú,Dotenedó,Usarragá,Vista Alegre,Aruza,Canaán,Sinaí,Capetí,Belén,Anayansi,Puerto Lara,Chuletí,Pueblo Nuevo,Boca de Mono,Cémaco,Caña Blanca,Bidoquera",
+    b: "Panama City,Colon,David",
     status: "COMPLETE"
   },
   {
@@ -648,7 +648,7 @@ export const southAmericaNameBases: NameBase[] = [
     max: 12,
     d: "lnrt",
     m: 0,
-    b: "Puerto Williams,Ushuaia,Punta Arenas,Villa Ukika,Navarino Island,Cape Horn,Beagle Channel,Murray Channel,Wulaia Bay,Bahía Mejillones,Caleta Mejillones,Port Toro,Puerto Luisa,Yendegaia Bay,Puerto Róbalo,Picton Island,Punta Divide,Brecknock,Cook Bay,False Cape Horn,Keppel Island,Wollaston Island,Isla Hoste,Douglas Bay,Eugenia Port,Dientes de Navarino",
+    b: "Ushuaia,Punta Arenas,Puerto Williams",
     status: "COMPLETE"
   },
   {
@@ -658,7 +658,7 @@ export const southAmericaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "PuertoEdén,PuertoNatales,PuntaArenas,IslaWellington,Jektarte,FaroSanPedro,IslaGuarello,IslaDawson,AncónSinSalida,GolfoDePenas,IslaDiegoDeAlmagro,CanalCockburn,CanalSarmiento,EstrechoDeMagallanes,Puerto Montt,Puerto Chacabuco,Caleta Tortel,Puerto Aysén,Puerto Cisnes,Laguna Blanca,Cerro Castillo,Puerto Ibáñez,Chile Chico,Cochrane,Villa O'Higgins,Puerto Edén,Puerto Natales,Punta Arenas,Wellington Island,Taitao Peninsula,Strait of Magellan,Gulf of Penas,Brecknock Peninsula,Otway Sound,Skyring Sound,Farweller,Anglem Island,Carlos III Island,Esperanza,Guarello,Halclwulup,Aksánas,Hekaine,Tawóqser,Pecheré,Last Hope,Última Esperanza,Diego de Almagro,Puerto Barroso,Puerto Bueno,Puerto Harris,Puerto Gray",
+    b: "Puerto Natales,Punta Arenas,Puerto Williams",
     status: "COMPLETE"
   },
   {
@@ -708,7 +708,7 @@ export const southAmericaNameBases: NameBase[] = [
     max: 12,
     d: "lnrt",
     m: 0,
-    b: "Exaltacion,SantaAnaDeYacuma,SanIgnacio,SanJoaquin,Magdalena,Trinidad,Loreto,SanRamon,SanPedro,SanCarlos,SanMiguel,SanLuis,SanJose,Santiago,Concepcion,SanJavier,SanMatias,PuertoSuarez,BellaVista,SantaRosa,SanRamón,SanJosé,Concepción,Roboré,SanMatías,PuertoSuárez,Exaltación,SantaAnaYacuma,BeniDepartment,MamoreRiver",
+    b: "Riberalta,Guayaramerín,Trinidad",
     status: "COMPLETE"
   },
   {
@@ -968,7 +968,7 @@ export const southAmericaNameBases: NameBase[] = [
     max: 26,
     d: "lnrt",
     m: 0,
-    b: "MexicoCity,Guadalajara,Monterrey,Puebla,León,Querétaro,Morelia,Oaxaca,Toluca,Aguascalientes,Chihuahua,Saltillo,Hermosillo,Torreón,Acapulco,Xalapa,Villahermosa,TuxtlaGutiérrez,Mérida,Cancún,Veracruz,Tampico,Mexicali,Cuernavaca,Pachuca,Tepic,Durango,Irapuato,Uruapan,GuatemalaCity,Mixco,VillaNueva,Quetzaltenango,Cobán,Escuintla,Huehuetenango,Retalhuleu,PuertoBarrios,Chimaltenango,Sololá,Jutiapa,Mazatenango,SanSalvador,SantaAna,SanMiguel,Soyapango,Mejicanos,Sonsonate,Usulután,Ahuachapán,SantaTecla,Tegucigalpa,SanPedroSula,LaCeiba,Choloma,Comayagua,Danlí,PuertoCortés,Juticalpa,ElProgreso,Tocoa,Villanueva,Siguatepeque,Yoro,Trujillo,Roatán,Managua,Masaya,Granada,Chinandega,Estelí,Matagalpa,Tipitapa,Bluefields,Juigalpa,Somoto,Ocotal,Waspán,SanJosé,Alajuela,Cartago,Heredia,Liberia,Puntarenas,Limón,SanIsidroDeElGeneral,Guápiles,Nicoya,CiudadNeily,PanamaCity,SanMiguelito,Tocumen,David,Colón,LaChorrera,SantiagoDeVeraguas,Chitré,Penonomé,BelizeCity,Belmopan,OrangeWalk,Corozal,PuntaGorda,Placencia,LaHabana,SantiagoDeCuba,Camagüey,Holguín,Cienfuegos,Matanzas,Guantánamo,Bayamo,SantaClara,SantoDomingo,LaRomana,SanPedroDeMacorís,PuertoPlata,LaVega,SanCristobal,SanJuan,Ponce,Bayamón,Carolina,Caguas,Mayagüez,Bogotá,Medellín,Cali,Barranquilla,Cartagena,Bucaramanga,Pereira,Manizales,SantaMarta,Ibagué,Pasto,Neiva,Villavicencio,Tunja,Popayán,Valledupar,Montería,Armenia,Sincelejo,Caracas,Maracaibo,Valencia,Barquisimeto,Maracay,CiudadGuayana,Barinas,Cumaná,PuertoLaCruz,PuntoFijo,Quito,Guayaquil,Cuenca,Machala,Durán,Manta,Portoviejo,Loja,Ambato,Esmeraldas,Quevedo,Riobamba,Ibarra,Latacunga,Milagro,Babahoyo,Tulcán,NuevaLoja,Azogues,Lima,Arequipa,Chiclayo,Piura,Iquitos,Cusco,Chimbote,Huancayo,Tacna,Pucallpa,Juliaca,Ica,Ayacucho,Moquegua,LaPaz,SantaCruz,Cochabamba,Sucre,ElAlto,Oruro,Potosí,Tarija,Montero,Trinidad,BuenosAires,Córdoba,Rosario,Mendoza,LaPlata,SanMiguelDeTucumán,MarDelPlata,Salta,SantaFe,Resistencia,Posadas,LaRioja,RíoCuarto,Neuquén,ComodoroRivadavia,Ushuaia,Bariloche,Santiago,Valparaíso,Concepción,Antofagasta,Temuco,Iquique,Rancagua,PuertoMontt,Arica,PuntaArenas,PuertoVaras,Osorno,Calama,Coquimbo,Montevideo,Salto,Paysandú,Rivera,Maldonado,Tacuarembó,Asunción,CiudadDelEste,Encarnación,PedroJuanCaballero,Villarrica",
+    b: "MexicoCity,Guadalajara,Monterrey,Puebla,León,Querétaro,Morelia,Oaxaca,Toluca,Aguascalientes,Chihuahua,Saltillo,Hermosillo,Torreón,Acapulco,Xalapa,Villahermosa,TuxtlaGutiérrez,Mérida,Cancún,Veracruz,Tampico,Mexicali,Cuernavaca,Pachuca,Tepic,Durango,Irapuato,Uruapan,GuatemalaCity,Mixco,VillaNueva,Quetzaltenango,Cobán,Escuintla,Huehuetenango,Retalhuleu,PuertoBarrios,Chimaltenango,Sololá,Jutiapa,Mazatenango,SanSalvador,SantaAna,SanMiguel,Soyapango,Mejicanos,Sonsonate,Usulután,Ahuachapán,SantaTecla,Tegucigalpa,SanPedroSula,LaCeiba,Choloma,Comayagua,Danlí,PuertoCortés,Juticalpa,ElProgreso,Tocoa,Siguatepeque,Yoro,Trujillo,Roatán,Managua,Masaya,Granada,Chinandega,Estelí,Matagalpa,Tipitapa,Bluefields,Juigalpa,Somoto,Ocotal,Waspán,SanJosé,Alajuela,Cartago,Heredia,Liberia,Puntarenas,Limón,SanIsidroDeElGeneral,Guápiles,Nicoya,CiudadNeily,PanamaCity,SanMiguelito,Tocumen,David,Colón,LaChorrera,SantiagoDeVeraguas,Chitré,Penonomé,BelizeCity,Belmopan,OrangeWalk,Corozal,PuntaGorda,Placencia,LaHabana,SantiagoDeCuba,Camagüey,Holguín,Cienfuegos,Matanzas,Guantánamo,Bayamo,SantaClara,SantoDomingo,LaRomana,SanPedroDeMacorís,PuertoPlata,LaVega,SanCristobal,SanJuan,Ponce,Bayamón,Carolina,Caguas,Mayagüez,Bogotá,Medellín,Cali,Barranquilla,Cartagena,Bucaramanga,Pereira,Manizales,SantaMarta,Ibagué,Pasto,Neiva,Villavicencio,Tunja,Popayán,Valledupar,Montería,Armenia,Sincelejo,Caracas,Maracaibo,Valencia,Barquisimeto,Maracay,CiudadGuayana,Barinas,Cumaná,PuertoLaCruz,PuntoFijo,Quito,Guayaquil,Cuenca,Machala,Durán,Manta,Portoviejo,Loja,Ambato,Esmeraldas,Quevedo,Riobamba,Ibarra,Latacunga,Milagro,Babahoyo,Tulcán,NuevaLoja,Azogues,Lima,Arequipa,Chiclayo,Piura,Iquitos,Cusco,Chimbote,Huancayo,Tacna,Pucallpa,Juliaca,Ica,Ayacucho,Moquegua,LaPaz,SantaCruz,Cochabamba,Sucre,ElAlto,Oruro,Potosí,Tarija,Montero,Trinidad,BuenosAires,Córdoba,Rosario,Mendoza,LaPlata,SanMiguelDeTucumán,MarDelPlata,Salta,SantaFe,Resistencia,Posadas,LaRioja,RíoCuarto,Neuquén,ComodoroRivadavia,Ushuaia,Bariloche,Santiago,Valparaíso,Concepción,Antofagasta,Temuco,Iquique,Rancagua,PuertoMontt,Arica,PuntaArenas,PuertoVaras,Osorno,Calama,Coquimbo,Montevideo,Salto,Paysandú,Rivera,Maldonado,Tacuarembó,Asunción,CiudadDelEste,Encarnación,PedroJuanCaballero,Villarrica",
     status: "COMPLETE"
   },
   {
@@ -989,16 +989,6 @@ export const southAmericaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Merida,Valladolid,Tizimin,Izamal,Motul,Progreso,Maxcanu,Halacho,Acanceh,Ticul,Oxkutzcab,Teabo,Tekax,Akil,Peto,Tzucacab,Chankom,Chemax,Temozon,Calotmul,Yaxcaba,Espita,Cenotillo,Dzitas,Sotuta,Hoctun,Xocchel,Sudzal,Chichimila,Uayma,Timucuy,Hocaba,Seyche,Tekit,ChichenItza,Piste,Tinum,Cuzama,Homun,Telchac,Sisal,Celestun,Tulum,Coba,Chemuyil,Akumal,PuertoAventuras,PlayaDelCarmen,PuertoMorelos,Cancun,FelipeCarrilloPuerto,Bacalar,Cozumel,Kohunlich,Dzibanche,Chetumal,BelizeCity,Belmopan,SanIgnacio,SanPedro,CayeCaulker,OrangeWalk,Corozal,Dangriga,PuntaGorda,Placencia,Flores,SanBenito,SanAndres,SanJose,Poptun,Sayaxche,MelchorDeMencos,BenqueViejo",
-    status: "COMPLETE"
-  },
-  {
-    name: "Cofán (dedicated)",
-    i: 20189,
-    min: 4,
-    max: 21,
-    d: "",
-    m: 0,
-    b: "SantaRosaDeSucumbíos,Yarinal,SanAntonio,BocanasDelLuzón,Diviso,LaRivera,Orito,Guamuez,SanMiguel,Aguarico,Napo,Jambelí,Cascales,ElDorado,Cuyabeno,LaBonita,Bermejo,Tablero,ElHacha,NuevaGranada,BuenaVista,PiñaBlanca,PuertoLeguízamo,PuertoAsís,LaHormiga,ValleDelGuamuez,PuertoGuzmán,PuertoRodríguez,PuertoCaicedo,Mocoa,Sibundoy,Villagarzón,Dureno,Zábalo,Sinangué,LagoAgrio,PuertoLeguizamo,ElPaujil,SanAndres,LaDorada,PuertoColombia,ElPlacer,LaFlorida,PuertoUmbría,PuertoLimón,PuertoBolívar,PuertoCórdoba,PuertoTriunfo,PuertoIndio,Dovuno,Villanueva",
     status: "COMPLETE"
   },
   {
@@ -1029,16 +1019,6 @@ export const southAmericaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Apolo,Mapiri,Aten,Guanay,Tipuani,Sorata,Teoponte,Challana,Coroico,Inquisivi,Cañamina,Combaya,Quiabaya,Ichoca,Caranavi,Charazani,Cajuata,PuertoAcosta,Ayata,Ixiamas,Chivé,Larecaja,FranzTamayo,Pelechuco,LaAsunta,Chulumani,Irupana,Palca,Yanacachi,Cotata,Hucurate,Camata,Calamarca,Ambaná,Cocoma,Pongo,Muñecas,Omasuyos,Lecof,Lecoz,Lecov,Lecoj,Lecokw",
-    status: "COMPLETE"
-  },
-  {
-    name: "Nivaclé (dedicated)",
-    i: 20193,
-    min: 5,
-    max: 24,
-    d: "",
-    m: 0,
-    b: "Embarcación,Salta,Jujuy,Tartagal,Pichanal,SanRamónDeLaNuevaOrán,LibertadorGeneralSanMartín,PalmaSola,Caimancito,Metán,ElCarril,RosarioDeLaFrontera,LaCandelaria,Cafayate,SanCarlos,Animaná,Tolombom,ColalaoDelValle,Payogasta,Cachi,SantaVictoria,Iruya,Rinconada,SanAntonioDeLosCobres,AbraPampa,LaQuiaca,Humahuaca,Tilcara,Purmamarca,Filadelfia,Neuland,LomaPlata,Huachalera,ElQuebrachal,VillaSaavedra,Dragones,AguasBlancas,ElGalpón,ElTala,Guachipas,Pichao,SantaRosaDeTastil,CachiAdentro,PuebloViejo",
     status: "COMPLETE"
   },
   {
@@ -1108,7 +1088,7 @@ export const southAmericaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Paramaribo,NieuwNickerie,Moengo,Albina,Brokopondo,Brownsweg,Groningen,Totness,Coronie,Wageningen,NewAmsterdam,RoseHall,Skeldon,Corriverton,Lethem,Bartica,Mabaruma,AnnaRegina,Georgetown,Unity,Rosignol,Berbice,Canje,Ituni,Linden,Kwakwani,Mahaica,Whim,Enmore,Vreedenhoop,London,Paris,Tokyo,New York,Beijing,Sydney,Cairo,Moscow,Berlin,Rome,Madrid,Seoul,Shanghai,Mumbai,Lagos,Santiago,Buenos Aires,Lima,Bogotá,Caracas,Quito,La Paz,Montevideo,Asunción,Brasília,SanGerman,AguasBuenas,LasPiedras,Brades,Manati,Humacao,Orocovis,Mayaguez,Juncos,Maunabo,Castries,Dorado,Arecibo,Jayuya,Aguada,Afunford,Aboltown,Abemburg,Anogford,Abutford,Aneburg,Akontown,Adasburg,Afutburg,Adogtown,Apolburg,Adulford,Amaburg,Afimford,Abakford,NdyukaTiriyPidgintown,NdyukaTiriyPidginville,NdyukaTiriyPidginburg,NdyukaTiriyPidginview,NdyukaTiriyPidginside",
+    b: "Paramaribo,Albina,Nieuw Nickerie",
     status: "COMPLETE"
   },
   {
@@ -1172,16 +1152,6 @@ export const southAmericaNameBases: NameBase[] = [
     status: "COMPLETE"
   },
   {
-    name: "Fulniô",
-    i: 201311,
-    min: 3,
-    max: 23,
-    d: "",
-    m: 0,
-    b: "ÁguasBelas,Ipanema,Buíque,Itaíba,Iati,Pedra,SerraDoComunati,Ouricuri,Sertão,DantasBarreto,SerraDoCommunati,Carnijó,Carijó,Kariri,Iatê,Garanhuns,Arcoverde,Betânia,SãoJoséDoEgito,Pesqueira,Sanharó,Caetés,Capoeiras,Correntes,ÁguaPreta,Panelas,Cupira,Catimbau,BelémDeMaria,Paranatama,Saloá,Terezinha,Itapetim,LagoaDoOuro,JoãoAlfredo,Altinho,Cachoeirinha,PalmeiraDosÍndios,Formió,Yatê,Recife,SantaCruzDaBaixaVerde,SãoJoséDoBelo",
-    status: "COMPLETE"
-  },
-  {
     name: "Guajajara (Tenetehara)",
     i: 201312,
     min: 3,
@@ -1189,16 +1159,6 @@ export const southAmericaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Araribóia,Bacurizinho,CanaBrava,Caru,Governador,LagoaComprida,MorroBranco,Rodeador,UrucuJuruá,Pindaré,Grajaú,Mearim,Zutiua,Gurupi,Amarante,SantaLuzia,BarraDoCorda,BomJardim,MontesAltos,SítioNovo,Araguaina,Imperatriz,Caxias,Codo,Coroatá,Chapadinha,Pinheiro,Bacabal,ItapecuruMirim,PaçoDoLumiar,Viana,Pedreiras,Timbiras,Timon,PresidenteDutra,SãoJoséDeRibamar,Raposa,AmaranteDoMaranhão,BomJesusDasSelvas,Buriticupu,SantaLuziaDoParuá,Araguanã,CentroNovoDoMaranhão,Maranhãozinho,ZéDoca,GovernadorNewtonBello,JenipapoDosVieiras,BarãoDeGrajaú,ItaipavaDoGrajaú,FernandoFalcão,UrbanoSantos",
-    status: "COMPLETE"
-  },
-  {
-    name: "Itonama",
-    i: 201313,
-    min: 4,
-    max: 19,
-    d: "",
-    m: 0,
-    b: "Magdalena,Huacaraje,SanRamón,SanJavier,Reyes,Riberalta,Cobija,BuenaVista,SanBorja,SantaAnaDeYacuma,Trinidad,SanIgnacio,Rurrenabaque,SantaRoca,SanMiguelDeVelasco,SanRafaelDeVelasco,Roboré,Concepción,SanJoséDeChiquitos,SantaRosaDeLaRoca,SanJoaquín,SanCarlos,PuertoSuárez,PuertoQuijarro,SantiagoDeChiquitos,SanJuanBautista,CarmenRiveroTorres,Loreto,Moxos,Magda",
     status: "COMPLETE"
   },
   {
@@ -1248,17 +1208,7 @@ export const southAmericaNameBases: NameBase[] = [
     max: 18,
     d: "lnrt",
     m: 0,
-    b: "Suriname,Paramaribo,Para District,Marowijne,Commewijne,Brokopondo,Saramacca,Wanica,Nickerie,Coronie",
-    status: "COMPLETE"
-  },
-  {
-    name: "Leco",
-    i: 201320,
-    min: 4,
-    max: 20,
-    d: "",
-    m: 0,
-    b: "Apolo,Mapiri,Aten,Atén,Guanay,Tipuani,Charazani,Cajuata,Teoponte,Ixiamas,Inquisivi,Combaya,Coroico,Caranavi,Chulumani,Palca,Irupana,TitoYupanqui,Cairoma,Quiabaya,Ayata,Ichoca,Cocoma,Pongo,Ambaná,Turupoa,Santa Ana de Alto Beni,Puerto Acosta,Camata,Cotata,Hucurate,Chivé,Cañamina,Sorata,Challana,Larecaja,Franz Tamayo,Pelechuco,La Asunta,Yanacachi,Calamarca,Muñecas,Omasuyos",
+    b: "Paramaribo",
     status: "COMPLETE"
   },
   {
@@ -1329,16 +1279,6 @@ export const southAmericaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Humaitá,Manicoré,Autazes,Borba,Beruri,Tapauá,Canutama,Lábrea,Coari,Tefé,NovoAripuanã,Barcelos,Maués,Santarém,Itaituba,Jacareacanga,PortoVelho,Manaus,NovoOlinda,Apui,Parintins,Itacoatiara,Silves,Urucará,PresidenteFigueiredo,SãoGabrielDaCachoeira,Nhamundá,Faro,Óbidos,Juruti,Alenquer,Aveiro,Rurópolis,Trairão,Maici,Marmelos,CunhãSapucaia,NovaOlindaDoSoledade",
-    status: "COMPLETE"
-  },
-  {
-    name: "Sanöma (Sanumá)",
-    i: 201328,
-    min: 5,
-    max: 22,
-    d: "",
-    m: 0,
-    b: "Auaris,Kolulu,Sikoi,Kadimani,Aracaçá,Hokomawä,Demini,Toototobi,Parawa,Surucucus,Padamo,Ocamo,Mavaca,Catrimani,Balawaú,Xamatauteri,Auari,Maturacá,Watoriki,Haximú,Waiká,Cauaburi,MissãoCatrimani,SãoGabrielDaCachoeira,BoaVista,AltoOrinoco,Caura,Ventuari,Erebato",
     status: "COMPLETE"
   },
   {
@@ -1458,7 +1398,7 @@ export const southAmericaNameBases: NameBase[] = [
     max: 12,
     d: "lnrt",
     m: 0,
-    b: "VillaMontes,Yacuiba,PalmarGrande,Timboy,NuevaEsperanza,DOrbigny,PilcomayoRiver,Salta,Formosa,Orán,Tartagal,Embarcación,SalvadorMazza,Aguaray,GeneralMosconi,Ballivián,Pocitos,EntreRíos,PalosBlancos,Boyuibe,Caraparí,Camiri,SantaAna,Gutierrez,Macharetí,Cañaduzal",
+    b: "Salta,Jujuy,Formosa",
     status: "COMPLETE"
   },
   {
@@ -1488,7 +1428,7 @@ export const southAmericaNameBases: NameBase[] = [
     max: 13,
     d: "",
     m: 0,
-    b: "Peña Roja,Villa Azul,Puerto Arica,Puerto Santander,Leticia,El Encanto,La Chorrera,Mocagua,La Pedrera,Puerto Narino,Tarapacá,Mirití-Paraná,Puerto Alegría,Santa Sofia,La Libertad,San Pedro,San Francisco,La Victoria,Santa Maria,Aduche,Monochoa,Cahuinarí,Tirivita,Caño Negro,Chukik,Peru,Loreto,Iquitos,Requena,Putumayo,Ampiyacu,Bora,Pebas,Caballo Cocha",
+    b: "Leticia,Iquitos,Bogota",
     status: "COMPLETE"
   },
   {
@@ -1528,7 +1468,7 @@ export const southAmericaNameBases: NameBase[] = [
     max: 12,
     d: "lnrt",
     m: 0,
-    b: "Peru,Loreto,Iquitos,Putumayo,Yaguas,Ampiyacu,Bora,Pucaurquillo,Nuevo Andoas",
+    b: "Iquitos,Pucaurquillo,Nuevo Andoas",
     status: "COMPLETE"
   },
   {
@@ -1538,7 +1478,7 @@ export const southAmericaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "WellingtonIsland,PuertoEden,VillaPuertoEden,MagallanesRegion,UltimaEsperanzaProvince,PuntaArenas,PuertoNatales,PuertoEdén",
+    b: "PuertoEdén,PuntaArenas,PuertoNatales",
     status: "COMPLETE"
   },
   {

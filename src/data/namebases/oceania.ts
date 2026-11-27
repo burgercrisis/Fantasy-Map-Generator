@@ -8,7 +8,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Ari,Serea,Ali,Makapa,Isago,Pikiwa,Wasapea,Pisi,Semabo,Awaba,Dadi,Aketa,Kotale,Kewa,Tai,Dogona,Adiba,Yau,Ike,Kini,Waligi,Kimama,Bamutsa,Uladu,Ugu,Kenewa,Waya,Kubu,Duaba,Konedobu,Pagona,Aramia,Fly River",
+    b: "Wewak,Vanimo,Aitape",
     status: "COMPLETE"
   },
   {
@@ -18,7 +18,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Vanimo,Aitape,Telefomin,Nuku,Lido,Waromo,Yako,Musu,Wutung,Krisa,Sissano,Malol,Arop,Tumleo,Ali,Seleo,Tadji,Driniumor,Afua,Yakamul,Charov,Matapau,Lumi,Palai,Yangkok,Maimai,Wapei,Oksapmin,Yapsie,Namea,Amanab,Bewani,Green River,Walsa",
+    b: "Tabubil,Kiunga,Telefomin",
     status: "COMPLETE"
   },
   {
@@ -78,7 +78,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 14,
     d: "",
     m: 0,
-    b: "Chambri Lake,Ambunti,East Sepik,Wosera,Maprik,Yangoru,Pagwi,Angoram,Kadimba",
+    b: "Ambunti,Pagwi,Maprik",
     status: "COMPLETE"
   },
   {
@@ -108,7 +108,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Suowi Valley,Saa Valley,Mbwei River,Swanson River,Ioua River,Vailala River,Ikundi,Ayakupna'wa',Olale,Pudzipukwo,Subu,Angae,Buu',Meenu,Uogwa,Sinde,Angave,Angaataha,Yagwoia,Miyatnu",
+    b: "Kerema,Gulf Province",
     status: "COMPLETE"
   },
   {
@@ -148,7 +148,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Buhalu,Cape Arkona,Hec,Tikeleng,Wideru,Bukawasip,Ulugidu,Asini,Busamang,Bugawac,Busama",
+    b: "Lae,Finschhafen,Morobe",
     status: "COMPLETE"
   },
   {
@@ -178,7 +178,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 13,
     d: "",
     m: 0,
-    b: "Kariawan,Jialiwan,Patrungan,Xinshe,Kulis,Kralut,Sahut,Tamayan,Kaliwan,Kaleon,Sinshe,Gangkou,Jingpu,Jici,Fengbin,Jiali,Kaliyawan,PateRungan,Kudis,Sanjiancuo,Sadipongan,Kladut,Dafengfeng,Polo,Dajianshi,Qiliban,Kilipan,Maoliwuhan,Varivuhan,Liuliu,Laulau,Lizejian,Hedekanan,Sanshing,Suao,Toucheng,Tongshan,Yilan,Hualien,Taitung,Lanyang Plain,Hualien Plain,Sanasai,Beipu,Dahan,Jialin,Kangle,Shunan,Sincheng,Jiasin,Xincheng Township,Fengbin Township,Wujie Township,Zhuangwei Township,Changbin Township",
+    b: "Hualien,Taitung,Yilan",
     status: "COMPLETE"
   },
   {
@@ -208,7 +208,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Wabag,Porgera,Lake Kopiago,Tari,Mendi,Wapenamanda,Laiagam,Pyongi",
+    b: "Wabag,Porgera,Mendi",
     status: "COMPLETE"
   },
   {
@@ -218,7 +218,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Buna,Gona,Momborada,Eroro,Natatu,Baberada,Bakumbari,Pongani,Holnicote Bay,Dyke Ackland Bay,Oro Bay,Popondetta,Tufi",
+    b: "Port Moresby,Kerema,Gulf",
     status: "COMPLETE"
   },
   {
@@ -238,7 +238,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 10,
     d: "",
     m: 0,
-    b: "Sogeri,Tubuseleia,Barakau,Gaile,Laloki River,Goldie River,Sirinumu Dam,Kailakinumu,Sogeri Plateau",
+    b: "Port Moresby,Kerema,Gulf",
     status: "COMPLETE"
   },
   {
@@ -268,7 +268,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 16,
     d: "nic-GH",
     m: 0,
-    b: "Fuyug,Mafulu,Orongomo,Managalasi,Iome,Sogeri,Kagi,Efogi,Manari,Tapini,Woitape,Ononge,Fane,Kambisa,Kimuta,Koena,Koke,Olumba,Tamata,Uruna,Venango,Wanke,Yulai,Bereina,Kairuku,Kwikila,Rigo,Gaire,Hisiu,Babagarupu,Barakau,Gaile,Gorohu,Boera,Tatana,Vabukori,Nara,Koni,Kabade,Sariba,Veimauri,Rouna,GoldieRiver",
+    b: "Port Moresby,Lae,Madang",
     status: "COMPLETE"
   },
   {
@@ -308,7 +308,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Wenta,Howi,Pmasa'a,Hamtai,Kaintiba,Weganda,Aseki,Menya,Kainantu,Watut,Wau,Bulolo,Menyamya,Nawae,Kamen,Numbami,Guwis,Yongos,Bialla,Gameta,Waiganda,Gumi,Iki'awa,Kieto,Tekadu,Dangal,Kapau River,Tauri River",
+    b: "Port Moresby,Lae,Madang",
     status: "COMPLETE"
   },
   {
@@ -318,7 +318,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Akwanja,Kapo,Hanjuwa,Yagepa,Jəon,Mapaqapa,Menyamya town,Tauri River",
+    b: "Port Moresby,Lae,Madang",
     status: "COMPLETE"
   },
   {
@@ -478,7 +478,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "nic-GH",
     m: 0,
-    b: "Kovojab,Madang,Karkar,Bagabag,Alexishafen,Bel,Gum,Isumrud,Mugil,Rempi,Sek,Yabob,Bilia,Saulik,Kou,Balama,Malahang,Tami,Nobanob,Nagada,Saruga,Malala,Bogia,Bunabun,Sakam,Awar,Watam,Boroi,Manam,Uluman,GogolRiver,Narimami,Bunap,Sisisie,Omuru,Jilim,Silop,Moro,Bokure,Baitaluk,Nubia,Malang,Managal",
+    b: "Port Moresby,Lae,Madang",
     status: "COMPLETE"
   },
   {
@@ -488,7 +488,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 10,
     d: "",
     m: 0,
-    b: "Gwaimasi,Suabi,Sesanabi,Mome Hafi,Dege Hafi,Tagohai,Gugwuasu,Dahamo,Baiya River,Mome Stream,Dege Stream,Sigia Stream,Dogomo River,Molo Stream,Gwai Stream,Duwon Kabi,Tai Su,Sosiyo,Suwa'a 2,Hima'a,Biya'a,Gobamo'o,Diyo'o,Tibidibo,Uwo'o,Forbidden place,Sacred site",
+    b: "Port Moresby,Lae,Madang",
     status: "COMPLETE"
   },
   {
@@ -508,7 +508,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Wabag,Tukusanda,Aipanda,Tambitanis,Lakolam,Kupalis,Nandi,Sakarip,Sopas,Kiwi,Kaiap,Kamas,Kopen,Sari,Tore,Teremanda,Aipinamanda,Lakemanda,Sakales,Keas,Irelya,Wakumare,Lenki,Ainumanda,Rakamanda,Yokomanda,Imi,Birip,Akom,Lukirap,Lakopen,Yailingis,Tumbilam,Aiyokolam,Komaites,Amala,Manjope,Pandam,Wanomanda,Makapumanda,Yokota,Pealam,Baiyer River,Lumusa",
+    b: "Mount Hagen,Western Highlands",
     status: "COMPLETE"
   },
   {
@@ -638,7 +638,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Iakrimas,Suam,Mava,Kibi,Pangoa,Boboa Island,Usokof,Miwa,Maka,Zimakani,Bagwa,Begua,Dea,Mbegu,Kuni-Boazi,Wemnevere,Mibini,Garaita,Pongariki,Dimisisi,Sibidiri,Limol,Keru,Pukaduka,Kiriwo,Aewe,Wando,Kandarisa,Rouku,Bimadeben,Eniyawa,Kautru,Kondobol,Malam,Kiunga",
+    b: "Port Moresby,Lae,Madang",
     status: "COMPLETE"
   },
   {
@@ -678,17 +678,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Konedobu,Hanuabada,Kairuku,Bereina,Aroma,Cloudy Bay,Kupiano,Abau,Rigo,Kwikila,Tapini,Woitape,Koiari,Vanapa Brown,Bautama,Gulf Province,Motu Koita,Doura,Kwale,Aubaus",
-    status: "COMPLETE"
-  },
-  {
-    name: "Huli (Tari Region)",
-    i: 23008,
-    min: 3,
-    max: 9,
-    d: "",
-    m: 0,
-    b: "Tari,Koroba,Margarima,Pangia,Paiela,Andago,Kagua,Piwa,Tebe,Laiagam,Yumbi,Sugu,Yar,Tomba,Hulili,Wabia,Lagu,Kui,Akali,Tuguba,Duna,Parabia,Tambul,Hela,Komo,Talabu",
+    b: "Port Moresby,Lae,Madang",
     status: "COMPLETE"
   },
   {
@@ -718,7 +708,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 20,
     d: "lnrt",
     m: 0.1,
-    b: "Majuro,Ebeye,Jaluit,Arno,Wotje,Ailinglaplap,Maloelap,Mili,Utirik,Ujae,Lae,Rongelap,Rongerik,Bikini,Enewetak,Ujelang,Likiep,Mejit,Aur,Wotho,Kwajalein,Namorik,Namu,Ebon,Lib,Ailuk,Jabat,Kili,Rita,Laura,Marshall Islands,Delap,Uliga,Djarrit,Ajeltake,Rairok,Woja,Long Island,Ine,Taroa,Imiej,Enejet",
+    b: "Majuro,Ebeye,Jaluit",
     status: "COMPLETE"
   },
   {
@@ -758,7 +748,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Wabag,Porgera,Lake Kopiago,Tari,Mendi,Wapenamanda,Laiagam,Pyongi",
+    b: "Port Moresby,Lae,Madang",
     status: "COMPLETE"
   },
   {
@@ -768,7 +758,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Kaguaripa,Erave,Mendi,Kikori,Wage,Imbonggu,Laiagam,Wabag,Porgera,Lake Kopiago,Tari,Koroba,Margarites,Komo,Magarima,Nipa,Yandaria,Yuku,Kagu",
+    b: "Port Moresby,Lae,Madang",
     status: "COMPLETE"
   },
   {
@@ -808,7 +798,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 16,
     d: "",
     m: 0,
-    b: "Abau,Amazon Bay,Aroma,Cloudy Bay,Bereina,Kwikila,Rigo,Tapini,Guari,Woitape,Kairuku,Koiari,Hiri,Bautama,Port Moresby,Goilala",
+    b: "Port Moresby,Lae,Madang",
     status: "COMPLETE"
   },
   {
@@ -818,7 +808,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 25,
     d: "",
     m: 0,
-    b: "Port Moresby,Central Province,Rigo,Kairuku,Bereina,Aroma,Abau,Hanuabada",
+    b: "Port Moresby,Lae,Madang",
     status: "COMPLETE"
   },
   {
@@ -828,7 +818,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 17,
     d: "",
     m: 0,
-    b: "Alice Springs,Hermannsburg,Areyonga,Haasts Bluff,Jay Creek,Wallace Rockhole,Papunya,Mount Liebig,Kintore,Kaltukatjara,Mutitjulu,Yulara,Titjikala,Imanpa,Ltyentye Apurte,Ampilatwatja,Laramba,Ntaria,MacDonnell Ranges,Finke,Urrampinyi,Glen Helen,Watarrka,Angela,Napperby,Mparntwe,Imengkwerne,Alcoota,Alkwerte,Artetyerre,Harts Range,Bonya,Uthipe Atherre,Ilperl Anyent,Ti Tree,Ilpurntu",
+    b: "Alice Springs,Tennant Creek",
     status: "COMPLETE"
   },
   {
@@ -858,7 +848,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Uwe,Yuwayu,Uiaku,Ganjiga,Sinapa,Konyasi,Sinipara,Airara,Marua,Kosirava,Cape Nelson,Collingwood Bay,Musa Basin,Wanigela,Tufi,Ijivitari,Goodenough Island,Trobriand Islands,Kofure,Kewansasap,Gegerau,Reaga,Iu-ai-iu,Fofo,Awanen,Tufi station,Popondetta,Oro Bay",
+    b: "Port Moresby,Lae,Madang",
     status: "COMPLETE"
   },
   {
@@ -878,7 +868,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Nairobi,Nanyuki,Isiolo,Wajir,Garissa,Moyale,KARBarracks,KARTrainingDepot,KARBattalions,Kenya,KARHeadquarters,King'sAfricanRifles",
+    b: "Port Moresby,Lae,Madang",
     status: "COMPLETE"
   },
   {
@@ -908,7 +898,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "PortMoresby,Lae,Madang,Wewak,Vanimo,Kavieng,Rabaul,Kimbe,Goroka,MtHagen,Kundiawa,Mendi,Tari,Popondetta,Alotau,Daru,Kiunga,Tabubil,Buka,Arawa,Kieta,Lorengau,Kokopo,Namatanai,Kandrian,Finschhafen,Salamaua,Bulolo,Wau,Menyamya,Okapa,Kainantu,Yabucoa,Kingstown,VegaBaja,Aguadilla,Ciales,Rincon,Naguabo,Arroyo,Maunabo,Guaynabo,Ponce,Adjuntas,Isabela,Loiza,Coamo,Akebtown,Akilford,Aparland,Akemtown,Afitford,Alogtown,Aegtown,Alastown,Apikford,Apektown,Afisford,Apurtown,Alattown,Abimford,Aetland,Naranjito,Lajas,Morovis,Ceiba,Gustavia,Arecibo,Caguas,Aibonito,CaboRojo,Gurabo,Humacao,StGeorges,VegaAlta,Fajardo,Aartown,Alubside,Anenside,Akugtown,Aroside,Apabside,Apertown,Autside,Afortown,Akosside,Amobburg,Afaside,Anettown,Abiktown,Ariside,PapuanPidgin,TokPisin,Pisin,Wantok,Sios,Saint,Morobe,Ward,Lotu,Buluminsky,Papuan,PapuanPidginEnglishm,PapuanPidginEnglishn,PapuanPidginEnglishs,PapuanPidginEnglishr",
+    b: "Port Moresby,Lae,Madang",
     status: "COMPLETE"
   },
   {
@@ -918,7 +908,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "BomberaiPeninsula,FakFakRegency,BomberaiPeninsulaSouthCoast,IhaLanguageArea,FakFakSelatan,WestPapua",
+    b: "Jayapura,Wamena,Timika",
     status: "COMPLETE"
   },
   {
@@ -998,7 +988,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 20,
     d: "",
     m: 0,
-    b: "Mount Hagen,Dei,Kotna,Muglamp,Baiyer,Lumusa,Mul,Giluwe,Nebilyer,Kagul,Tambul,Jiwaka,Jimi,Waghi,Kambia,Mount Giluwe",
+    b: "Mount Hagen,Western Highlands",
     status: "COMPLETE"
   },
   {
@@ -1088,7 +1078,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Samakopa,Kawalasi,Kamusi,Parieme,Bibisa,Gagori,Iowa,Garu,Miruwo,Wakau/Sogere,Asaramio,Bina,Sisiam,Torobina,Bamio,Pirupiru,Ukusi,Nemeti,Ibuo,Diwami,Kubeai,Paueme,Sogae,Ugu,Waliho,Morehead,Kiunga,Daru,Western Province,Fly River,Bensbach,Wipim",
+    b: "Port Moresby,Lae,Madang",
     status: "COMPLETE"
   },
   {
@@ -1098,7 +1088,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 25,
     d: "",
     m: 0,
-    b: "Gabagaba,Ginigolo,Gunuga,Gabone,Tauruba,Gamoga,Kemabolo,Bonanamo,Walai,Galomarupu,Riwalirupu,Gemo,Babagarubu,kalo,Babaka,Kamali,Makerupu,Irupara,Alewai,Hula,Keapara,Alukuni,Karawa,Golupu,Kwale,Morehead,Kiunga,Daru,Western Province,Fly River,Bensbach,Wipim,Sibubal,Kenedy,Wonie,Mabaduan,Yamada,Kadina,Kairiki,Bula,Sibuti,Wando,Yara,Kerewa,Taisa",
+    b: "Port Moresby,Lae,Madang",
     status: "COMPLETE"
   },
   {
@@ -1128,7 +1118,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Oksapmin,Telefomin,Ambunti,Wabag,Laiagam,Porgera,Lake Kopiago,Tari,Mendi,Kikori,Kerema",
+    b: "Port Moresby,Lae,Madang",
     status: "COMPLETE"
   },
   {
@@ -1258,7 +1248,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Tabare,Guna,Dinga,Gunangi,Kebai,Kere,Kondo,Nimai,Kere Village,Sinasina Valley,Dinga Village,Gunangi Village,Kebai Village,Kondo Village,Nimai Village,Dom,Golin,Bomai,Kuman,Gon",
+    b: "Port Moresby,Lae,Madang",
     status: "COMPLETE"
   },
   {
@@ -1338,7 +1328,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 14,
     d: "",
     m: 0,
-    b: "Ali,Isago,Pisi,Semabo,Awaba,Dadi,Aketa,Tai,Dogona,Adiba,Yau,Ike,Kini,Waligi,Kimama,Uladu,Ugu,Kenewa,Waya,Kubu,Duaba,Dede,Sialoa,Kawiyapo,Uric,Morehead,Kiunga,Daru,Western Province,Fly River,Bensbach,Wipim,Sibubal,Kenedy,Wonie,Mabaduan,Yamada,Kadina,Kairiki,Bula,Sibuti,Wando,Yara,Kerewa,Taisa",
+    b: "Port Moresby,Lae,Madang",
     status: "COMPLETE"
   },
   {
@@ -1378,7 +1368,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 14,
     d: "lnrt",
     m: 0,
-    b: "Nifiloli,Nukapu,Nukulaelae,Fakaofo,Nukunonu,Taumako,Duff,Tikopia,Rennell,Bellona,Ontong Java,Sikaiana,Luangiua,Nukumanu,Takuu,Nukuria,Kapingamarangi,Nukuoro,Pileni,Lata,Santa Cruz,Vanikoro,Utupua,Nendö,Atafu,Anuta,Graciosa Bay",
+    b: "Honiara,Gizo,Auki",
     status: "COMPLETE"
   },
   {
@@ -1488,7 +1478,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 10,
     d: "",
     m: 0.1,
-    b: "Auki,Malaita,South Malaita,Marau Sound,Guadalcanal,Honiara,Ataa,Walade,Kwai,Ngongosila,Malu'u,Suuaba Bay,Araisii,Woo,I'iaa,Tarapaina,Mareho,Marau",
+    b: "Auki,Malaita,Honiara",
     status: "COMPLETE"
   },
   {
@@ -1498,7 +1488,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Mocho',Tibes,Ixtlán del Río,Mitla,Valdivia,Tutupec,Xochicalco,Xochitécatl,Cuzco,Mixco Viejo,Quiotepec,Teopanzolco,Sipán,Tlaxcala,Copacabana,Bonampak,Teotitlán,Yohualichan,Coyoacán,Latacunga,Tlatelolco,Xochimilco,Texcoco,Quiahuiztlan,Teotihuacán,Cholula,Yaxchilán,Nazca,Accra,Bouaké,Banjul,Bobo-Dioulasso,Dakar,Gbarnga,Kankan,Katsina,Freetown,Nouakchott,Brikama,Kara,Conakry,Kaduna,Korhogo,Kayes,Saint-Louis,Kumba,Jos,Mopti,Ouagadougou,Lomé,Wa,Parakou,Zaria,Monrovia,Sokodé,Mochok,Mochot,Mochop,Mochom,Mochos,Mochor,Mochol,Mochod,Mochog,Mochob,Mochof",
+    b: "San Cristobal,Tuxtla Gutierrez,Comitan",
     status: "COMPLETE"
   },
   {
@@ -1508,7 +1498,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Javindo,Tchibanga,Conakry,Parakou,Fatick,Jalingo,Gashua,Koulikoro,Tougué,Dapaong,Kontagora,Tahoua,Wa,Franceville,Luba,Umuahia,Faranah,Zaria,Lafia,Nkongsamba,Yamoussoukro,Moundou,Porto-Novo,Ségou,Ife,Timbuktu,Farafenni,Lomé,Christ Church,Mandeville,Portmore,Cockburn Town,Cap-Haïtien,Port Antonio,Falmouth,Gonaïves,Marsh Harbour,Kingston,Freeport,Alice Town,Holguín,Tera Cora,Holetown,Basseterre,Crane,Gustavia,Saveta,Speightstown,Montaña,Tortola,Cienfuegos,Oistins,Tunapuna,Bridgetown,Paradera,JavaneseDutch,Indo,Tugu,Gado,Sinjo,Kromo,Semarang,Surabaya,NYoni,Temboro,Javindok,Jkndo,Javindot,Jtndo,Javindop",
+    b: "Jakarta,Bogor,Depok",
     status: "COMPLETE"
   },
   {
@@ -1518,7 +1508,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Petjo,Parakou,Lafia,Rijau,Kumasi,Louga,Ouagadougou,Ségou,Ambam,Kaolack,Wa,Cape Coast,Yaoundé,Awka,Faranah,Ibadan,Tamale,Gabú,Yamoussoukro,Moundou,Baga,Sarh,Ife,Timbuktu,Kenema,Mongu,Kumba,Harper,Port Antonio,Port of Spain,Port-au-Prince,Harbour Island,Falmouth,Les Cayes,Crane,Jérémie,Kingston,Point Fortin,Arima,Marsh Harbour,Mandeville,Speightstown,Nassau,Barber,Brievengat,Couva,Maho Reef,Camagüey,Holetown,Philipsburg,Jacmel,Guantánamo,Tunapuna,Charlestown,Oistins,Petojo,Betawi,DutchCreole,Gado,Tugu,Kelapa,Dermaga,Pasar,Senen,Gambir,Petjok,Petjot,Petjop,Petjom,Petjon,Petjos",
+    b: "Jakarta,Bogor,Depok",
     status: "COMPLETE"
   },
   {
@@ -1528,7 +1518,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Pidgin Onin,Mount Hagen,Nadi,Tabiteuea,Kimbe,Angaur,Nibok,Havelu,Betio,Ebeye,Hobart,Huahine,Canala,Denigomodu,Tanna,Rabaul,Buna,Manus,Kavieng,Uaboe,Asau,Ohonua,Kwajalein,Palikir,Ok Tedi,Nu'uuli,Nuku'alofa,Wewak,Montego Bay,Kingston,Gonaïves,Cul de Sac,Cockburn Town,Cap-Haïtien,Christ Church,Port Antonio,Oistins,Andros Town,Speightstown,Jérémie,Portmore,Crane,Marsh Harbour,Chaguanas,Alice Town,Dunmore Town,Holetown,Couva,Les Cayes,Arima,Road Town,Scarborough,Tunapuna,Nassau,Oranjestad,Onin,OninPidgin,Rumbati,Patin,Fakfak,Kokas,Babo,Kaimana,Kambuaya,Tembuni,Arguni,PidginOnink,PidginOnint,PidginOninp,PidginOninm,PidginOninn,PidginOnins",
+    b: "Fakfak,Kaimana,Sorong",
     status: "COMPLETE"
   },
   {
@@ -1548,7 +1538,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Jinka,Bako,Biyo,Laydo,Seyki,Sido,Zeddo,Shangama,Wubahamer,South Omo Zone,Dell,Basketo",
+    b: "Wewak,Vanimo,Aitape",
     status: "COMPLETE"
   },
   {
@@ -1574,11 +1564,11 @@ export const oceaniaNameBases: NameBase[] = [
   {
     name: "Auye",
     i: 202338,
-    min: 4,
-    max: 11,
-    d: "lnrt",
+    min: 3,
+    max: 10,
+    d: "",
     m: 0,
-    b: "Paniai Regency,Napan subdistrict,Siriwo River area,Paniai Lakes,Central Papua",
+    b: "Enarotali,Napan,Siriwo",
     status: "COMPLETE"
   },
   {
@@ -1588,7 +1578,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Kawagit,Bi,Waiburu,Waliburu,Danokit,Abiowage,Ajak,Danowage,Yaniruma,Mabul,Snimburu,Miwagé,Burukmakok,Becking River,Dawi River,Digul River,Eilanden River,Sauw River,Tsaw River,Korowai,Komyandaret,Tsaukambo",
+    b: "Jayapura,Wamena,Timika",
     status: "COMPLETE"
   },
   {
@@ -1638,7 +1628,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Yos Sudarso Island,Frederik-Hendrik Island,Jaové,Wébu,Kivaru,Waniè,Térö,Kàroa,Tjìghaé,Tjàvudo,Bàmu,Wanggambön,Kàwe,Kàrada,Sàbon,Tor",
+    b: "Merauke,Jayapura,Timika",
     status: "COMPLETE"
   },
   {
@@ -1658,7 +1648,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Kaimana Regency,Namatota,Bicari,Pulau Adi,Nusa Ulang,Kayu Merah,Trikora,Sowa,Kaimana City,Bomberai Peninsula,Arguni Bay,Etna Bay",
+    b: "Fakfak,Kaimana,Sorong",
     status: "COMPLETE"
   },
   {
@@ -1668,7 +1658,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Papua Province,Iwur River valley,Pegunungan Bintang mountains,Oksibil,Iwur District,Tarup District,Western Province",
+    b: "Oksibil",
     status: "COMPLETE"
   },
   {
@@ -1678,7 +1668,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Milne Bay Province,Oro Province",
+    b: "Popondetta,Alotau",
     status: "COMPLETE"
   },
   {
@@ -1688,7 +1678,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Boven Digoel Regency,Merauke Regency,Mandobo District,Ulilin District,Upper Mandobo,Lower Mandobo,Central Mandobo,Kokenop,Agayop,Ulugela,Lugerah,Tekamerop,Thegamonok,Kwem",
+    b: "Merauke,Jayapura,Timika",
     status: "COMPLETE"
   },
   {
@@ -1698,7 +1688,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Yos Sudarso Island,Kolopom Island,Papua Province,Kimaam",
+    b: "Kimaam",
     status: "COMPLETE"
   },
   {
@@ -1718,7 +1708,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Gaagudju,Morawa,Aurukun,Horn Island,Andamooka,Winton,Karratha,Carnamah,Boulia,Mintabie,Coober Pedy,Oodnadatta,Albany,Elliott,Watarrka,Lockhart River,Papunya,Kata Tjuta,Brewarrina,Borroloola,Wilcannia,Mapoon,Ravensthorpe,Kununurra,Mingenew,Santa Teresa,Numbulwar,Lake Grace,Adelaide,Gold Coast,Broome,Darwin,Newcastle,Geelong,Townsville,Yuendumu,Maningrida,Daly River,Perth,Alice Springs,Wyndham,Wollongong,Geraldton,Ceduna,Elcho Island,Brisbane,Roma,Fitzroy Crossing,Cunnamulla,Derby,Cooktown,Port Augusta,Gaagudjuk,Gaagudjut,Gaagudjup,Gaagudjum,Gaagudjun,Gaagudjus,Gaagudjur,Gaagudjul,Gaagudjud,Gaagudjug,Gaagudjub",
+    b: "Jabiru,Kakadu,Darwin",
     status: "COMPLETE"
   },
   {
@@ -1728,7 +1718,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Kuku Yalanji,Mapoon,Milingimbi,Oodnadatta,Bamaga,Morawa,Woomera,Horn Island,Carnarvon,Warburton,Birdsville,Carnamah,Wiluna,Mintabie,Port Hedland,Uluru,Amaroo,Elliott,Mullewa,Lake Grace,Cairns,Innamincka,Brewarrina,Borroloola,Hyden,Geraldton,Watarrka,Indulkana,Kavieng,Bandung,Medan,Davao,George Town,Malekula,Jakarta,Cagayan de Oro,Semarang,Ba,Johor Bahru,Iloilo City,Bandar Seri Begawan,Muara,Epi,Rabaul,Singapore,Luganville,Manila,Seria,Auki,Port Vila,Kayangel,Angaur,Ngerulmud,Ipoh,KukuYalanjik,KukuYalanjit,KukuYalanjip,KukuYalanjim,KukuYalanjin,KukuYalanjis,KukuYalanjir,KukuYalanjil,KukuYalanjid,KukuYalanjig,KukuYalanjib",
+    b: "Cooktown,Cairns,Port Douglas",
     status: "COMPLETE"
   },
   {
@@ -1748,7 +1738,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Kuuk Thaayore,Okigwe,Fada N'Gourma,Gwoza,Bafatá,Yola,Makokou,Bobo-Dioulasso,Aba,Parakou,Dosso,Rijau,Cotonou,Louga,Bitam,Niamey,Ambam,Sekondi,Wa,Kissidougou,Korhogo,Awka,Tema,Yusufari,Aksum,Katsina,Yamoussoukro,Moundou,Kaduna,Banjul,Koudougou,Sokoto,Abidjan,Lomé,Jalingo,Dakar,Ségou,Brikama,Zaria,Bamenda,Bissau,Kayes,Kaolack,Lafia,Sunyani,Maiduguri,Mopti,Minna,Kankan,Nzérékoré,Accra,KuukThaayorek,KuukThaayoret,KuukThaayorep,KuukThaayorem,KuukThaayoren,KuukThaayores,KuukThaayorer,KuukThaayorel,KuukThaayored,KuukThaayoreg,KuukThaayoreb",
+    b: "Cairns,Weipa,Cooktown",
     status: "COMPLETE"
   },
   {
@@ -1758,7 +1748,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Laragia,Cooktown,Mapoon,Amaroo,Walgett,Ti Tree,Lake Grace,Elliott,Warburton Ranges,Hermannsburg,Innamincka,Fregon,Wilcannia,Lockhart River,Maningrida,Karratha,Mintabie,Brewarrina,Dampier,Pormpuraaw,Winton,Papunya,Oodnadatta,Bourke,Carnamah,Yulara,Kununurra,Docker River,Canberra,Fitzroy Crossing,Geelong,Gold Coast,Broome,Newcastle,Melbourne,Port Lincoln,Pine Creek,Daly River,Milingimbi,Sydney,Darwin,Ceduna,Kalkarindji,Katherine,Derby,Geraldton,Albany,Sunshine Coast,Yuendumu,Hobart,Nhulunbuy,Port Hedland,Areyonga,Perth",
+    b: "Darwin,Palmerston",
     status: "COMPLETE"
   },
   {
@@ -1768,7 +1758,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Murrinh Patha,Uluru,Bamaga,Cooktown,Indulkana,Kowanyama,Karratha,Walgett,Kalgoorlie,Lake Grace,Amaroo,Elliott,Papunya,Hermannsburg,Port Hedland,Fregon,Warburton Ranges,Lockhart River,Thursday Island,Maningrida,Wilcannia,Mintabie,Dampier,Onslow,Winton,Brewarrina,Oodnadatta,Fitzroy Crossing,Melbourne,Yuendumu,Kalkarindji,Hobart,Broome,Wyndham,Albany,Adelaide,Sunshine Coast,Canberra,Barkly,Cairns,Kununurra,Derby,Broken Hill,Nhulunbuy,Longreach,Milingimbi,Bourke,Daly River,Port Lincoln,Weipa,Tennant Creek,MurrinhPathak,MurrinhPathat,MurrinhPathap,MurrinhPatham,MurrinhPathan,MurrinhPathas,MurrinhPathar,MurrinhPathal,MurrinhPathad,MurrinhPathag,MurrinhPathab",
+    b: "Wadeye,Port Keats",
     status: "COMPLETE"
   },
   {
@@ -1778,7 +1768,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Ngaanyatjarra,Uluru,Bamaga,Cooktown,Indulkana,Kowanyama,Karratha,Walgett,Kalgoorlie,Lake Grace,Amaroo,Elliott,Papunya,Hermannsburg,Port Hedland,Fregon,Warburton Ranges,Lockhart River,Thursday Island,Maningrida,Wilcannia,Mintabie,Dampier,Onslow,Winton,Brewarrina,Oodnadatta,Derby,Angaur,Manila,Kuala Lumpur,Makassar,Quezon City,Davao,Denpasar,Palikir,Jerudong,Levuka,Majuro,Malacca,Surabaya,Cagayan de Oro,Kota Kinabalu,Epi,Nadi,Kuala Belait,Tanna,Shah Alam,Gizo,Seria,George Town,Savusavu,Ngaanyatjarrak,Ngaanyatjarrat,Ngaanyatjarrap,Ngaanyatjarram,Ngaanyatjarran,Ngaanyatjarras,Ngaanyatjarrar,Ngaanyatjarral,Ngaanyatjarrad,Ngaanyatjarrag,Ngaanyatjarrab",
+    b: "Alice Springs,Warburton",
     status: "COMPLETE"
   },
   {
@@ -1788,7 +1778,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Ngarrindjeri,Mapoon,Milingimbi,Oodnadatta,Bamaga,Morawa,Woomera,Horn Island,Carnarvon,Warburton,Birdsville,Carnamah,Wiluna,Mintabie,Port Hedland,Uluru,Amaroo,Elliott,Mullewa,Lake Grace,Cairns,Innamincka,Brewarrina,Borroloola,Hyden,Geraldton,Watarrka,Derby,Mount Isa,Broken Hill,Coober Pedy,Wollongong,Sydney,Elcho Island,Canberra,Perth,Karratha,Daly River,Sunshine Coast,Newcastle,Yuendumu,Port Augusta,Geelong,Normanton,Nhulunbuy,Halls Creek,Esperance,Wadeye,Fitzroy Crossing,Marree,Albany,Ngarrindjerik,Ngarrindjerit,Ngarrindjerip,Ngarrindjerim,Ngarrindjerin,Ngarrindjeris,Ngarrindjerir,Ngarrindjeril,Ngarrindjerid,Ngarrindjerig,Ngarrindjerib",
+    b: "Murray Bridge,Victor Harbor,Goolwa",
     status: "COMPLETE"
   },
   {
@@ -1798,7 +1788,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Nyangumarta,Alyangula,Indulkana,Thursday Island,Menindee,Kununurra,Hopetoun,Amaroo,Morawa,Karratha,Borroloola,Winton,Mimili,Warburton Ranges,Docker River,Papunya,Kowanyama,Wilcannia,Mapoon,Roxby Downs,Watarrka,Exmouth,Brewarrina,Bedourie,Pormpuraaw,Port Augusta,Tom Price,Marree,Broome,Perth,Hobart,Charleville,Elcho Island,Milingimbi,Oodnadatta,Adelaide,Warrabri,Daly River,Esperance,Geelong,Melbourne,Nhulunbuy,Geraldton,Derby,Ceduna,Cooktown,Katherine,Kalkarindji,Coober Pedy,Sunshine Coast,Kalgoorlie,Normanton,Bourke,Wadeye,Nyangumartak,Nyangumartat,Nyangumartap,Nyangumartam,Nyangumartan,Nyangumartas,Nyangumartar,Nyangumartal,Nyangumartad,Nyangumartag,Nyangumartab",
+    b: "Port Hedland,Karratha,Newman",
     status: "COMPLETE"
   },
   {
@@ -1808,17 +1798,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "palawa kani,Alyangula,Indulkana,Thursday Island,Menindee,Kununurra,Hopetoun,Amaroo,Morawa,Karratha,Borroloola,Winton,Mimili,Warburton Ranges,Docker River,Papunya,Kowanyama,Wilcannia,Mapoon,Roxby Downs,Watarrka,Exmouth,Brewarrina,Bedourie,Pormpuraaw,Port Augusta,Nampo,Goyang,Levuka,Medan,Surabaya,Savusavu,Quezon City,Palembang,Jaluit,Cagayan de Oro,Iloilo City,Munda,Sonsorol,Bangar,Ngerulmud,George Town,Melekeok,Jerudong,Kuching,Shah Alam,Makassar,Zamboanga,Tutong,Port Moresby,Angaur,Tanna,Honiara,Kavieng,palawakanik,palawakanit,palawakanip,palawakanim,palawakanin,palawakanis,palawakanir,palawakanil,palawakanid,palawakanig,palawakanib",
-    status: "COMPLETE"
-  },
-  {
-    name: "Panyjima",
-    i: 202762,
-    min: 4,
-    max: 11,
-    d: "",
-    m: 0,
-    b: "Panyjima,Morawa,Aurukun,Horn Island,Andamooka,Winton,Karratha,Carnamah,Boulia,Mintabie,Coober Pedy,Oodnadatta,Albany,Elliott,Watarrka,Lockhart River,Papunya,Kata Tjuta,Brewarrina,Borroloola,Wilcannia,Mapoon,Ravensthorpe,Kununurra,Mingenew,Santa Teresa,Numbulwar,Lake Grace,Broken Hill,Geraldton,Maningrida,Darwin,Melbourne,Wollongong,Geelong,Alice Springs,Longreach,Roma,Port Augusta,Hobart,Brisbane,Kalkarindji,Daly River,Cooktown,Katherine,Weipa,Townsville,Perth,Halls Creek,Wadeye,Yuendumu,Ceduna,Panyjimak,Panyjimat,Panyjimap,Panyjimam,Panyjiman,Panyjimas,Panyjimar,Panyjimal,Panyjimad,Panyjimag,Panyjimab",
+    b: "Hobart,Launceston,Burnie",
     status: "COMPLETE"
   },
   {
@@ -1828,7 +1808,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Wadjiginy,Weipa,Ti Tree,Kununurra,Cobar,Amaroo,Norseman,Watarrka,Carnamah,Broome,Santa Teresa,Warburton Ranges,Amata,Karratha,Warburton,Wilcannia,Gapuwiyak,Horn Island,Papunya,Tom Price,Brewarrina,Longreach,Pormpuraaw,Innamincka,Kalgoorlie,Borroloola,Mintabie,Roxby Downs,Kalkarindji,Melbourne,Wollongong,Mount Isa,Adelaide,Newcastle,Brisbane,Townsville,Pine Creek,Geelong,Halls Creek,Alice Springs,Gold Coast,Port Hedland,Daly River,Derby,Cooktown,Geraldton,Leigh Creek,Bunbury,Milingimbi,Wyndham,Oodnadatta,Sydney",
+    b: "Darwin,Palmerston",
     status: "COMPLETE"
   },
   {
@@ -1838,7 +1818,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Wajarri,Cooktown,Mapoon,Amaroo,Walgett,Ti Tree,Lake Grace,Elliott,Warburton Ranges,Hermannsburg,Innamincka,Fregon,Wilcannia,Lockhart River,Maningrida,Karratha,Mintabie,Brewarrina,Dampier,Pormpuraaw,Winton,Papunya,Oodnadatta,Bourke,Carnamah,Kununurra,Roxby Downs,Halls Creek,Townsville,Canberra,Alice Springs,Hobart,Darwin,Geraldton,Port Augusta,Melbourne,Pine Creek,Gold Coast,Yuendumu,Elcho Island,Broome,Port Hedland,Coober Pedy,Kalgoorlie,Broken Hill,Esperance,Fitzroy Crossing,Roma,Bunbury,Nhulunbuy,Mount Isa,Sydney,Wajarrik,Wajarrit,Wajarrip,Wajarrim,Wajarrin,Wajarris,Wajarrir,Wajarril,Wajarrid,Wajarrig,Wajarrib",
+    b: "Geraldton,Carnarvon,Meekatharra",
     status: "COMPLETE"
   },
   {
@@ -1848,7 +1828,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Warumungu,Weipa,Ti Tree,Kununurra,Cobar,Amaroo,Norseman,Watarrka,Carnamah,Broome,Santa Teresa,Warburton Ranges,Amata,Karratha,Warburton,Wilcannia,Gapuwiyak,Horn Island,Papunya,Tom Price,Brewarrina,Longreach,Pormpuraaw,Innamincka,Kalgoorlie,Borroloola,Exmouth,Halls Creek,Mount Hagen,Kokopo,Lae,Wewak,Tari,Rabaul,Kavieng,Port Moresby,Kimbe,Vanimo,Aseki,Mendi,Madang,Buka,Kerema,Lorengau,Menyamya,Wau,Daru,Pangia,Ambunti,Kikori,Morehead,Lake Kopiago,Tabubil,Ialibu,Kiunga",
+    b: "Tennant Creek,Alice Springs",
     status: "COMPLETE"
   },
   {
@@ -1858,27 +1838,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Yankunytjatjara,Kings Canyon,Karratha,Weipa,Broome,Maningrida,Indulkana,Cobar,Papunya,Norseman,Port Hedland,Carnamah,Amaroo,Santa Teresa,Bedourie,Amata,Warburton,Warburton Ranges,Gapuwiyak,Onslow,Horn Island,Wilcannia,Tom Price,Longreach,Numbulwar,Innamincka,Elliott,Roxby Downs,Bandung,Ipoh,Semarang,Manila,Iloilo City,Denpasar,Quezon City,George Town,Palembang,Davao,Sonsorol,Shah Alam,Bacolod,Malacca,Ba,Tulagi,Gizo,Port Vila,Suva,Seria,Munda,Muara,Kuala Lumpur,Medan,Weno,Singapore,Yankunytjatjarak,Yankunytjatjarat,Yankunytjatjarap,Yankunytjatjaram,Yankunytjatjaran,Yankunytjatjaras,Yankunytjatjarar,Yankunytjatjaral,Yankunytjatjarad,Yankunytjatjarag,Yankunytjatjarab",
-    status: "COMPLETE"
-  },
-  {
-    name: "Bocas del Toro Creole",
-    i: 202779,
-    min: 4,
-    max: 11,
-    d: "",
-    m: 0,
-    b: "Bocas del Toro Creole,Governor's Harbour,All Saints,Charlestown,English Harbour,St. Peter's,Road Town,San Fernando,St. George's,Vieux Fort,Tabernacle,Victoria,Sandy Ground,Five Cays,Portmore,Portsmouth,Marigot,St. John's,Philipsburg,The Valley,Holetown,Gros Islet,Cayon,Salisbury,Port-au-Prince,Ocho Rios,Oistins,Freeport,Tunapuna,Cap-Haïtien,Ocho Ríos,Kingston,Camagüey,Basseterre,Jérémie,Fort-Liberté,Port Antonio,Saint-Marc,Gonaïves,Dunmore Town,Santa Cruz,Crane,Marsh Harbour,Hastings,Harbour Island,Chaguanas,Nassau,Bathsheba,Cockburn Town,Speightstown,Hato,Montego Bay,Scarborough,Oranjestad,BocasdelToroCreolek,BocasdelToroCreolet,BocasdelToroCreolep,BocasdelToroCreolem,BocasdelToroCreolen,BocasdelToroCreoles,BocasdelToroCreoler,BocasdelToroCreolel,BocasdelToroCreoled,BocasdelToroCreoleg,BocasdelToroCreoleb",
-    status: "COMPLETE"
-  },
-  {
-    name: "murrinh-patha",
-    i: 203046,
-    min: 4,
-    max: 11,
-    d: "lnrt",
-    m: 0,
-    b: "Wadeye,Port Keats,Thamarrurr,Nganmarriyanga,Peppimenarti,Daly River,Fitzmaurice River,Werntek Nganayi,Old Mission,Red Cliff,Kuantiga,Kuy,Palumpa,Nama,Wudapli,Papngala,Merrepen,Yaninyuluk,Mulungi,Perreder,Emu Point",
+    b: "Alice Springs,Uluru,Yulara",
     status: "COMPLETE"
   },
   {
@@ -1898,7 +1858,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Port Hedland,Karratha,Newman,Tom Price,Paraburdoo,Dampier,Wickham,South Hedland,Marapikurrinya,Kartijirli,Pipunjarra,Yandeyarra,Ngarla,Nyamal,Kariyarra,Pilbara,Mount Whaleback,Great Northern Highway,Nickol Bay,Indee Range,Karratha Hills",
+    b: "Newman,Port Hedland,Karratha",
     status: "COMPLETE"
   },
   {
@@ -1908,7 +1868,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Mount Hagen,Kagamuga,Kumunga,Kiliga,Kelua,Kuguma,Kik,Tega,Koglamp,Tiling,Kingalrui,Korobuk,Biaprui,Keltiga,Gabina,Palim,Koge,Minimp,Ogelbeng,Anga,Pulgimp,Mulga,Kitiga,Pungaminga,Kogmul,Pits,Togoba,Baisu,Wimbuka,Kilam,Kenta,Koibuga,Waninga,Kuguramp,Wahgi Valley,Baiyer River,Nebilyer Valley",
+    b: "Mount Hagen,Western Highlands",
     status: "COMPLETE"
   },
   {
@@ -1918,7 +1878,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Morehead,Oriomo-Bituri,Pahoturi River,Idi,Taeme,Agob,Ende,Kawam,Wipim,Dabu,Bugi,Kondobol,Yao,Giringarede,Masingle,Kunini,Boze,Sebe,Tati,Irupi,Drageli,Sogal,Aliple,Glulu,Usore,Dirimu,Gamaewe,Glabi,Gidra,Gizra,Bine,Miriam",
+    b: "Mount Hagen,Western Highlands",
     status: "COMPLETE"
   },
   {
@@ -1948,7 +1908,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 13,
     d: "lnrt",
     m: 0,
-    b: "Enarotali,Mapia,Moanemani,Kamu Valley,Waghete,Dogiyai,Deiyai,Baya Biru,Nabire,Puncak Jaya,Moni,Wolani,Auye,Dao,Yabi,Simori,Kapauku,Ekagi,Mee,Tigi Lake,Tage Lake,Wissel Lakes,Uwapa,Ilu,Kegata,Biha,Pugo,Dauwa,Kapiraya,Tigi,Deiyai Regency,Dogiyai Regency,Paniai Regency",
+    b: "Nabire,Enarotali,Paniai",
     status: "COMPLETE"
   },
   {
@@ -1958,7 +1918,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 13,
     d: "lnrt",
     m: 0,
-    b: "Lautem,Lospalos,Com,Tutuala,Ile Kere Kere,Nari Plains,Ilikerekere Mountain,Fataluku,Oirata,Makuva,Latuloho,Uruha,Cailoru,Nocaru,Fara Kati,East Timor,Timor-Leste,Dili,Baucau,Viqueque,Manatuto,Aileu,Ermera,Manufahi,Cova Lima,Bobonaro,Ainaro",
+    b: "Port Moresby,Lae,Madang",
     status: "COMPLETE"
   },
   {
@@ -1968,7 +1928,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 25,
     d: "lnrt",
     m: 0,
-    b: "Angguruk,Yali,Pass Valley,Batom,Sirkay,Apahapsili,Kurima,Nalca,Ninia,Yelamu,Gilika",
+    b: "Wamena,Jayapura,Timika",
     status: "COMPLETE"
   },
   {
@@ -1998,7 +1958,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 19,
     d: "",
     m: 0,
-    b: "Rabaul,Kokopo,Raluana,Kerevat,Vunapope,Vunadidir,Toma,Livuan,Reimber,Bitapaka,Duke of York,Balanataman,Kombiu,Watom Island,Varzin,Weberhafen,Paparatawa,Rapidik",
+    b: "Rabaul,Kokopo,Kavieng",
     status: "COMPLETE"
   },
   {
@@ -2008,7 +1968,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Pormpuraaw,Edward River,Cape York,Wik,Aurukun,Kowanyama,Coen,Laura,Lockhart River,Australia",
+    b: "Weipa,Cooktown,Cairns",
     status: "COMPLETE"
   },
   {
@@ -2019,7 +1979,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Kieta,Buka,Pirung,Kongara,Orami,Pakia-Sideronsi",
-    status: "WAITING"
+    status: "COMPLETE"
   },
   {
     name: "Mande Samo",
@@ -2038,7 +1998,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Mount Hagen,Kundiawa,Minj,Banz,Nondugl,Kudjip,Tambul,Nebilyer,Mul,Baiyer,Jimi Valley,Koinambe",
+    b: "Port Moresby,Lae,Madang",
     status: "COMPLETE"
   },
   {
@@ -2048,7 +2008,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 10,
     d: "",
     m: 0,
-    b: "Etau,Nakara,Taubadi,Guyran,Moitu,Amazon Bay,Goodenough Bay,Baniara,Naraka,Suau,Dime,Ginumana,Waga Waga,Boianai Di,Dagan,Turaka,Umanakaina,Sona,Kanasi",
+    b: "Port Moresby,Lae,Madang",
     status: "COMPLETE"
   },
   {
@@ -2059,7 +2019,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Goroka,Kainantu,Henganofi,Okapa,Lufa,Obura,Wonenara",
-    status: "WAITING"
+    status: "COMPLETE"
   },
   {
     name: "Maori",
@@ -2098,7 +2058,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 21,
     d: "lnrt",
     m: 0,
-    b: "Wadeye,Port Keats,Nganmarriyanga,Peppimenarti,Werntek Nganayi,Old Mission,Red Cliff,Kuantiga,Kuy,Palumpa,Nama,Wudapli,Papngala,Merrepen,Yaninyuluk,Mulungi,Perreder,Emu Point,Nemaluk,Fossil Head,Kudatinga",
+    b: "Darwin,Katherine",
     status: "COMPLETE"
   }
 ];

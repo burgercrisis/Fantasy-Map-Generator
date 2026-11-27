@@ -148,7 +148,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "nic-GH",
     m: 0,
-    b: "Namhsan,Mantong,NamhsanTownship,MantongTownship,Kalaw,Namsam,Pindaya,Yatsauk,Maingkaing,PaLaungSelfAdministeredZone,Kengtung,Waanpao,Chengphong,Loikhong,Mangkung,Yassaw,Hopong,HsiHseng,Hseni,Aungban,Kunhing,Mongmit,Hsipaw,Mongyai,Lashio,Taunggyi,Pinlaung,Pekon,Pinnabin,Ywangan,Heho,DoiAngKhang,ChiangDao,Ruili,Zhenkang,Gengma,Mengxiu,Santaishan,Mengdan,Guangka,Mandalay,Yangon,HoYaBwe,ShanState",
+    b: "Lashio,Hsipaw,Kyaukme",
     status: "COMPLETE"
   },
   {
@@ -366,16 +366,6 @@ export const europeNameBases: NameBase[] = [
     i: 263,
     min: 4,
     max: 19,
-    d: "lnrt",
-    m: 0,
-    b: "St Helier,St Brelade,St Clement,St John,St Lawrence,St Martin,St Mary,St Ouen,St Peter,St Saviour,Trinity,Grouville",
-    status: "COMPLETE"
-  },
-  {
-    name: "Jersey Legal French",
-    i: 264,
-    min: 4,
-    max: 20,
     d: "lnrt",
     m: 0,
     b: "St Helier,St Brelade,St Clement,St John,St Lawrence,St Martin,St Mary,St Ouen,St Peter,St Saviour,Trinity,Grouville",
@@ -2258,7 +2248,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Chur,Ilanz,Domat/Ems,Felsberg,Flims,Laax,Trimmis,Untervaz,Zizers,Sargans,Bad Ragaz,Maienfeld,Landquart,Davos,Arosa,Klosters,Luzein,Schiers,Seewis,Jenaz,Fideris,Conters,Igis,Mastrils,Walenstadt,Albula Valley,Surses,Bergün,Filisur,Savognin,Bivio,Tinizong,Marmorera,Preda,Tiefencastel,Schmitten,Brinauls,Bargun",
+    b: "Chur,St. Moritz,Samedan",
     status: "COMPLETE"
   },
   {
@@ -2918,8 +2908,8 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "nic-GH",
     m: 0,
-    b: "Baoding,Wanning,Lingshui,Ding'an,Tunchang,Chengmai,Qionghai,Ledong,ChengmaiCounty,WanningCity,LingshuiCounty",
-    status: "COMPLETE"
+    b: "Baoding,Wanning,Lingshui,Ding'an,Tunchang,Chengmai,Qionghai,Ledong",
+    status: "WAITING"
   },
   {
     name: "Central Transdanubian",
@@ -3239,16 +3229,6 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Sark,La Seigneurie,Guernsey,Jersey,Saint Ouen,Saint Helier,Saint Brelade,Saint Clement,Saint John,Saint Lawrence,Saint Martin,Saint Mary,Saint Peter,Saint Saviour,Trinity,Grouville,Alderney,Auregnais,Burhou,Ortac,Les Casquets,Braye,Longis,Mannez,La Banque,Newtown,Crabby,Sayle,Quesnard Point,Fort Clonque,Fort Tourgis,Fort Albert,Fort Corbleugh,Fort Houmet Herbe,Fort Raz,Fort Doyle,Fort Grosnez,Fort Belgrave,Fort Victoria,Fort Essex",
-    status: "COMPLETE"
-  },
-  {
-    name: "Central Veps",
-    i: 1490,
-    min: 4,
-    max: 14,
-    d: "lnrt",
-    m: 0,
-    b: "Petrozavodsk,Kondopoga,Medvezhyegorsk,Segezha,Pitkyaranta,Sortavala,Lahdenpohja,Imatra,Joutseno,Lappeenranta,Savonlinna,Varkaus,Pieksämäki,Jyväskylä,Mikkeli,Heinola,Sysmä,Hämeenlinna,Lahti,Kouvola,Kotka,Hamina,Loviisa,Porvoo,Lohja,Hyvinkää,Vytegra,Podporozhye,Boksitogorsk,Lodeynoye Pole,Pikalyovo,Tikhvin,Chudovo,Malaya Vishera,Novaya Ladoga,Shapki,Babayevo,Vologda,Cherepovets,Kirillov,Belozersk,Pudozh,Voznesenye,Shyoltozero,Rybreka",
     status: "COMPLETE"
   },
   {
@@ -3602,16 +3582,6 @@ export const europeNameBases: NameBase[] = [
     status: "COMPLETE"
   },
   {
-    name: "Meadow Mari Proper",
-    i: 2230,
-    min: 4,
-    max: 16,
-    d: "lnrt",
-    m: 0,
-    b: "Yoshkar-Ola,Kozmodemyansk,Volzhsk,Zvenigovo,Sernur,Orshanka,Kilemary,Mari-Turek,Kuzhener,Novy Toryal,Medvedevo,Kiknur,Tonshaevo,Tuzha,Yaransk,Alikovo,Bogolyubovo,Fedorkino,Gornomar,Kalinino,Korkatovo,Mochalishche,Pektuban,Solnechny,Vasilsursk,Troitsky,Semyonka,Santala,Lipsha,Yunger,Kozlan,Mariets,Shoybulatovo,Krasny Kust,Bolshoy Kundysh,Maly Kundysh,Toksaeb,Paysetola,Shalatayka",
-    status: "COMPLETE"
-  },
-  {
     name: "Kochevo",
     i: 2250,
     min: 4,
@@ -3632,16 +3602,6 @@ export const europeNameBases: NameBase[] = [
     status: "COMPLETE"
   },
   {
-    name: "Komi-Permyak",
-    i: 2255,
-    min: 4,
-    max: 17,
-    d: "lnrt",
-    m: 0,
-    b: "Kudymkar,Gaynya,Zarechye,Kizel,Chermoz,Yusva,Karsovay,Ust-Kizel,Biserovo,Zapolye,Krasnovo,Kochevo,Verkhnyaya Gaynya,Pelym,Voyvozh,Sosnogorsk,Pechora,Usinsk,Inta,Vorkuta,Syktyvkar,Ust-Kulom,Vuktyl,Troitsko-Pechorsk,Yarega,Aikino,Izhma,Ust-Tsilma,Ust-Usa,Ust-Shchuger",
-    status: "COMPLETE"
-  },
-  {
     name: "Konda Khanty",
     i: 2260,
     min: 4,
@@ -3658,7 +3618,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "nic-GH",
     m: 0,
-    b: "Seredala,Moruf,Mosomdura,Burupmakot,Tokuni,Marub,Kwer,Seradela,Yahukimo,Digul River,Becking River,Eilanden River,Kopayap,Urajin,Awbono,Bayono,Enamesi,Densar",
+    b: "Port Moresby,Lae,Madang",
     status: "COMPLETE"
   },
   {
@@ -3858,7 +3818,7 @@ export const europeNameBases: NameBase[] = [
     max: 17,
     d: "lnrt",
     m: 0,
-    b: "Ruzaevka,Kovylkino,Lyambir,Zubova Polyana,Temnikov,Alatyr,Chamzinka,Kadoshkino,Torbeevo,Yavas,Kochkurovo,Staroye Shaygovo,Dublyany,Bolshoye Ignatovo,Saratov,Krasny Kut,Bazarny Karbal,Yekaterinovka,Novye Burasy,Inza,Barysh,Batken,Minkush,Kvarkeno,Saransk,Komsomolsk,Penza,Mokshan,Krasnoslobodsk,Insar,Atyashevo,Ichalkovo,Romodanovo,Ardatov,Nizhny Novgorod,Lukoyanov,Pochinki,Bolshoye Boldino,Kuznetsk,Nikolsk,Voznesensky,Bolsheignatovo,Atyuryevo,Bolshaya Polyana,Staroshaygovsky,Purmysh,Shingary,Sabantuy,Chad,Kemlya,Siaли",
+    b: "Saransk,Ruzaevka,Ardatov",
     status: "COMPLETE"
   },
   {
@@ -3868,7 +3828,7 @@ export const europeNameBases: NameBase[] = [
     max: 17,
     d: "lnrt",
     m: 0,
-    b: "Ruzaevka,Kovylkino,Lyambir,Zubova Polyana,Temnikov,Alatyr,Chamzinka,Kadoshkino,Torbeevo,Yavas,Kochkurovo,Staroye Shaygovo,Dublyany,Bolshoye Ignatovo,Penza,Mokshan,Kamenka,Bessonovka,Narovchat,Zarechny,Kuzovatovo,Inza,Bavly,Tamchi,Saransk,Komsomolsk,Krasnoslobodsk,Insar,Atyashevo,Ichalkovo,Romodanovo,Ardatov,Nizhny Novgorod,Lukoyanov,Pochinki,Bolshoye Boldino,Kuznetsk,Nikolsk,Voznesensky,Bolsheignatovo,Atyuryevo,Bolshaya Polyana,Staroshaygovsky,Purmysh,Shingary,Sabantuy,Chad,Kemlya,Siaли",
+    b: "Saransk,Ruzaevka,Ardatov",
     status: "COMPLETE"
   },
   {
@@ -4178,7 +4138,7 @@ export const europeNameBases: NameBase[] = [
     max: 16,
     d: "lnrt",
     m: 0,
-    b: "Yaransk,Znamenka,Opytnoye Pole,Salobelyak,Nikulyata,Kugusherga,Nikola,Serdezh,Karaksha,Pishtan,Pervomayskoye,Demino,Lum,Urtma,Kugalki,Shkalanka,Savichi,Pushkino,Enger,Mari-Ushem,Rozhdestvenskoye,Lom,Verkhouslino,Vysokovo,Ivanovo,Tarasovo,Pakhtaevo,Olinskie,Veshchevo,Shulkomuchaksh,Malovitlino 3,Shagadaki,Baranovo,Mari-Dubniki,Shalagino,Gorushki,Beryaki,Bolshaya Karaksha,Ivanai,Mari-Vaskino,Yuley,Mironovo,Ryzhakovo,Shirkino,Toktai,Titovo,Lyumet-Pole,Bolshaya Layka,Malovitlino 2,Pobeknur,Simanichi,Belousovo,Mitrofanovo,Purty,Shchegly,Ognevovo,Bolshie Shuvary,Katanur,Mityushi,Shariki,Bannovo,Khmelevka,Bakalda,Vorotilixa,Urbezh-Kurbatovo,Maloe Panchino,Kiknur,Russkie Krai,Shapta,Tsekeyevo,Kokshaga,Makarye,Potnyak,Tyryshkino,Ulesh,Pizhanchurga,Panchurga,Luzhanka,Vahtranga,Turusinovo,Pelesnur,Paderino,Bolshoe Sharygino,Maloe Sharygino,Bolshoy Shudum,Maly Shudum,Mariyskaya Tolsheva,Russkaya Tolsheva,Shudumary,Yulyal,Lnozavod,Melniki,Mureevo,Abramovo,Kuknur,Kushnur,Putinovo,Sanchursk,Lumpanur,Matvinur,Marinskaya Patya,Pigozino,Smetanino,Lopanur,Korlyaki,Ikhta,Zimnyachka",
+    b: "Yoshkar-Ola,Cheboksary,Kazan",
     status: "COMPLETE"
   },
   {
@@ -4692,86 +4652,6 @@ export const europeNameBases: NameBase[] = [
     status: "COMPLETE"
   },
   {
-    name: "Benasquese (Benasque Valley)",
-    i: 23004,
-    min: 4,
-    max: 15,
-    d: "lnrt",
-    m: 0,
-    b: "Benasque,Campo,Graus,Estadilla,Capella,Fonz,Monzón,Barbastro,Almudévar,Tierz,La Sotonera,Robres,Monflorite,Lupiñén-Ortilla,Albero Alto,Nueno,Puertolas,El Grado,Arén,Secastilla,Sopeira,Chía,Peraltilla,Laspuña,Chistau,Benasquesek,Benasqueset,Benasquesep,Benasquesem,Benasquesen,Benasqueses,Benasqueser,Benasquesel,Benasquesed,Benasqueseg",
-    status: "COMPLETE"
-  },
-  {
-    name: "Judeo-Italian (Standard)",
-    i: 23005,
-    min: 4,
-    max: 13,
-    d: "lnrt",
-    m: 0,
-    b: "Roma,Milano,Napoli,Torino,Palermo,Genova,Bologna,Firenze,Catania,Bari,Venezia,Verona,Padova,Trieste,Parma,Modena,Perugia,Livorno,Ancona,Cagliari,Sassari,Oristano,Nuoro,Alghero,Trapani,Agrigento,Messina,Siracusa,Ragusa,Enna,Caltanissetta,Taranto,Brindisi,Lecce,Foggia,Caserta,Salerno,Avellino,Benevento,Campobasso,Isernia,Termoli,Vasto,Chieti,Pescara,Teramo,L'Aquila,Rieti,Viterbo,Civitavecchia,Frosinone,Latina",
-    status: "COMPLETE"
-  },
-  {
-    name: "Judeo-Mantuan (Lombardy)",
-    i: 23006,
-    min: 4,
-    max: 22,
-    d: "lnrt",
-    m: 0,
-    b: "Mantova,Brescia,Bergamo,Cremona,Lodi,Pavia,Vigevano,Codogno,Somma Lombardo,Magenta,Abbiategrasso,Legnano,Busto Arsizio,Gallarate,Saronno,Asola,Castel Goffredo,Guidizzolo,Marmirolo,Ostiglia,Quistello,Rodigo,Sabbioneta,San Giorgio di Mantova,Sermide,Sustinente",
-    status: "COMPLETE"
-  },
-  {
-    name: "Judeo-Piedmontese (Turin)",
-    i: 23007,
-    min: 3,
-    max: 17,
-    d: "lnrt",
-    m: 0,
-    b: "Torino,Asti,Alessandria,Novara,Cuneo,Vercelli,Biella,Verbania,Domodossola,Borgosesia,Arona,Stresa,Omegna,Borgomanero,Ghemme,Acqui Terme,Casale Monferrato,Fossano,Saluzzo,Bra,Alba,Moncalieri,Rivoli,Collegno,Nichelino,Settimo Torinese,Chieri,Carmagnola,Ivrea,Aosta,Piedmontese,Giudeo,Pinerolo,Rivarolo,Jkese,JudeoPiedmonteset,Jtese,Jpese,Jmese",
-    status: "COMPLETE"
-  },
-  {
-    name: "Molisan (Molise)",
-    i: 23011,
-    min: 4,
-    max: 23,
-    d: "lnrt",
-    m: 0,
-    b: "Campobasso,Isernia,Termoli,Boiano,Larino,Agnone,Venafro,Riccia,Trivento,Sepino,Frosolone,Baranello,Vinchiaturo,Gambatesa,Guardialfiera,Guglionesi,Montenero di Bisaccia,San Martino in Pensilis,Santa Croce di Magliano,Ururi,Portocannone,Montecilfone,Acquaviva Collecroce,Montemitro,San Felice del Molise,Capracotta,Pescopennataro,Belmonte del Sannio,Castel del Giudice,Castel San Vincenzo,Rocchetta a Volturno,Colli a Volturno,Fornelli,Pozzilli,Scapoli,Filignano,Acquaviva d'Isernia,Longano,Macchia d'Isernia,Montaquila,Monteroduni,Pettoranello del Molise,Pietrabbondante,Pizzone,Poggio Sannita,Sant'Agapito,Sant'Angelo del Pesco,Sant'Elena Sannita,Santa Maria del Molise,Sessano del Molise,Sesto Campano,Vastogirardi",
-    status: "COMPLETE"
-  },
-  {
-    name: "Moselle Romance (Lorraine)",
-    i: 23012,
-    min: 4,
-    max: 20,
-    d: "lnrt",
-    m: 0,
-    b: "Metz,Thionville,Luxembourg,Étain,Longwy,Briey,Audun-le-Tiche,Audun-le-Roman,Sierck-les-Bains,Boulay,Bouzonville,Saint-Avold,Forbach,Sarreguemines,Bitche,Sarrebourg,Lunéville,Nancy,Pont-à-Mousson,Villerupt,Aumetz,Rosport",
-    status: "COMPLETE"
-  },
-  {
-    name: "Moldavian (Moldova)",
-    i: 23013,
-    min: 4,
-    max: 11,
-    d: "lnrt",
-    m: 0,
-    b: "Chișinău,Bălți,Tiraspol,Bender,Cahul,Ungheni,Soroca,Orhei,Dubăsari,Călărași,Hîncești,Nisporeni,Căușeni,Strășeni,Ialoveni,Edineț,Briceni,Ocnița,Dondușeni,Drochia,Fălești,Glodeni,Rîșcani,Sîngerei,Telenești,Moldaviank,Moldaviant,Moldavianp,Moldavianm,Moldaviann,Moldavians,Moldavianr,Moldavianl,Moldaviand,Moldaviang,Moldavianb",
-    status: "COMPLETE"
-  },
-  {
-    name: "Judeo-Aragonese (Aragon)",
-    i: 23014,
-    min: 4,
-    max: 25,
-    d: "lnrt",
-    m: 0,
-    b: "Zaragoza,Huesca,Jaca,Calatayud,Tarazona,Alcañiz,Teruel,Daroca,Monzón,Barbastro,Fraga,Caspe,Albalate del Arzobispo,Ariza,Borja,Cariñena,Ejea de los Caballeros,Epila,Gallocanta,La Almunia de Doña Godina,Magallón,Maluenda,Paniza,Ricla,La Puebla de Valverde,Sástago,Tauste,Villafeliche,Alcaniz,Belchite",
-    status: "COMPLETE"
-  },
-  {
     name: "Welsh",
     i: 24638,
     min: 4,
@@ -5118,7 +4998,7 @@ export const europeNameBases: NameBase[] = [
     max: 16,
     d: "lnrt",
     m: 0,
-    b: "Nerdva,Leninsk,Mazunina,Podgora,Pronina,Pyatino,Yakina,Kudymkar,Inva,Kosa,Kochevo,Zyuzdino,Afanasyevo,Yazva,On,Lenin rural settlement,Kudymkarsky District,Perm Krai,Leninskoye,Leninsky",
+    b: "Syktyvkar,Ukhta,Vorkuta",
     status: "COMPLETE"
   },
   {
@@ -5278,7 +5158,7 @@ export const europeNameBases: NameBase[] = [
     max: 12,
     d: "lnrt",
     m: 0,
-    b: "Sörkaitum,Jokkmokk,Porjus,Vuollerim,Boden,Gällivare,Arvidsjaur,Luleå,Kiruna,Pajala,Övertorneå,Haparanda,Unna tjerusj,Jåhkåmåhkke,Dálvvadis,Lilla Luleälven,Lule River,Laponia,Muttos,Padjelanta,Sarek,Stora Sjöfallet",
+    b: "Kiruna,Lulea,Gällivare",
     status: "COMPLETE"
   },
   {
@@ -5588,7 +5468,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Placentia,RedBay,ChateauBay,HenleyHarbour,SaintMalo,PortAuChoix,Tadoussac,SeptIles,LesEscoumins,Mingan,PetiteMecatina,Gaspe,Pabos,ChaleurBay,CapeBreton,StraitOfBelleIsle,Newfoundland,Labrador,LAnseAuxMeadows,BattleHarbour,Cartwright,Natashquan,HarringtonHarbour,BlancSablon,Schefferville,Matane,CapChat,SainteAnneDesMonts",
+    b: "Quebec City,Montreal,Sept-Iles",
     status: "COMPLETE"
   },
   {
@@ -5598,7 +5478,7 @@ export const europeNameBases: NameBase[] = [
     max: 15,
     d: "lnrt",
     m: 0.26,
-    b: "Bergen,Schraalenburgh,Hackensack,Passaic,Paterson,Hoboken,JerseyCity,Suffern,Ringwood,Albany,Kinderhook,Catskill,Schenectady,Ramapo,Teaneck,Englewood,Paramus,Mahwah,Acquackanonk,Tappan,Communipaw,Pavonia,OldBergen,MidlandPark,ProspectPark,Closter,Demarest,Cresskill,Dumont,Bergenfield,FairLawn,GlenRock,Hawthorne,HoHoKus,Waldwick,Allendale,Wyckoff,FranklinLakes,Oakland,Wanaque,Ridgewood,Jersey City,Newark,Trenton,Princeton,New Brunswick,Somerville,Bridgewater,Morristown,Elizabeth,Union,Plainfield,Summit,Westfield,Cranford,Rahway,Linden,Perth Amboy,Sayreville,Middlesex,South River,Spotswood,Helmetta,Jamesburg,Monroe Township,Manalapan,Freehold,Howell,Brick,Toms River,Lakewood,Jackson,Englishtown",
+    b: "Saint Helier,St. Brelade,St. Saviour",
     status: "COMPLETE"
   },
   {
@@ -5618,7 +5498,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Mogadishu,Genale,Villabruzi,ItalianSomaliland,MogadishuRegion,Mogadiscio,ItalianSomalilandColony,MogadishuCapital,ItalianSomalia,SomaliaPidginItalian",
+    b: "Mogadishu,Genale,Villabruzi,Mogadiscio",
     status: "COMPLETE"
   },
   {
@@ -5688,7 +5568,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Borgarmålet,Bolgatanga,Bafatá,Yola,Bouaké,Tchibanga,Kumasi,Parakou,Maiduguri,Katsina,Gashua,Abéché,Kubau,Dapaong,Dédougou,Tahoua,Buea,Tambacounda,Luba,Gabú,Faranah,Ngaoundéré,Umuahia,Nkongsamba,Brikama,Moundou,Damaturu,Owerri,Daloa,Bissau,Abidjan,Praia,Ouagadougou,Porto-Novo,Kano,Lomé,Koidu,Koudougou,Tema,Bamenda,Basse,Niamey,Accra,Ségou,Mopti,Kumba,Bertoua,Bauchi,Tenkodogo,Cotonou,Monrovia,Jos,Borgarmletk,Borgarmlett,Borgarmletp,Borgarmletm,Borgarmletn,Borgarmlets,Borgarmletr,Borgarmletl,Borgarmletd,Borgarmletg,Borgarmletb",
+    b: "Sarpsborg,Fredrikstad,Halden",
     status: "COMPLETE"
   },
   {
@@ -5698,7 +5578,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Bozal Spanish,Canterbury,Soroca,The Hague,Viljandi,Daugavpils,Patras,Graz,Helsingør,Dubrovnik,Catania,Aberystwyth,Lisburn,Szeged,Mosta,Sliema,Akureyri,Zadar,Drammen,Kópavogur,Faro,Celje,Nice,Tuzla,Cetinje,Daegu,Qingdao,Rason,Ghent,Berlin,Warsaw,Madrid,Malmö,Paris,Düsseldorf,Lucerne,Granada,Amsterdam,Málaga,Hradec Králové,Bydgoszcz,Gdansk,London,Bristol,Seville,Naples,Aveiro,Poznan,Tromsø,St. Gallen,Krakow,Liverpool,Ostrava,BozalSpanishk,BozalSpanisht,BozalSpanishp,BozalSpanishm,BozalSpanishn,BozalSpanishs,BozalSpanishr,BozalSpanishl,BozalSpanishd,BozalSpanishg,BozalSpanishb",
+    b: "Havana,Santiago de Cuba,Matanzas",
     status: "COMPLETE"
   },
   {
@@ -5708,7 +5588,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Duvle-Wano Pidgin,Vanimo,Navua,Majuro,Ouvea,Tabubil,Kavieng,Nukulaelae,Tabiteuea,Chuuk,Newcastle,Nibok,Samamea,Bora-Bora,Koror,Norfolk,Kairuku,Belep,Denigomodu,Angaur,Baiti,Rabaul,Betio,Yap,Pangai,Dumbéa,Kokopo,Cul de Sac,Maho Reef,Cockburn Town,Ocho Ríos,Bridgetown,Falmouth,Saint-Marc,Port-au-Prince,Oistins,Marsh Harbour,Crane,Freeport,Speightstown,Harbour Island,Point Fortin,Santa Cruz,San Fernando,Dunmore Town,Chaguanas,Hastings,Arima,Holguín,Cienfuegos,Bathsheba,Camagüey,Gonaïves,Scarborough,Duvle,Wano,DuvleWano,Kanggup,Balingga,Talitoli,Dangua,Tariku,VanDaalen,Hulu,Kisor,DuvleWanoPidgink,Dkgin,DuvleWanoPidgint",
+    b: "Jayapura,Wamena,Timika",
     status: "COMPLETE"
   },
   {
@@ -5718,7 +5598,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Français Tirailleur,Kenema,Ngaoundéré,San-Pédro,Praia,Gagnoa,Koudougou,Cape Coast,Onitsha,Gwoza,Bafatá,Yamoussoukro,Tamale,Geidam,Aba,Parakou,Potiskum,Sarh,Gashua,Louga,Cotonou,Dabai,Kumba,Tahoua,Wa,Cacheu,Evinayong,Garoua,Bissau,Gbarnga,Bouaké,Conakry,Ségou,Kankan,Timbuktu,Kumasi,Basse,Kaolack,Niamey,Kano,Nouakchott,Kaduna,Gusau,Sokodé,Bamako,Porto-Novo,Tema,Zaria,Ziguinchor,Monrovia,FranaisTirailleurk,FranaisTirailleurt,FranaisTirailleurp,FranaisTirailleurm,FranaisTirailleurn,FranaisTirailleurs,FranaisTirailleurr,FranaisTirailleurl,FranaisTirailleurd,FranaisTirailleurg,FranaisTirailleurb",
+    b: "Dakar,Saint-Louis,Thiès",
     status: "COMPLETE"
   },
   {
@@ -5728,7 +5608,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Italian Eritrean,Panevėžys,České Budějovice,Rotterdam,Espoo,Rennes,Mogilev,Differdange,York,Tiraspol,Prilep,Tetovo,Zadar,Cluj-Napoca,Tromsø,Dresden,Zürich,Patras,Mykolaiv,Rakvere,Mostar,Heraklion,Tallinn,Asau,Bora-Bora,Butaritari,Vanimo,Tauranga,Strasbourg,Tampere,Lyon,Granada,Nice,Seville,Paris,Kópavogur,Madrid,Málaga,Turin,Berlin,Zurich,Prague,Trondheim,Waterford,Linz,Ghent,Warsaw,The Hague,Düsseldorf,Liberec,Naples,Hradec Králové,Liverpool,Wroclaw,ItalianEritreank,ItalianEritreant,ItalianEritreanp,ItalianEritreanm,ItalianEritreann,ItalianEritreans,ItalianEritreanr,ItalianEritreanl,ItalianEritreand,ItalianEritreang,ItalianEritreanb",
+    b: "Asmara,Massawa,Keren",
     status: "COMPLETE"
   },
   {
@@ -5738,7 +5618,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Mediterranean Lingua Franca,Daru,Ebeye,Mare,Ok Tedi,Lorengau,Nui,Pangai,Pohnpei,Canberra,Uaboe,Moorea,Melekeok,Kundiawa,Luganville,Tulagi,Trobriand,Nibok,Ngerulmud,Denigomodu,Kimbe,Bikenibeu,Majuro,Avarua,Auckland,Asau,Punaauia,Spanish Town,Saveta,Port-au-Prince,Montego Bay,Nassau,Cul de Sac,Andros Town,Ocho Ríos,Port Antonio,Fort-Liberté,Maho Reef,West End,Havana,Falmouth,Bathsheba,Marsh Harbour,Harbour Island,Holetown,Speightstown,Bridgetown,Kingston,Matanzas,Guantánamo,Oistins,Christ Church,Couva,Tera Cora,MediterraneanLinguaFrancak,MediterraneanLinguaFrancat,MediterraneanLinguaFrancap,MediterraneanLinguaFrancam,MediterraneanLinguaFrancan,MediterraneanLinguaFrancas,MediterraneanLinguaFrancar,MediterraneanLinguaFrancal,MediterraneanLinguaFrancad,MediterraneanLinguaFrancag,MediterraneanLinguaFrancab",
+    b: "Malta,Tunis,Algiers",
     status: "COMPLETE"
   },
   {
@@ -5748,7 +5628,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Michif,Aba,Parakou,Tsévié,Fada N'Gourma,Gashua,Louga,Koulamoutou,Mekelle,Zaria,Tahoua,Wa,Kumasi,Luba,Cotonou,Faranah,Nzérékoré,Kaolack,Nkongsamba,Sekondi,Moundou,Yendi,Korhogo,Ife,Tema,Oyo,Kurfi,Kakata,Gbarnga,Lafia,Bamako,Bissau,Kankan,Tambacounda,Abidjan,Daloa,Katsina,Man,Bouaké,Lomé,Brikama,Mopti,Koidu,Ouagadougou,Sunyani,Kumba,Dakar,Niamey,Freetown,Bertoua,Ségou,Michifk,Michift,Michifp,Michifm,Michifn,Michifs,Michifr,Michifl,Michifd,Michifg,Michifb",
+    b: "St. Laurent,St. Eustache,St. Ambroise,Batoche,Duck Lake,St. Louis,Yorkton,Regina,Saskatoon,Round Prairie,Cypress Hills,Qu Appelle,Fort Qu Appelle,Lebret,Willow Bunch,St. Victor,Camperville,Duck Bay,St. Lazare,Belcourt,Ile-a-la-Crosse,Green Lake,Beauval,Buffalo Narrows,Pinehouse,Meadow Lake,Debden,Big River,Prince Albert,North Battleford,Archerwill,Cochin,Cumberland House,La Ronge,Lac La Biche",
     status: "COMPLETE"
   },
   {
@@ -5758,7 +5638,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Missingsch,Bafatá,Yola,N'Djamena,Bolgatanga,Aba,Parakou,Gao,Bamenda,Gashua,Louga,Gbarnga,Koulikoro,Lafia,Tahoua,Wa,Banjul,Yaoundé,Gombe,Faranah,Marte,Saint-Louis,Nkongsamba,Jos,Moundou,Lealui,Boké,Ife,Abidjan,Bissau,Bobo-Dioulasso,Dakar,Daloa,Jalingo,Cotonou,Warri,Tambacounda,Katsina,Kaolack,Koidu,Timbuktu,Maiduguri,Ségou,Bauchi,Basse,Man,Monrovia,Porto-Novo,Yamoussoukro,Gusau,Tamale,Thiès,Missingschk,Missingscht,Missingschp,Missingschm,Missingschn,Missingschs,Missingschr,Missingschl,Missingschd,Missingschg,Missingschb",
+    b: "Hamburg,Bremen,Lubeck",
     status: "COMPLETE"
   },
   {
@@ -5768,7 +5648,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Mohawk Dutch,Grodno,Brno,Mogilev,Évora,Belfast,Nantes,Prilep,Herceg Novi,Debrecen,Zaporizhzhia,Skopje,Omagh,Pécs,Gdańsk,Düsseldorf,Mykolaiv,Bari,Bangor,Telavi,Tallinn,Tartu,Mostar,Pleven,Zrenjanin,Manus,Perth,Lifou,Marseille,Paris,Florence,Granada,Barcelona,Stavanger,Liverpool,Seville,Stuttgart,Nice,Linköping,Tromsø,Milan,Prague,Munich,Leoben,Faro,Bristol,Chur,Turin,Berlin,Szczecin,Lyon,Edinburgh,Dublin,Birmingham,MohawkDutchk,MohawkDutcht,MohawkDutchp,MohawkDutchm,MohawkDutchn,MohawkDutchs,MohawkDutchr,MohawkDutchl,MohawkDutchd,MohawkDutchg,MohawkDutchb",
+    b: "Albany,New York,Chicago",
     status: "COMPLETE"
   },
   {
@@ -5778,7 +5658,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Negerhollands,Okigwe,Fada N'Gourma,Gwoza,Bafatá,Yola,Makokou,Bobo-Dioulasso,Aba,Parakou,Dosso,Rijau,Cotonou,Louga,Bitam,Niamey,Ambam,Sekondi,Wa,Kissidougou,Korhogo,Awka,Tema,Yusufari,Aksum,Katsina,Yamoussoukro,Moundou,Kingston,Spanish Town,Portmore,Maho Reef,Gonaïves,Port Antonio,Port-au-Prince,Brievengat,Harbour Island,Santa Clara,Port of Spain,Saint-Marc,Cockburn Town,Jérémie,Bridgetown,Andros Town,West End,Willemstad,Fort-Liberté,Cul de Sac,Dunmore Town,Upper Prince's Quarter,Scarborough,Oistins,Crane,Cienfuegos,Nassau,Negerhollandsk,Negerhollandst,Negerhollandsp,Negerhollandsm,Negerhollandsn,Negerhollandss,Negerhollandsr,Negerhollandsl,Negerhollandsd,Negerhollandsg,Negerhollandsb",
+    b: "Charlotte Amalie,St. Thomas,St. John",
     status: "COMPLETE"
   },
   {
@@ -5788,7 +5668,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Negro Dutch,Oxford,Utrecht,Daugavpils,Narva,Bergen,Dubrovnik,Esbjerg,Cluj-Napoca,Verona,Szeged,Belfast,Poznań,Birkirkara,Reykjavík,České Budějovice,Rijeka,Kópavogur,Gdańsk,Randers,Coimbra,Tuzla,Lyon,Budva,Misima,Auki,Mount Hagen,Dunedin,Bern,Valencia,Bordeaux,Paris,Strasbourg,Leipzig,Nice,Hamburg,Berlin,Toulouse,Amsterdam,Ghent,Málaga,Milan,Birmingham,Granada,Glasgow,Stockholm,Turin,Nantes,Uppsala,Cologne,Linz,Reykjanesbær,Bologna,Krakow,NegroDutchk,NegroDutcht,NegroDutchp,NegroDutchm,NegroDutchn,NegroDutchs,NegroDutchr,NegroDutchl,NegroDutchd,NegroDutchg,NegroDutchb",
+    b: "Paramaribo,Albina,Nieuw Nickerie",
     status: "COMPLETE"
   },
   {
@@ -5798,7 +5678,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Russenorsk,Bafatá,Yola,N'Djamena,Bolgatanga,Aba,Parakou,Gao,Bamenda,Gashua,Louga,Gbarnga,Koulikoro,Lafia,Tahoua,Wa,Banjul,Yaoundé,Gombe,Faranah,Marte,Saint-Louis,Nkongsamba,Jos,Moundou,Lealui,Boké,Ife,Basseterre,Spanish Town,Havana,Ocho Ríos,Cap-Haïtien,Andros Town,Tortola,Freeport,Maho Reef,Jérémie,Holetown,Dunmore Town,Holguín,Cul de Sac,Saveta,Marsh Harbour,Falmouth,Hastings,Chaguanas,Christ Church,Crane,Brievengat,Upper Prince's Quarter,Kingston,Saint-Marc,San Fernando,Alice Town,Russenorskk,Russenorskt,Russenorskp,Russenorskm,Russenorskn,Russenorsks,Russenorskr,Russenorskl,Russenorskd,Russenorskg,Russenorskb",
+    b: "Murmansk,Arkhangelsk,Norilsk",
     status: "COMPLETE"
   },
   {
@@ -5808,7 +5688,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Simplified Italian of Libya,Belfast,Celje,Birkirkara,Shkodër,Reykjavík,Limerick,Rijeka,Belgrade,Gdańsk,Antwerp,Coimbra,Podgorica,Lyon,Groningen,Budva,Soroca,Odesa,Ísafjörður,Zenica,Daugavpils,Debrecen,Toulon,Liège,Dubrovnik,Cologne,Salzburg,Leicester,Valencia,Helsinki,Nice,Strasbourg,Florence,Wroclaw,Leeds,Palermo,Málaga,Paris,Esbjerg,Milan,Berlin,Bristol,Hamburg,Leipzig,Malmö,Liberec,Madrid,Aveiro,Linköping,Naples,Warsaw,Funchal,Norrköping,SimplifiedItalianofLibyak,SimplifiedItalianofLibyat,SimplifiedItalianofLibyap,SimplifiedItalianofLibyam,SimplifiedItalianofLibyan,SimplifiedItalianofLibyas,SimplifiedItalianofLibyar,SimplifiedItalianofLibyal,SimplifiedItalianofLibyad,SimplifiedItalianofLibyag,SimplifiedItalianofLibyab",
+    b: "Tripoli,Benghazi,Misrata",
     status: "COMPLETE"
   },
   {
@@ -5818,7 +5698,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Skepi Dutch Creole,Jost Van Dyke,Hillsborough,Castries,Charlestown,Anegada,Freeport,Micoud,Arima,Philipsburg,Santa Rosa,Bellem,Plymouth,Sauteurs,Governor's Harbour,Kew,Portsmouth,St. George's,Saint James,All Saints,Victoria,Sandy Ground,Basseterre,Liberta,Oistins,Montego Bay,Simpson Bay,Ocho Rios,Düsseldorf,Toulouse,Tampere,Marseille,Nice,Strasbourg,Trondheim,Wroclaw,Seville,Manchester,London,Málaga,Lisbon,Munich,Gdansk,Stuttgart,Reykjanesbær,Frankfurt,Ostrava,Barcelona,Szczecin,Poznan,Bydgoszcz,Florence,Hradec Králové,Birmingham,Edinburgh,SkepiDutchCreolek,SkepiDutchCreolet,SkepiDutchCreolep,SkepiDutchCreolem,SkepiDutchCreolen,SkepiDutchCreoles,SkepiDutchCreoler,SkepiDutchCreolel,SkepiDutchCreoled,SkepiDutchCreoleg,SkepiDutchCreoleb",
+    b: "Georgetown,New Amsterdam,Linden",
     status: "COMPLETE"
   },
   {
@@ -5828,7 +5708,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "West Greenlandic Pidgin,Abovyan,Ashtarak,Khasavyurt,Ijevan,Balakan,Goris,Naftalan,Shamakhi,Mahačkala,Stepanakert,Krasnodar,Gabala,Novorossiysk,Shushi,Stavropol,Yevlakh,Magas,Derbent,Qonagkend,Gold Coast,Palmerston North,Honiara,Tamuning,Nuku'alofa,Raiatea,Darwin,Lautoka,Kaspiysk,Batumi,Kobuleti,Zugdidi,Grozny,Poti,Kizilyurt,Ochamchire,Sukhumi,Karabulaq,Makhachkala,Nalchik,Sighnaghi,Akhaltsikhe,Storozhevaya,Mtskheta,Telavi,Izberbash,Tbilisi,Rustavi,Malgobek,Karachayevsk,Gudermes,Kardonikskaya,Shali,Vladikavkaz,WestGreenlandicPidgink,WestGreenlandicPidgint,WestGreenlandicPidginp,WestGreenlandicPidginm,WestGreenlandicPidginn,WestGreenlandicPidgins,WestGreenlandicPidginr,WestGreenlandicPidginl,WestGreenlandicPidgind,WestGreenlandicPidging,WestGreenlandicPidginb",
+    b: "Nuuk,Sisimiut,Ilulissat",
     status: "COMPLETE"
   },
   {
@@ -5838,7 +5718,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Beni Snous,Tlemcen,Maghnia,Hammam Boughrana,Souahlia,Dar Yaghmouracene,Ouled Mimoun,Remchi,Sabra,Nedroma,Ghazaouet,Marsa Ben M'Hidi,Honaine,Béni Saf,Sidi Abdellah,Sidi Medjahed,Sidi Djillali,Sidi Bel Abbès,Oujda,El Aricha,Mascara,Saida,Aflou,Mecheria,Naâma,Aïn Sefra,benisnousdialectSprings,benisnousdialectCreek,benisnousdialectRidge,benisnousdialectHeights,benisnousdialectFalls,benisnousdialectBeach,benisnousdialectPoint,benisnousdialectBay,benisnousdialectGrove,Bab El Assa,Abombridge,Apilville,Amosview,Akadbridge,Amusbridge,Akagview,Aulbridge,Abokview,Anadbridge,Amidbridge,Abelbridge,Afonview,Augview,Animville,Akukbridge,BeniSnousdialecttown,BeniSnousdialectville,BeniSnousdialectburg,BeniSnousdialectview,BeniSnousdialectside",
+    b: "Tlemcen,Oran,Algiers",
     status: "COMPLETE"
   },
   {
@@ -5858,7 +5738,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Bezhta,Zugdidi,Quba,Xinaliq,Salekhard,Naftalan,Khachmaz,Pyatigorsk,Lahij,Nazran,Mahačkala,Balakan,Gabala,Laryak,Krasnodar,Goris,Kropotkin,Lagodekhi,Sumqayit,Kapan,Grozny,Sernovodsk,Armavir,Sighnaghi,Gakh,Anapa,Sochi,Shusha,Beslan,Batumi,Telavi,Terek,Tbilisi,Gori,Argun,Mtskheta,Gagra,Sukhumi,Khasavyurt,Borjomi,Kobuleti,Krymsk,Derbent,Buynaksk,Mozdok,Adygeysk,Timashevsk,Ardon,Baksan,Izberbash,Labinsk,Shali,Kizilyurt,Karachayevsk,Nalchik,Bezhtak,Bezhtat,Bezhtap,Bezhtam,Bezhtan,Bezhtas,Bezhtar,Bezhtal,Bezhtad,Bezhtag",
+    b: "Makhachkala,Grozny,Vladikavkaz",
     status: "COMPLETE"
   },
   {
@@ -5878,7 +5758,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Kabardian,Gabala,Telavi,Lahij,Yevlakh,Laryak,Hrazdan,Kropotkin,Shamakhi,Sochi,Qonagkend,Xinaliq,Balakan,Khachmaz,Vladimir,Salekhard,Stepanakert,Vanadzor,Makhachkala,Dedoplistskaro,Meghri,Zugdidi,Tskhinvali,Gyumri,Zagatala,Sukhumi,Poti,Hadrut,Malgobek,Argun,Sighnaghi,Samashki,Grozny,Gagra,Akhaltsikhe,Nartkala,Karachayevsk,Achkhoy-Martan,Izberbash,Batumi,Korenovsk,Ochamchire,Buynaksk,Mozdok,Gori,Kaspiysk,Cherkessk,Prokhladny,Gudermes,Karabulaq,Avtury,Krymsk,Labinsk,Nazran,Kabardiank,Kabardiant,Kabardianp,Kabardianm,Kabardiann,Kabardians,Kabardianr,Kabardianl,Kabardiand,Kabardiang,Kabardianb",
+    b: "Nalchik,Vladikavkaz,Grozny",
     status: "COMPLETE"
   },
   {
@@ -5888,7 +5768,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Mingrelian,Gagra,Khachmaz,Zugdidi,Tskhinvali,Quba,Xinaliq,Hrazdan,Salekhard,Naftalan,Pyatigorsk,Nazran,Lahij,Balakan,Mahačkala,Gabala,Laryak,Shushi,Krasnodar,Artashat,Gori,Martakert,Gyumri,Vanadzor,Dilijan,Derbent,Makhachkala,Anapa,Khasavyurt,Sighnaghi,Krymsk,Karachayevsk,Baksan,Telavi,Akhaltsikhe,Kaspiysk,Kobuleti,Borjomi,Sukhumi,Kardonikskaya,Shali,Izberbash,Storozhevaya,Terek,Grozny,Gudermes,Nalchik,Argun,Vladikavkaz,Abinsk,Avtury,Slavyansk-na-Kubani,Mingreliank,Mingreliant,Mingrelianp,Mingrelianm,Mingreliann,Mingrelians,Mingrelianr,Mingrelianl,Mingreliand,Mingreliang,Mingrelianb",
+    b: "Zugdidi,Poti,Batumi",
     status: "COMPLETE"
   },
   {
@@ -5918,7 +5798,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Tat,Yevlakh,Naftalan,Mahačkala,Krasnodar,Qonagkend,Novorossiysk,Gabala,Stavropol,Xinaliq,Magas,Derbent,Vladimir,Shamakhi,Quba,Salekhard,Tikhoretsk,Ijevan,Balakan,Zagatala,Gori,Shusha,Gyumri,Nazran,Ganja,Mingachevir,Rustavi,Martakert,Lomé,Banjul,Timbuktu,Daloa,Accra,Bertoua,Kankan,Abidjan,Kaolack,Korhogo,Kumasi,Ziguinchor,Koudougou,Niamey,Bamenda,Kayes,Nouakchott,Ouagadougou,Conakry,Man,Tambacounda,Mopti,Yamoussoukro,Porto-Novo,Tamale,Koidu,Tarrafal,Tatk,Tatt,Tatp,Tatm,Tatn,Tats,Tatr,Tatl,Tatd,Tatg",
+    b: "Baku,Ganja,Sumqayit",
     status: "COMPLETE"
   },
   {
@@ -5938,7 +5818,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Ubykh,Yevlakh,Lahij,Laryak,Gabala,Kropotkin,Qonagkend,Sochi,Xinaliq,Shamakhi,Vladimir,Khachmaz,Salekhard,Balakan,Stepanakert,Tikhoretsk,Abovyan,Anapa,Shaki,Tskhinvali,Armavir,Gurjaani,Lankaran,Krasnodar,Maykop,Borjomi,Ganja,Nazran,Abinsk,Tbilisi,Terek,Poti,Gori,Rustavi,Karachayevsk,Akhaltsikhe,Kardonikskaya,Izberbash,Urus-Martan,Makhachkala,Vladikavkaz,Derbent,Malgobek,Buynaksk,Zelenchukskaya,Karabulaq,Mozdok,Kizlyar,Tyrnyauz,Batumi,Shali,Timashevsk,Avtury,Gagra,Ubykhk,Ubykht,Ubykhp,Ubykhm,Ubykhn,Ubykhs,Ubykhr,Ubykhl,Ubykhd,Ubykhg,Ubykhb",
+    b: "Sochi,Adler,Krasnodar",
     status: "COMPLETE"
   },
   {
@@ -5948,7 +5828,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Almosan,Tchibanga,Conakry,Parakou,Fatick,Jalingo,Gashua,Koulikoro,Tougué,Dapaong,Kontagora,Tahoua,Wa,Franceville,Luba,Umuahia,Faranah,Zaria,Lafia,Nkongsamba,Yamoussoukro,Moundou,Porto-Novo,Ségou,Ife,Timbuktu,Farafenni,Lomé,Johannesburg,Pretoria,Pietermaritzburg,Bloemfontein,Nelspruit,East London,Kimberley,Maputo,Chingola,Welkom,George,Mmabatho,Lusaka,Vereeniging,Tembisa,Nampula,Harare,Gweru,Springbok,Kanye,Middelburg,Kabwe,Qacha's Nek,Livingstone,Mzuzu,Upington,Swakopmund,Almosank,Almosant,Almosanp,Almosanm,Almosann,Almosans,Almosanr,Almosanl,Almosand,Almosang,Almosanb",
+    b: "Montreal,Quebec City,Ottawa",
     status: "COMPLETE"
   },
   {
@@ -5958,7 +5838,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Cingali,Tchibanga,Conakry,Parakou,Fatick,Jalingo,Gashua,Koulikoro,Tougué,Dapaong,Kontagora,Tahoua,Wa,Franceville,Luba,Umuahia,Faranah,Zaria,Lafia,Nkongsamba,Yamoussoukro,Moundou,Porto-Novo,Ségou,Ife,Timbuktu,Farafenni,Lomé,Accra,Cotonou,Tema,Maiduguri,Katsina,Gbarnga,Koudougou,Kara,Freetown,Bissau,Kumasi,Ouagadougou,Kankan,Mopti,Dakar,Korhogo,Brikama,Bolama,Bauchi,Zinder,Nzérékoré,Nouakchott,Sikasso,Cingalik,Cingalit,Cingalip,Cingalim,Cingalin,Cingalis,Cingalir,Cingalil,Cingalid,Cingalig,Cingalib",
+    b: "Zurich,Geneva,Basel",
     status: "COMPLETE"
   },
   {
@@ -5968,7 +5848,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Csángó,Aba,Parakou,Tsévié,Fada N'Gourma,Gashua,Louga,Koulamoutou,Mekelle,Zaria,Tahoua,Wa,Kumasi,Luba,Cotonou,Faranah,Nzérékoré,Kaolack,Nkongsamba,Sekondi,Moundou,Yendi,Korhogo,Ife,Tema,Oyo,Kurfi,Kakata,Freetown,Abidjan,Bobo-Dioulasso,Bouaké,Bissau,Praia,Dakar,Bertoua,Kankan,Banjul,Bafatá,Porto-Novo,Kayes,Tambacounda,Saint-Louis,Warri,Jos,Thiès,Kano,Garoua,Sokodé,Gabú,Csngk,Csngt,Csngp,Csngm,Csngn,Csngs,Csngr,Csngl,Csngd,Csngg,Csngb",
+    b: "Cleja,Săbăoani,Pildești,Valea Seacă,Galbeni,Gioseni,Frumoasa,Oituz,Pustiana,Lespezi,Tărâța,Bahna,Cireșoaia,Ploscuțeni,Bălușești,Valea Mare,Nicolae Bălcescu,Arini,Ghimeș-Făget,Lunca de Sus,Lunca de Jos,Comănești,Dărmănești,Bacău,Roman,Onești,Moinești,Târgu Ocna",
     status: "COMPLETE"
   },
   {
@@ -5978,7 +5858,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Dené-Yeniseian,Plzeň,Glasgow,Viseu,Mogilev,Bordeaux,Esch-sur-Alzette,Prilep,Mariupol,Lyon,Kumanovo,Nyíregyháza,Reims,Trondheim,Hannover,Omagh,Armagh,Mykolaiv,Rijeka,Pärnu,Tallinn,Thessaloniki,Bonn,Daugavpils,Liverpool,Gdańsk,Dijon,Västerås,Verkhoyansk,Anadyr,Snezhnogorsk,Bely Yar,Oymyakon,Chokurdakh,Mirny,Olyokminsk,Egvekinot,Zhigansk,Kargasok,Nyurba,Yelizovo,Beringovsky,Tiksi,Lavrentiya,Ust-Kamchatsk,Kozyrevsk,Podgornoye,Igarka,Tigil,Okhotsk,Barguzin,Ust-Nera,Kayerkan,Yakutsk,DenYeniseiank,DenYeniseiant,DenYeniseianp,DenYeniseianm,DenYeniseiann,DenYeniseians,DenYeniseianr,DenYeniseianl,DenYeniseiand,DenYeniseiang,DenYeniseianb",
+    b: "Moscow,St. Petersburg,Novosibirsk",
     status: "COMPLETE"
   },
   {
@@ -5988,7 +5868,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Jåkkåkaska,El Tajín,Mapuche,Casas Grandes,Palenque,Tibes,Teopanzolco,Xalapa,Utatlán,Quiahuiztlan,Sacsayhuamán,Xochicalco,Jacana,Loja,Piedras Negras,Kawésqar,Comalcalco,Chan Chan,Texcoco,Coyoacán,Ihuatzio,Tlatelolco,Yohualichan,Xochimilco,Cholula,Teotihuacán,Tula,Palermo,Banjul,Abidjan,Freetown,Conakry,Ebebiyín,Bouaké,Gbarnga,Bamenda,Wukari,Kankan,Yola,Katsina,Yamoussoukro,Saint-Louis,Koudougou,Wa,Kara,Maiduguri,Sunyani,Kaolack,Nzérékoré,Timbuktu,Malabo,Sokodé,Cacheu,Tambacounda,Parakou,Jkkkaskak,Jkkkaskat,Jkkkaskap,Jkkkaskam,Jkkkaskan,Jkkkaskas,Jkkkaskar,Jkkkaskal,Jkkkaskad,Jkkkaskag,Jkkkaskab",
+    b: "Jokkmokk,Kiruna,Gällivare",
     status: "COMPLETE"
   },
   {
@@ -5998,7 +5878,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Kainuu,Ölgii,Pohang,Thetford Mines,Changwon,Hong Kong,Changhua,Sariwon,Darkhan,Luoyang,Sha Tin,Matsuyama,Taiyuan,Hangzhou,Lanzhou,Chengdu,Qingdao,Chongqing,Nanjing,Ulsan,Hamhung,Jinan,Nagoya,Hefei,Yokohama,Tokyo,Osaka,Harbin,Kawasaki,Fukuoka,Gifu,Hiroshima,Hamamatsu,Yokosuka,Sapporo,Sagamihara,Setagaya,Miyako,Okayama,Saitama,Ishigaki,Chiba,Tsu,Fukushima,Obihiro,Naha,Kyoto,Toyama,Kurume,Wakayama,Matsue,Kainuuk,Kainuut,Kainuup,Kainuum,Kainuun,Kainuus,Kainuur,Kainuul,Kainuud,Kainuug,Kainuub",
+    b: "Kajaani,Oulu,Kuopio",
     status: "COMPLETE"
   },
   {
@@ -6008,7 +5888,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Kamassian proper,Panevėžys,České Budějovice,Rotterdam,Espoo,Rennes,Mogilev,Differdange,York,Tiraspol,Prilep,Tetovo,Zadar,Cluj-Napoca,Tromsø,Dresden,Zürich,Patras,Mykolaiv,Rakvere,Mostar,Heraklion,Tallinn,Málaga,Lyon,Galway,Seville,Turku,Helsinki,Oulu,Rovaniemi,Haapsalu,Vaasa,Pori,Pechora,Ardatov,Kokkola,Kortkeros,Pärnu,Kovylkino,Kudymkar,Tartu,Morki,Krasnoslobodsk,Viljandi,Krasnovishersk,Saransk,Zvenigovo,Usinsk,Jyväskylä,Romodanovo,Kilemary,Kecskemét,Medvedevo,Kamassianproperk,Kamassianpropert,Kamassianproperp,Kamassianproperm,Kamassianpropern,Kamassianpropers,Kamassianproperr,Kamassianproperl,Kamassianproperd,Kamassianproperg,Kamassianproperb",
+    b: "Krasnoyarsk,Abakan,Minusinsk",
     status: "COMPLETE"
   },
   {
@@ -6028,7 +5908,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Komi-Yodzyak,Grodno,Brno,Mogilev,Évora,Belfast,Nantes,Prilep,Herceg Novi,Debrecen,Zaporizhzhia,Skopje,Omagh,Pécs,Gdańsk,Düsseldorf,Mykolaiv,Bari,Bangor,Telavi,Tallinn,Tartu,Mostar,Pleven,Zrenjanin,Leuven,Heraklion,Milan,Helsinki,Tampere,Turku,Ardatov,Syktyvkar,Yoshkar-Ola,Pori,Krasnovishersk,Pechora,Monchegorsk,Mikkeli,Kokkola,Morki,Haapsalu,Kortkeros,Pärnu,Narva,Sernur,Romodanovo,Ukhta,Saransk,Kirovsk,Vorkuta,Krasnoslobodsk,Ruzaevka,Chamzinka,KomiYodzyakk,KomiYodzyakt,KomiYodzyakp,KomiYodzyakm,KomiYodzyakn,KomiYodzyaks,KomiYodzyakr,KomiYodzyakl,KomiYodzyakd,KomiYodzyakg,KomiYodzyakb",
+    b: "Syktyvkar,Ukhta,Vorkuta",
     status: "COMPLETE"
   },
   {
@@ -6038,7 +5918,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Komi-Zyryan,Oxford,Utrecht,Daugavpils,Narva,Bergen,Dubrovnik,Esbjerg,Cluj-Napoca,Verona,Szeged,Belfast,Poznań,Birkirkara,Reykjavík,České Budějovice,Rijeka,Kópavogur,Gdańsk,Randers,Coimbra,Tuzla,Lyon,Budva,Leuven,Heraklion,Milan,Saint-Étienne,Lahti,Krasnovishersk,Kortkeros,Mikkeli,Saransk,Rovaniemi,Turku,Kotka,Viljandi,Haapsalu,Jyväskylä,Kokkola,Seinäjoki,Krasnoslobodsk,Joensuu,Kuressaare,Rakvere,Morki,Kozmodemyansk,Kovylkino,Cherdyn,Vorkuta,Pécs,Helsinki,Atemar,Nyíregyháza,KomiZyryank,KomiZyryant,KomiZyryanp,KomiZyryanm,KomiZyryann,KomiZyryans,KomiZyryanr,KomiZyryanl,KomiZyryand,KomiZyryang,KomiZyryanb",
+    b: "Syktyvkar,Ukhta,Vorkuta",
     status: "COMPLETE"
   },
   {
@@ -6058,7 +5938,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Kuuďärv Ludic,Canterbury,Soroca,The Hague,Viljandi,Daugavpils,Patras,Graz,Helsingør,Dubrovnik,Catania,Aberystwyth,Lisburn,Szeged,Mosta,Sliema,Akureyri,Zadar,Drammen,Kópavogur,Faro,Celje,Nice,Tuzla,Cetinje,Hafnarfjörður,Ghent,Oulu,Maisky,Izberbash,Sukhumi,Akhaltsikhe,Malgobek,Borjomi,Slavyansk-na-Kubani,Kaspiysk,Shali,Ochamchire,Maykop,Zugdidi,Poti,Kizilyurt,Gagra,Buynaksk,Vladikavkaz,Timashevsk,Karabulaq,Alagir,Prokhladny,Abinsk,Chegem,Storozhevaya,Gudermes,Mozdok,Cherkessk,KuurvLudick,KuurvLudict,KuurvLudicp,KuurvLudicm,KuurvLudicn,KuurvLudics,KuurvLudicr,KuurvLudicl,KuurvLudicd,KuurvLudicg,KuurvLudicb",
+    b: "Petrozavodsk,Kondopoga,Sortavala",
     status: "COMPLETE"
   },
   {
@@ -6078,7 +5958,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Lower Vychegda,Koudougou,Oussouye,Abidjan,Gwoza,Koulikoro,Yola,Aplahoué,Kontagora,Aba,Parakou,Onitsha,Rijau,Umuahia,Louga,Yomou,Sangmélima,Ambam,Tahoua,Wa,Porto-Novo,Bafang,Awka,Faranah,Kaita,Lomé,Limbe,Yamoussoukro,Katsina,Gbarnga,Bobo-Dioulasso,Bouaké,Koidu,Ouagadougou,Man,Bissau,Kara,Ziguinchor,Garoua,Cotonou,Sikasso,Maiduguri,Mopti,Monrovia,Bamako,Nzérékoré,Nouakchott,Jos,Basse,Bafatá,Sokodé,Sunyani,Sokoto,LowerVychegdak,LowerVychegdat,LowerVychegdap,LowerVychegdam,LowerVychegdan,LowerVychegdas,LowerVychegdar,LowerVychegdal,LowerVychegdad,LowerVychegdag,LowerVychegdab",
+    b: "Syktyvkar,Ukhta,Vorkuta",
     status: "COMPLETE"
   },
   {
@@ -6098,7 +5978,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Merya,Sheffield,Dubrovnik,Charleroi,Elbasan,Szeged,Plovdiv,Shkodër,Linköping,Turin,Niš,Cardiff,Kópavogur,Aalborg,Vilnius,Tuzla,Kragujevac,Kuopio,Sofia,Seville,Soroca,Waterford,Mdina,Lucerne,Constanța,Sligo,Lisburn,Palermo,Daloa,Accra,Cotonou,Katsina,Ségou,Lomé,Conakry,Kankan,Basse,Tema,Abidjan,Kaduna,Gbarnga,Kara,Kaolack,Niamey,Bouaké,Kumasi,Koidu,Bertoua,Thiès,Saint-Louis,Kano,Monrovia,Ouagadougou,Mopti,Porto-Novo,Meryak,Meryat,Meryap,Meryam,Meryan,Meryas,Meryar,Meryal,Meryad,Meryag,Meryab",
+    b: "Yaroslavl,Kostroma,Vladimir",
     status: "COMPLETE"
   },
   {
@@ -6108,7 +5988,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Meshcherian,Oxford,Utrecht,Daugavpils,Narva,Bergen,Dubrovnik,Esbjerg,Cluj-Napoca,Verona,Szeged,Belfast,Poznań,Birkirkara,Reykjavík,České Budějovice,Rijeka,Kópavogur,Gdańsk,Randers,Coimbra,Tuzla,Lyon,Budva,Larissa,Dundee,Iași,Volos,Accra,Warri,Bissau,Kankan,Dakar,Conakry,Ebebiyín,Freetown,Kayes,Kara,Buea,Maiduguri,Kaolack,Ouagadougou,Koudougou,Korhogo,Farafenni,Monrovia,Kaduna,Bauchi,Ségou,Mopti,Porto-Novo,Tarrafal,Nzérékoré,Wa,Nouakchott,Meshcheriank,Meshcheriant,Meshcherianp,Meshcherianm,Meshcheriann,Meshcherians,Meshcherianr,Meshcherianl,Meshcheriand,Meshcheriang,Meshcherianb",
+    b: "Ryazan,Vladimir,Moscow",
     status: "COMPLETE"
   },
   {
@@ -6118,7 +5998,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Muromian,Swansea,Poznań,Prilep,Porto,Linköping,Marseille,Bar,Reims,Kharkiv,Tuzla,Chișinău,Mykolaiv,Bruges,Sligo,Munich,Tallinn,Ruse,Brașov,Zrenjanin,Korçë,Toulouse,Varna,Cetinje,Zaporizhzhia,Glasgow,Nice,Parma,Bolt,Bissau,Abidjan,Katsina,Dakar,Tenkodogo,Nouakchott,Daloa,Kaolack,Monrovia,Gbarnga,Sokodé,Nzérékoré,Kankan,Timbuktu,Kayes,Tambacounda,Maiduguri,Bafatá,Maroua,Ségou,Mopti,Praia,Bauchi,Kaduna,Wa,Man,Muromiank,Muromiant,Muromianp,Muromianm,Muromiann,Muromians,Muromianr,Muromianl,Muromiand,Muromiang,Muromianb",
+    b: "Murom,Nizhny Novgorod,Vladimir",
     status: "COMPLETE"
   },
   {
@@ -6128,7 +6008,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Northeast Hungary,N'Djamena,Mubi,Bida,Koudougou,Bole,Bamenda,Nguru,Bafatá,Gashua,Mongomo,Lafia,Aba,Parakou,Banjul,Senanga,Yola,Louga,Bo,Tema,Ambam,Jos,Wa,Kindia,Boké,Awka,Faranah,Abidjan,Kaduna,Kaolack,Bouaké,Dakar,Conakry,Kumasi,Kayes,Bamako,Gbarnga,Bissau,Saint-Louis,Niamey,Basse,Korhogo,Gusau,Porto-Novo,Ouagadougou,Ségou,Sokodé,Man,Timbuktu,Koidu,Tarrafal,NortheastHungaryk,NortheastHungaryt,NortheastHungaryp,NortheastHungarym,NortheastHungaryn,NortheastHungarys,NortheastHungaryr,NortheastHungaryl,NortheastHungaryd,NortheastHungaryg,NortheastHungaryb",
+    b: "Debrecen,Miskolc,Nyiregyhaza",
     status: "COMPLETE"
   },
   {
@@ -6138,7 +6018,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Northeastern coastal Estonian,Lisburn,Kharkiv,Mosta,Groningen,Akureyri,Shkodër,Zadar,Porto,Belgrade,Faro,Toulon,Nice,Podgorica,Cetinje,Jelgava,Lviv,Soroca,Prijedor,Miskolc,Daugavpils,Charleroi,Łódź,Stuttgart,Dubrovnik,Dudelange,Tiraspol,Manchester,Morki,Lahti,Kokkola,Joensuu,Kortkeros,Helsinki,Vaasa,Kovylkino,Tallinn,Rovaniemi,Pori,Gainy,Pécs,Tartu,Oulu,Pärnu,Kotka,Syktyvkar,Sernur,Budapest,Krasnoslobodsk,Solikamsk,Tampere,Ruzaevka,Monchegorsk,Chamzinka,Seinäjoki,NortheasterncoastalEstoniank,NortheasterncoastalEstoniant,NortheasterncoastalEstonianp,NortheasterncoastalEstonianm,NortheasterncoastalEstoniann,NortheasterncoastalEstonians,NortheasterncoastalEstonianr,NortheasterncoastalEstonianl,NortheasterncoastalEstoniand,NortheasterncoastalEstoniang",
+    b: "Tallinn,Narva,Rakvere",
     status: "COMPLETE"
   },
   {
@@ -6148,7 +6028,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Northern Ludic,Plzeň,Glasgow,Viseu,Mogilev,Bordeaux,Esch-sur-Alzette,Prilep,Mariupol,Lyon,Kumanovo,Nyíregyháza,Reims,Trondheim,Hannover,Omagh,Armagh,Mykolaiv,Rijeka,Pärnu,Tallinn,Thessaloniki,Bonn,Inverness,Nice,Messina,Canterbury,Osijek,Terek,Kaspiysk,Kobuleti,Gagra,Krymsk,Argun,Makhachkala,Ochamchire,Slavyansk-na-Kubani,Sukhumi,Mtskheta,Telavi,Gudermes,Buynaksk,Karachayevsk,Kutaisi,Mozdok,Prokhladny,Timashevsk,Baksan,Adygeysk,Kizlyar,Borjomi,Samashki,Avtury,Maykop,Akhaltsikhe,NorthernLudick,NorthernLudict,NorthernLudicp,NorthernLudicm,NorthernLudicn,NorthernLudics,NorthernLudicr,NorthernLudicl,NorthernLudicd,NorthernLudicg,NorthernLudicb",
+    b: "Petrozavodsk,Kondopoga,Sortavala",
     status: "COMPLETE"
   },
   {
@@ -6158,7 +6038,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Northern Veps,Canterbury,Soroca,The Hague,Viljandi,Daugavpils,Patras,Graz,Helsingør,Dubrovnik,Catania,Aberystwyth,Lisburn,Szeged,Mosta,Sliema,Akureyri,Zadar,Drammen,Kópavogur,Faro,Celje,Nice,Tuzla,Cetinje,Dundee,Bar,Porto,Joensuu,Kokkola,Medvedevo,Kuopio,Mikkeli,Pori,Solikamsk,Krasnovishersk,Helsinki,Tampere,Kozmodemyansk,Narva,Lahti,Saransk,Yoshkar-Ola,Pärnu,Kajaani,Syktyvkar,Kirovsk,Ardatov,Kovylkino,Ruzaevka,Sernur,Chamzinka,Tartu,Ukhta,NorthernVepsk,NorthernVepst,NorthernVepsp,NorthernVepsm,NorthernVepsn,NorthernVepss,NorthernVepsr,NorthernVepsl,NorthernVepsd,NorthernVepsg,NorthernVepsb",
+    b: "Petrozavodsk,Kondopoga,Sortavala",
     status: "COMPLETE"
   },
   {
@@ -6168,7 +6048,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Ob Mansi,Swansea,Poznań,Prilep,Porto,Linköping,Marseille,Bar,Reims,Kharkiv,Tuzla,Chișinău,Mykolaiv,Bruges,Sligo,Munich,Tallinn,Ruse,Brașov,Zrenjanin,Korçë,Toulouse,Varna,Cetinje,Newry,Šiauliai,Amsterdam,Dublin,Pori,Helsinki,Lahti,Debrecen,Atemar,Kotka,Tampere,Jyväskylä,Kokkola,Rakvere,Monchegorsk,Ardatov,Seinäjoki,Krasnovishersk,Tartu,Kovylkino,Saransk,Oulu,Pécs,Ruzaevka,Berezniki,Vorkuta,Zvenigovo,Inta,Chamzinka,Győr,ObMansik,ObMansit,ObMansip,ObMansim,ObMansin,ObMansis,ObMansir,ObMansil,ObMansid,ObMansig,ObMansib",
+    b: "Khanty-Mansiysk,Surgut,Nizhnevartovsk",
     status: "COMPLETE"
   },
   {
@@ -6178,7 +6058,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Päijänne Tavastia,Hrazdan,Balakan,Abovyan,Telavi,Shamakhi,Ashtarak,Lahij,Gabala,Laryak,Ijevan,Kropotkin,Yevlakh,Sochi,Goris,Khasavyurt,Qonagkend,Khachmaz,Xinaliq,Dudelange,Daugavpils,Chișinău,Hamburg,Aalborg,Birkirkara,Saint-Étienne,Turin,Strasbourg,Basse,Banjul,Kaolack,Ziguinchor,Dakar,Bamako,Kano,Bissau,Timbuktu,Korhogo,Kara,Kumasi,Ouagadougou,Bouaké,Bobo-Dioulasso,Gbarnga,Saint-Louis,Zinder,Jalingo,Man,Wa,Koidu,Yamoussoukro,Mopti,Zaria,Kaduna,Maroua,PijnneTavastiak,PijnneTavastiat,PijnneTavastiap,PijnneTavastiam,PijnneTavastian,PijnneTavastias,PijnneTavastiar,PijnneTavastial,PijnneTavastiad,PijnneTavastiag,PijnneTavastiab",
+    b: "Lahti,Jyväskylä,Hämeenlinna",
     status: "COMPLETE"
   },
   {
@@ -6188,7 +6068,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Pite Sami,Leicester,Daugavpils,Tromsø,Tallinn,Dubrovnik,Stara Zagora,Belfast,Odense,Szeged,Florence,Kharkiv,Aberystwyth,Valletta,Bergen,Panevėžys,Kópavogur,Zagreb,Nyíregyháza,Wrocław,Tuzla,Waterford,Sofia,Nikšić,Stirling,Valencia,Cambridge,Limerick,Bafatá,Banjul,Bamako,Conakry,Man,Bamenda,Dakar,Lafia,Cotonou,Daloa,Freetown,Bertoua,Tenkodogo,Tambacounda,Lomé,Tamale,Minna,Sunyani,Bissau,Koudougou,Kumasi,Niamey,Maroua,Kumba,Abidjan,Jalingo,Warri,PiteSamik,PiteSamit,PiteSamip,PiteSamim,PiteSamin,PiteSamis,PiteSamir,PiteSamil,PiteSamid,PiteSamig,PiteSamib",
+    b: "Arjeplog,Arvidsjaur,Jokkmokk",
     status: "COMPLETE"
   },
   {
@@ -6198,7 +6078,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Ruija,Parakou,Lafia,Rijau,Kumasi,Louga,Ouagadougou,Ségou,Ambam,Kaolack,Wa,Cape Coast,Yaoundé,Awka,Faranah,Ibadan,Tamale,Gabú,Yamoussoukro,Moundou,Baga,Sarh,Ife,Timbuktu,Kenema,Mongu,Kumba,Harper,Conakry,Banjul,Jalingo,Maroua,Kara,Lomé,Dakar,Koidu,Korhogo,Bertoua,Bamako,Sunyani,Abidjan,Katsina,Saint-Louis,Bauchi,Koudougou,Nzérékoré,Sokoto,Gbarnga,Kankan,Mopti,Gusau,Niamey,Wukari,Ruijak,Ruijat,Ruijap,Ruijam,Ruijan,Ruijas,Ruijar,Ruijal,Ruijad,Ruijag,Ruijab",
+    b: "Vadso,Tromso,Alta,Porsanger,Kafjord,Lyngen,Nordreisa,Storfjord,Varanger,Tana,Kvaenangen,Bugoyne,Skibotn",
     status: "COMPLETE"
   },
   {
@@ -6208,7 +6088,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Salaca Livonian,Glasgow,Soroca,Riga,Larissa,Daugavpils,Espoo,Drammen,Messina,Dubrovnik,Newry,Toulouse,Rabat,Szeged,Egilsstaðir,Antwerp,Šibenik,Ostrava,Niš,Aveiro,Kópavogur,Strasbourg,Vantaa,Luxembourg,Venice,Grodno,Reims,Cork,Krasnovishersk,Kortkeros,Haapsalu,Atemar,Vaasa,Pori,Kotka,Narva,Seinäjoki,Helsinki,Tampere,Mikkeli,Kovdor,Chamzinka,Yusva,Miskolc,Ruzaevka,Cherdyn,Morki,Pécs,Krasnoslobodsk,Syktyvkar,Oulu,Zvenigovo,Berezniki,Volzhsk,Apatity,SalacaLivoniank,SalacaLivoniant,SalacaLivonianp,SalacaLivonianm,SalacaLivoniann,SalacaLivonians,SalacaLivonianr,SalacaLivonianl,SalacaLivoniand,SalacaLivoniang,SalacaLivonianb",
+    b: "Riga,Liepaja,Ventspils",
     status: "COMPLETE"
   },
   {
@@ -6218,7 +6098,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Sea Sami,Swansea,Poznań,Prilep,Porto,Linköping,Marseille,Bar,Reims,Kharkiv,Tuzla,Chișinău,Mykolaiv,Bruges,Sligo,Munich,Tallinn,Ruse,Brașov,Zrenjanin,Korçë,Toulouse,Varna,Cetinje,Dudelange,Tiraspol,Manchester,Banja Luka,Praia,Bamako,Conakry,Kankan,Dakar,Freetown,Nzérékoré,Bissau,Kaolack,Bafatá,Wukari,Abidjan,Yamoussoukro,Sokodé,Basse,Kayes,Lomé,Koudougou,Parakou,Maroua,Sunyani,Daloa,Korhogo,Monrovia,Maiduguri,Ebebiyín,Niamey,SeaSamik,SeaSamit,SeaSamip,SeaSamim,SeaSamin,SeaSamis,SeaSamir,SeaSamil,SeaSamid,SeaSamig,SeaSamib",
+    b: "Tromsø,Alta,Hammerfest",
     status: "COMPLETE"
   },
   {
@@ -6238,7 +6118,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Siberian Finnish,Bissau,Bida,Minna,Nnewi,Saminaka,Tambacounda,Bafatá,Yola,Garoua,Tchibanga,Tema,Parakou,Maiduguri,Mopti,Gashua,Labé,Kete Krachi,Dapaong,Bolama,Tahoua,Wa,Kontagora,Luba,Okene,Faranah,Sikasso,Geidam,Helsinki,Oulu,Turku,Lahti,Pori,Kajaani,Joensuu,Seinäjoki,Pechora,Ardatov,Kozmodemyansk,Kuopio,Medvedevo,Krasnoslobodsk,Saransk,Romodanovo,Chamzinka,Atemar,Pärnu,Sernur,Haapsalu,Kuressaare,Budapest,Inta,Kovdor,Chusovoi,Morki,SiberianFinnishk,SiberianFinnisht,SiberianFinnishp,SiberianFinnishm,SiberianFinnishn,SiberianFinnishs,SiberianFinnishr,SiberianFinnishl,SiberianFinnishd,SiberianFinnishg,SiberianFinnishb",
+    b: "Novosibirsk,Omsk,Tomsk",
     status: "COMPLETE"
   },
   {
@@ -6248,7 +6128,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Siberian Ingrian Finnish,Calabar,Sikasso,Maradi,Bamenda,Kaolack,Kenema,Ngaoundéré,Potiskum,Lafia,Bida,Koudougou,Banjul,Mouila,Gombe,Bafatá,Abakaliki,Saint-Louis,Tchibanga,Jos,Parakou,Misau,Boké,Gashua,Louga,Makeni,Dapaong,Kankan,Lahti,Kajaani,Monchegorsk,Oulu,Helsinki,Krasnovishersk,Turku,Kozmodemyansk,Viljandi,Kuopio,Jyväskylä,Rakvere,Mikkeli,Chamzinka,Saransk,Pärnu,Pechora,Syktyvkar,Kokkola,Pécs,Kovylkino,Tartu,Yoshkar-Ola,Berezniki,Joensuu,Vaasa,Nyíregyháza,SiberianIngrianFinnishk,SiberianIngrianFinnisht,SiberianIngrianFinnishp,SiberianIngrianFinnishm,SiberianIngrianFinnishn,SiberianIngrianFinnishs,SiberianIngrianFinnishr,SiberianIngrianFinnishl,SiberianIngrianFinnishd,SiberianIngrianFinnishg,SiberianIngrianFinnishb",
+    b: "Novosibirsk,Omsk,Tomsk",
     status: "COMPLETE"
   },
   {
@@ -6258,7 +6138,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Skolt Sami,Mogilev,Szczecin,Liège,Braga,Prilep,Toulouse,Sligo,Kotor,Dnipro,Canterbury,Bijeljina,Szeged,Belfast,Leuven,Mykolaiv,Frankfurt,Villach,Aalborg,Tallinn,Dijon,Berat,Zrenjanin,Ruse,Bremen,Lille,Chișinău,Rijeka,Accra,Mindelo,Freetown,Abidjan,Timbuktu,Koidu,Kankan,Kara,Monrovia,Katsina,Ziguinchor,Cotonou,Lafia,Bouaké,Kayes,Parakou,Korhogo,Kumasi,Nouakchott,Bertoua,Mopti,Man,Ouagadougou,Jos,Tarrafal,Lomé,Cacheu,SkoltSamik,SkoltSamit,SkoltSamip,SkoltSamim,SkoltSamin,SkoltSamis,SkoltSamir,SkoltSamil,SkoltSamid,SkoltSamig,SkoltSamib",
+    b: "Inari,Sevettijärvi,Näätämö",
     status: "COMPLETE"
   },
   {
@@ -6268,7 +6148,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "South Estonian,Plzeň,Glasgow,Viseu,Mogilev,Bordeaux,Esch-sur-Alzette,Prilep,Mariupol,Lyon,Kumanovo,Nyíregyháza,Reims,Trondheim,Hannover,Omagh,Armagh,Mykolaiv,Rijeka,Pärnu,Tallinn,Thessaloniki,Bonn,Inverness,Belfast,Iași,Cambridge,Liepāja,Ardatov,Medvedevo,Kajaani,Lahti,Szeged,Haapsalu,Krasnovishersk,Romodanovo,Viljandi,Monchegorsk,Tartu,Joensuu,Pécs,Saransk,Kudymkar,Narva,Zvenigovo,Yoshkar-Ola,Ruzaevka,Kovylkino,Usinsk,Aikino,Cherdyn,Jyväskylä,Kuressaare,SouthEstoniank,SouthEstoniant,SouthEstonianp,SouthEstonianm,SouthEstoniann,SouthEstonians,SouthEstonianr,SouthEstonianl,SouthEstoniand,SouthEstoniang,SouthEstonianb",
+    b: "Tartu,Võru,Valga",
     status: "COMPLETE"
   },
   {
@@ -6278,7 +6158,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "South Vagilsk,Okigwe,Fada N'Gourma,Gwoza,Bafatá,Yola,Makokou,Bobo-Dioulasso,Aba,Parakou,Dosso,Rijau,Cotonou,Louga,Bitam,Niamey,Ambam,Sekondi,Wa,Kissidougou,Korhogo,Awka,Tema,Yusufari,Aksum,Katsina,Yamoussoukro,Moundou,Bamenda,Kaduna,Tambacounda,Bouaké,Man,Daloa,Cacheu,Ziguinchor,Freetown,Kankan,Mopti,Kara,Bamako,Koidu,Maroua,Bauchi,Sokodé,Kumasi,Maiduguri,Ouagadougou,Gusau,Lomé,Jos,SouthVagilskk,SouthVagilskt,SouthVagilskp,SouthVagilskm,SouthVagilskn,SouthVagilsks,SouthVagilskr,SouthVagilskl,SouthVagilskd,SouthVagilskg,SouthVagilskb",
+    b: "Tobolsk,Tyumen,Surgut",
     status: "COMPLETE"
   },
   {
@@ -6288,7 +6168,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Southeastern Finnish,Ioannina,Salzburg,Timișoara,Groningen,Viljandi,Grenoble,Constanța,Soroca,Mogilev,Durrës,Zadar,Craiova,Prilep,Gothenburg,Genoa,Koper,Antwerp,Jelgava,Ohrid,Belgrade,Mykolaiv,Akureyri,Valletta,Aberdeen,Leeds,Chișinău,Aalborg,Helsinki,Pechora,Lahti,Jyväskylä,Kokkola,Rovaniemi,Haapsalu,Kotka,Kajaani,Sernur,Szeged,Ruzaevka,Kovylkino,Nyíregyháza,Kuressaare,Volzhsk,Romodanovo,Turku,Saransk,Joensuu,Morki,Vorkuta,Ukhta,Inta,Yusva,Yoshkar-Ola,SoutheasternFinnishk,SoutheasternFinnisht,SoutheasternFinnishp,SoutheasternFinnishm,SoutheasternFinnishn,SoutheasternFinnishs,SoutheasternFinnishr,SoutheasternFinnishl,SoutheasternFinnishd,SoutheasternFinnishg,SoutheasternFinnishb",
+    b: "Helsinki,Kouvola,Kotka",
     status: "COMPLETE"
   },
   {
@@ -6298,7 +6178,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Southern Karelian,Dundee,Podgorica,Liepāja,Soroca,Ioannina,Antwerp,Vantaa,Daugavpils,Trieste,Subotica,Dubrovnik,Dijon,Minsk,Szeged,Maribor,Varna,Liberec,Gothenburg,Lille,Kópavogur,Dudelange,Akureyri,Valletta,Aberdeen,Leeds,Chișinău,Aalborg,Weno,Bandung,Medan,Suva,Lautoka,Denpasar,Manila,Cebu City,Palikir,Singapore,Honiara,Makassar,Cagayan de Oro,Luganville,George Town,Bacolod,Tulagi,Kota Kinabalu,Ambrym,Shah Alam,Ipoh,Lorengau,Tutong,Peleliu,Epi,Quezon City,SouthernKareliank,SouthernKareliant,SouthernKarelianp,SouthernKarelianm,SouthernKareliann,SouthernKarelians,SouthernKarelianr,SouthernKarelianl,SouthernKareliand,SouthernKareliang,SouthernKarelianb",
+    b: "Petrozavodsk,Kondopoga,Sortavala",
     status: "COMPLETE"
   },
   {
@@ -6308,7 +6188,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Southern Mansi,Plzeň,Glasgow,Viseu,Mogilev,Bordeaux,Esch-sur-Alzette,Prilep,Mariupol,Lyon,Kumanovo,Nyíregyháza,Reims,Trondheim,Hannover,Omagh,Armagh,Mykolaiv,Rijeka,Pärnu,Tallinn,Thessaloniki,Bonn,Kilkenny,Sheffield,Cardiff,Canterbury,Trieste,Helsinki,Turku,Oulu,Rovaniemi,Narva,Kokkola,Kajaani,Pécs,Krasnovishersk,Atemar,Haapsalu,Tampere,Seinäjoki,Yoshkar-Ola,Viljandi,Kuressaare,Kovylkino,Pori,Jyväskylä,Vaasa,Murmansk,Usinsk,Solikamsk,Aikino,Inta,Kortkeros,Krasnoslobodsk,SouthernMansik,SouthernMansit,SouthernMansip,SouthernMansim,SouthernMansin,SouthernMansis,SouthernMansir,SouthernMansil,SouthernMansid,SouthernMansig,SouthernMansib",
+    b: "Khanty-Mansiysk,Surgut,Nizhnevartovsk",
     status: "COMPLETE"
   },
   {
@@ -6318,7 +6198,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Southern Tavastian,Hrazdan,Abovyan,Gagra,Naftalan,Tskhinvali,Ashtarak,Khachmaz,Xinaliq,Ijevan,Salekhard,Quba,Goris,Pyatigorsk,Nazran,Derbent,Balakan,Lahij,Gabala,Amsterdam,Kapan,Tallinn,Galway,Lille,Seville,Berlin,Skopje,Bristol,Banjul,Bouaké,Cotonou,Koudougou,Bobo-Dioulasso,Dakar,Natitingou,Praia,Porto-Novo,Jos,Gbarnga,Parakou,Ouagadougou,Kumasi,Nzérékoré,Garoua,Freetown,Maiduguri,Kayes,Yamoussoukro,Conakry,Mopti,Malabo,Farafenni,Niamey,Saint-Louis,Gusau,SouthernTavastiank,SouthernTavastiant,SouthernTavastianp,SouthernTavastianm,SouthernTavastiann,SouthernTavastians,SouthernTavastianr,SouthernTavastianl,SouthernTavastiand,SouthernTavastiang,SouthernTavastianb",
+    b: "Hämeenlinna,Tampere,Lahti",
     status: "COMPLETE"
   },
   {
@@ -6328,7 +6208,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Southern Veps,Canterbury,Soroca,The Hague,Viljandi,Daugavpils,Patras,Graz,Helsingør,Dubrovnik,Catania,Aberystwyth,Lisburn,Szeged,Mosta,Sliema,Akureyri,Zadar,Drammen,Kópavogur,Faro,Celje,Nice,Tuzla,Cetinje,Valletta,Aberdeen,Leeds,Kokkola,Kajaani,Romodanovo,Kuopio,Tartu,Pori,Joensuu,Mikkeli,Kovdor,Syktyvkar,Lahti,Kirovsk,Saransk,Volzhsk,Jyväskylä,Kuressaare,Vaasa,Haapsalu,Zvenigovo,Nyíregyháza,Vorkuta,Turku,Atemar,Tallinn,Pechora,Helsinki,SouthernVepsk,SouthernVepst,SouthernVepsp,SouthernVepsm,SouthernVepsn,SouthernVepss,SouthernVepsr,SouthernVepsl,SouthernVepsd,SouthernVepsg,SouthernVepsb",
+    b: "Petrozavodsk,Kondopoga,Sortavala",
     status: "COMPLETE"
   },
   {
@@ -6338,7 +6218,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Taygi,Parakou,Lafia,Rijau,Kumasi,Louga,Ouagadougou,Ségou,Ambam,Kaolack,Wa,Cape Coast,Yaoundé,Awka,Faranah,Ibadan,Tamale,Gabú,Yamoussoukro,Moundou,Baga,Sarh,Ife,Timbuktu,Kenema,Mongu,Kumba,Harper,Abidjan,Sokodé,Lomé,Bouaké,Bissau,Bobo-Dioulasso,Nouakchott,Daloa,Dakar,Koidu,Koudougou,Monrovia,Niamey,Mopti,Sunyani,Katsina,Korhogo,Bauchi,Saint-Louis,Malabo,Jalingo,Ziguinchor,Tema,Basse,Taygik,Taygit,Taygip,Taygim,Taygin,Taygis,Taygir,Taygil,Taygid,Taygig,Taygib",
+    b: "Minusinsk,Shushenskoye,Abakan,Krasnoyarsk,Tuba,Karatuzskoye",
     status: "COMPLETE"
   },
   {
@@ -6348,7 +6228,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Ter Sami,Swansea,Poznań,Prilep,Porto,Linköping,Marseille,Bar,Reims,Kharkiv,Tuzla,Chișinău,Mykolaiv,Bruges,Sligo,Munich,Tallinn,Ruse,Brașov,Zrenjanin,Korçë,Toulouse,Varna,Cetinje,Győr,Innsbruck,Nottingham,Limerick,Ebebiyín,Banjul,Bobo-Dioulasso,Conakry,Sunyani,Monrovia,Kumasi,Kaduna,Lomé,Lafia,Accra,Ngaoundéré,Kankan,Mopti,Assomada,Timbuktu,Saint-Louis,Bamako,Cacheu,Bissau,Ouagadougou,Wa,Yamoussoukro,Zinder,Dakar,Minna,Nouakchott,TerSamik,TerSamit,TerSamip,TerSamim,TerSamin,TerSamis,TerSamir,TerSamil,TerSamid,TerSamig,TerSamib",
+    b: "Murmansk,Arkhangelsk,Norilsk",
     status: "COMPLETE"
   },
   {
@@ -6358,7 +6238,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Tisza-Körös,Bolgatanga,Bafatá,Yola,Bouaké,Tchibanga,Kumasi,Parakou,Maiduguri,Katsina,Gashua,Abéché,Kubau,Dapaong,Dédougou,Tahoua,Buea,Tambacounda,Luba,Gabú,Faranah,Ngaoundéré,Umuahia,Nkongsamba,Brikama,Moundou,Damaturu,Owerri,Abidjan,Bamako,Cotonou,Bertoua,Ouagadougou,Sokodé,Niamey,Koudougou,Nouakchott,Basse,Ziguinchor,Bissau,Porto-Novo,Saint-Louis,Tema,Koidu,Lomé,Daloa,Wa,Minna,Ebebiyín,Timbuktu,Sikasso,Natitingou,TiszaKrsk,TiszaKrst,TiszaKrsp,TiszaKrsm,TiszaKrsn,TiszaKrss,TiszaKrsr,TiszaKrsl,TiszaKrsd,TiszaKrsg,TiszaKrsb",
+    b: "Szeged,Debrecen,Bekescsaba",
     status: "COMPLETE"
   },
   {
@@ -6368,7 +6248,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Torne Valley,Saminaka,Diffa,Bafatá,Yola,Foumban,Tchibanga,Gagnoa,Parakou,Cape Coast,Mutengene,Gashua,Louga,Natitingou,Tamale,Geidam,Tahoua,Wa,Bamenda,Sarh,Awka,Faranah,Dédougou,Gao,Kumba,Yamoussoukro,Moundou,Cacheu,Bouaké,Banjul,Bissau,Daloa,Bobo-Dioulasso,Freetown,Zaria,Kara,Ouagadougou,Kaolack,Gusau,Korhogo,Kankan,Sikasso,Man,Basse,Ségou,Kaduna,Kumasi,Gbarnga,Maiduguri,Sunyani,Mopti,Bertoua,Niamey,TorneValleyk,TorneValleyt,TorneValleyp,TorneValleym,TorneValleyn,TorneValleys,TorneValleyr,TorneValleyl,TorneValleyd,TorneValleyg,TorneValleyb",
+    b: "Tornio,Haparanda,Lulea",
     status: "COMPLETE"
   },
   {
@@ -6388,7 +6268,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Ume Sami,Swansea,Poznań,Prilep,Porto,Linköping,Marseille,Bar,Reims,Kharkiv,Tuzla,Chișinău,Mykolaiv,Bruges,Sligo,Munich,Tallinn,Ruse,Brașov,Zrenjanin,Korçë,Toulouse,Varna,Cetinje,Évora,Parma,Cologne,Dundee,Conakry,Daloa,Kayes,Gbarnga,Dakar,Ebebiyín,Bertoua,Kara,Bobo-Dioulasso,Man,Basse,Kankan,Mopti,Timbuktu,Tamale,Parakou,Banjul,Kumasi,Korhogo,Sunyani,Niamey,Nzérékoré,Yamoussoukro,Saint-Louis,Zaria,Jos,Bafoussam,UmeSamik,UmeSamit,UmeSamip,UmeSamim,UmeSamin,UmeSamis,UmeSamir,UmeSamil,UmeSamid,UmeSamig,UmeSamib",
+    b: "Umeå,Lycksele,Vilhelmina",
     status: "COMPLETE"
   },
   {
@@ -6398,7 +6278,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Upper Sysola,Saminaka,Diffa,Bafatá,Yola,Foumban,Tchibanga,Gagnoa,Parakou,Cape Coast,Mutengene,Gashua,Louga,Natitingou,Tamale,Geidam,Tahoua,Wa,Bamenda,Sarh,Awka,Faranah,Dédougou,Gao,Kumba,Yamoussoukro,Moundou,Cacheu,Accra,Banjul,Saint-Louis,Mindelo,Jos,Bouaké,Basse,Bissau,Kara,Lomé,Kankan,Cotonou,Kayes,Bobo-Dioulasso,Tema,Garoua,Ségou,Kumasi,Porto-Novo,Korhogo,Monrovia,Lafia,Tenkodogo,UpperSysolak,UpperSysolat,UpperSysolap,UpperSysolam,UpperSysolan,UpperSysolas,UpperSysolar,UpperSysolal,UpperSysolad,UpperSysolag,UpperSysolab",
+    b: "Syktyvkar,Ukhta,Vorkuta",
     status: "COMPLETE"
   },
   {
@@ -6408,7 +6288,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Uralic-Yukaghir,Glasgow,Soroca,Riga,Larissa,Daugavpils,Espoo,Drammen,Messina,Dubrovnik,Newry,Toulouse,Rabat,Szeged,Egilsstaðir,Antwerp,Šibenik,Ostrava,Niš,Aveiro,Kópavogur,Strasbourg,Vantaa,Luxembourg,Padua,Paris,Brno,Reykjavík,Vaasa,Oulu,Kuopio,Kirovsk,Usinsk,Rovaniemi,Mikkeli,Romodanovo,Seinäjoki,Kozmodemyansk,Tartu,Ruzaevka,Murmansk,Kudymkar,Inta,Joensuu,Kandalaksha,Rakvere,Sernur,Saransk,Kuressaare,Yoshkar-Ola,Vorkuta,Atemar,Chamzinka,Aikino,Medvedevo,UralicYukaghirk,UralicYukaghirt,UralicYukaghirp,UralicYukaghirm,UralicYukaghirn,UralicYukaghirs,UralicYukaghirr,UralicYukaghirl,UralicYukaghird,UralicYukaghirg,UralicYukaghirb",
+    b: "Yakutsk,Magadan,Khabarovsk",
     status: "COMPLETE"
   },
   {
@@ -6418,7 +6298,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Vym,Oyo,Gashua,Louga,Harper,N'Djamena,Mubi,Tahoua,Wa,Owerri,Bamenda,Awka,Faranah,Bafatá,Mongomo,Lafia,Yamoussoukro,Moundou,Banjul,Senanga,Gombe,Timbuktu,Kaya,Saint-Louis,Tiko,Kano,Nalolo,Maroua,Ziguinchor,Accra,Koudougou,Dakar,Kaolack,Conakry,Daloa,Cotonou,Warri,Bobo-Dioulasso,Brikama,Kayes,Bertoua,Korhogo,Man,Ngaoundéré,Maiduguri,Sokodé,Nouakchott,Lomé,Nzérékoré,Ebebiyín,Jalingo,Assomada,Ségou,Sokoto,Vymk,Vymt,Vymp,Vymm,Vymn,Vyms,Vymr,Vyml,Vymd,Vymg,Vymb",
+    b: "Syktyvkar,Ukhta,Vorkuta",
     status: "COMPLETE"
   },
   {
@@ -6428,7 +6308,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Western Uusimaa,Bida,Koudougou,Tema,Kara,Kaduna,Bafatá,Yola,Kindia,Tchibanga,Aba,Parakou,Brikama,Gao,Gashua,Louga,Ijebu Ode,Koulikoro,Ségou,Tahoua,Wa,Enugu,Luba,Banfora,Faranah,Bata,Warri,Nkongsamba,Daloa,Maroua,Ebebiyín,Conakry,Timbuktu,Dakar,Ouagadougou,Nouakchott,Monrovia,Jalingo,Mopti,Accra,Bamenda,Korhogo,Bamako,Sunyani,Porto-Novo,Jos,Saint-Louis,Nzérékoré,Zaria,Cacheu,WesternUusimaak,WesternUusimaat,WesternUusimaap,WesternUusimaam,WesternUusimaan,WesternUusimaas,WesternUusimaar,WesternUusimaal,WesternUusimaad,WesternUusimaag,WesternUusimaab",
+    b: "Helsinki,Espoo,Vantaa",
     status: "COMPLETE"
   },
   {
@@ -6438,7 +6318,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Western Votic,Canterbury,Soroca,The Hague,Viljandi,Daugavpils,Patras,Graz,Helsingør,Dubrovnik,Catania,Aberystwyth,Lisburn,Szeged,Mosta,Sliema,Akureyri,Zadar,Drammen,Kópavogur,Faro,Celje,Nice,Tuzla,Cetinje,Sligo,Tromsø,Stara Zagora,Joensuu,Oulu,Narva,Jyväskylä,Pori,Rakvere,Monchegorsk,Vaasa,Chamzinka,Krasnovishersk,Tampere,Tallinn,Kozmodemyansk,Krasnoslobodsk,Kuopio,Tartu,Haapsalu,Volzhsk,Sernur,Saransk,Kudymkar,Usinsk,Murmansk,Chusovoi,Kortkeros,Yusva,Atemar,WesternVotick,WesternVotict,WesternVoticp,WesternVoticm,WesternVoticn,WesternVotics,WesternVoticr,WesternVoticl,WesternVoticd,WesternVoticg,WesternVoticb",
+    b: "Tallinn,Narva,Rakvere",
     status: "COMPLETE"
   },
   {
@@ -6468,7 +6348,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Yazva,Parakou,Lafia,Rijau,Kumasi,Louga,Ouagadougou,Ségou,Ambam,Kaolack,Wa,Cape Coast,Yaoundé,Awka,Faranah,Ibadan,Tamale,Gabú,Yamoussoukro,Moundou,Baga,Sarh,Ife,Timbuktu,Kenema,Mongu,Kumba,Harper,Accra,Praia,Bobo-Dioulasso,Ebebiyín,Conakry,Katsina,Kayes,Korhogo,Maroua,Kankan,Mopti,Tema,Man,Freetown,Monrovia,Bamenda,Bamako,Maiduguri,Kano,Bauchi,Jos,Nzérékoré,Cotonou,Sokoto,Yazvak,Yazvat,Yazvap,Yazvam,Yazvan,Yazvas,Yazvar,Yazval,Yazvad,Yazvag,Yazvab",
+    b: "Krasnovishersk,Cherdyn,Nyrob,Verkh-Yazva,Parshakova,Antipinskaya,Bychinskaya,Severny Kolchim,Krasny Bereg,Tsepel",
     status: "COMPLETE"
   },
   {
@@ -6478,7 +6358,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Ylä-Satakunta,Okigwe,Fada N'Gourma,Gwoza,Bafatá,Yola,Makokou,Bobo-Dioulasso,Aba,Parakou,Dosso,Rijau,Cotonou,Louga,Bitam,Niamey,Ambam,Sekondi,Wa,Kissidougou,Korhogo,Awka,Tema,Yusufari,Aksum,Katsina,Yamoussoukro,Moundou,Gbarnga,Accra,Bissau,Lomé,Bouaké,Warri,Kankan,Bamenda,Timbuktu,Kayes,Bamako,Man,Saint-Louis,Koidu,Bata,Maiduguri,Ségou,Monrovia,Zaria,Mopti,Koudougou,Kaduna,Porto-Novo,YlSatakuntak,YlSatakuntat,YlSatakuntap,YlSatakuntam,YlSatakuntan,YlSatakuntas,YlSatakuntar,YlSatakuntal,YlSatakuntad,YlSatakuntag,YlSatakuntab",
+    b: "Pori,Tampere,Rauma",
     status: "COMPLETE"
   },
   {
@@ -6488,7 +6368,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Yoshkar-Olin,Saminaka,Diffa,Bafatá,Yola,Foumban,Tchibanga,Gagnoa,Parakou,Cape Coast,Mutengene,Gashua,Louga,Natitingou,Tamale,Geidam,Tahoua,Wa,Bamenda,Sarh,Awka,Faranah,Dédougou,Gao,Kumba,Yamoussoukro,Moundou,Cacheu,Abidjan,Daloa,Nouakchott,Bouaké,Dakar,Cotonou,Kankan,Conakry,Koudougou,Praia,Bissau,Gbarnga,Kaolack,Koidu,Ouagadougou,Tema,Korhogo,Porto-Novo,Niamey,Mopti,Basse,Warri,Zaria,Nzérékoré,Timbuktu,YoshkarOlink,YoshkarOlint,YoshkarOlinp,YoshkarOlinm,YoshkarOlinn,YoshkarOlins,YoshkarOlinr,YoshkarOlinl,YoshkarOlind,YoshkarOling,YoshkarOlinb",
+    b: "Yoshkar-Ola,Cheboksary,Kazan",
     status: "COMPLETE"
   },
   {
@@ -6498,17 +6378,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Zyuzdino,Owerri,Sokoto,Aba,Parakou,Thiès,Ebolowa,Kaduna,Louga,Ughelli,Kindia,Ambam,Tahoua,Wa,Okigwe,Gao,Awka,Faranah,Bida,Aksum,Ségou,Yamoussoukro,Moundou,Enugu,Sesheke,Zaria,Timbuktu,Douala,Jalingo,Katsina,Abidjan,Bissau,Bobo-Dioulasso,Gbarnga,Porto-Novo,Dakar,Lomé,Sokodé,Bamenda,Kankan,Lafia,Korhogo,Warri,Bertoua,Daloa,Koudougou,Kumba,Tema,Basse,Wukari,Tambacounda,Tarrafal,Zyuzdinok,Zyuzdinot,Zyuzdinop,Zyuzdinom,Zyuzdinon,Zyuzdinos,Zyuzdinor,Zyuzdinol,Zyuzdinod,Zyuzdinog,Zyuzdinob",
-    status: "COMPLETE"
-  },
-  {
-    name: "Aas whistled",
-    i: 202998,
-    min: 4,
-    max: 11,
-    d: "",
-    m: 0,
-    b: "Aas whistled,Saminaka,Diffa,Bafatá,Yola,Foumban,Tchibanga,Gagnoa,Parakou,Cape Coast,Mutengene,Gashua,Louga,Natitingou,Tamale,Geidam,Tahoua,Wa,Bamenda,Sarh,Awka,Faranah,Dédougou,Gao,Kumba,Yamoussoukro,Moundou,Cacheu,Bobo-Dioulasso,Conakry,Dakar,Bamako,Man,Kara,Kaolack,Daloa,Gbarnga,Basse,Kumasi,Koidu,Sunyani,Ebebiyín,Kankan,Kaduna,Tambacounda,Lomé,Mopti,Maiduguri,Niamey,Ségou,Saint-Louis,Nzérékoré,Aaswhistledk,Aaswhistledt,Aaswhistledp,Aaswhistledm,Aaswhistledn,Aaswhistleds,Aaswhistledr,Aaswhistledl,Aaswhistledd,Aaswhistledg,Aaswhistledb",
+    b: "Moscow,Ryazan,Tula",
     status: "COMPLETE"
   },
   {
@@ -6518,7 +6388,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Anglo-Norman,Woliso,Luxor,Maralal,Kitale,Kismayo,Dikhil,Asmara,Tukuyu,Muyinga,Ruhengeri,Siaya,Isiolo,Gitarama,Arusha,Port Sudan,Mitsiwa,Kasese,Shinyanga,Garsen,Ngozi,Mizan Teferi,Nyamira,Sennar,Iringa,Arua,Gedaref,Newala,Niamey,Banjul,Kaolack,Praia,Conakry,Bouaké,Freetown,Dakar,Gbarnga,Korhogo,Bertoua,Kara,Mopti,Kayes,Bobo-Dioulasso,Tambacounda,Saint-Louis,Wa,Basse,Tamale,Lomé,Timbuktu,Kumasi,Nouakchott,Jos,Yola,Mindelo,AngloNormank,AngloNormant,AngloNormanp,AngloNormanm,AngloNormann,AngloNormans,AngloNormanr,AngloNormanl,AngloNormand,AngloNormang,AngloNormanb",
+    b: "London,Paris,Rouen",
     status: "COMPLETE"
   },
   {
@@ -6528,7 +6398,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Brianzöö,Owerri,Sokoto,Aba,Parakou,Thiès,Ebolowa,Kaduna,Louga,Ughelli,Kindia,Ambam,Tahoua,Wa,Okigwe,Gao,Awka,Faranah,Bida,Aksum,Ségou,Yamoussoukro,Moundou,Enugu,Sesheke,Zaria,Timbuktu,Douala,Katsina,Bamako,Man,Praia,Ebebiyín,Freetown,Daloa,Kara,Monrovia,Banjul,Porto-Novo,Accra,Mopti,Kaolack,Buea,Tambacounda,Koidu,Zinder,Abidjan,Koudougou,Bafatá,Niamey,Ouagadougou,Jos,Sokodé,Brianzk,Brianzt,Brianzp,Brianzm,Brianzn,Brianzs,Brianzr,Brianzl,Brianzd,Brianzg,Brianzb",
+    b: "Milan,Monza,Como",
     status: "COMPLETE"
   },
   {
@@ -6538,7 +6408,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Canzés,Prilep,Łódź,Cork,Zaragoza,Athlone,Oulu,Podgorica,Baranovichi,Toulon,Banja Luka,Mykolaiv,Klagenfurt,Malmö,Antwerp,Tallinn,Reims,Korçë,Zrenjanin,Aberystwyth,Shkodër,Cetinje,Sofia,Sligo,Warsaw,Zagreb,Cambridge,Kilkenny,Abidjan,Bissau,Bouaké,Accra,Praia,Koidu,Gbarnga,Nouakchott,Porto-Novo,Katsina,Korhogo,Kaduna,Kaolack,Ouagadougou,Malabo,Sikasso,Basse,Timbuktu,Minna,Man,Kumba,Bamenda,Mopti,Farafenni,Tamale,Tema,Gusau,Canzsk,Canzst,Canzsp,Canzsm,Canzsn,Canzss,Canzsr,Canzsl,Canzsd,Canzsg,Canzsb",
+    b: "Milan,Como,Lecco",
     status: "COMPLETE"
   },
   {
@@ -6548,7 +6418,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Castilian Spanish,Dundee,Podgorica,Liepāja,Soroca,Ioannina,Antwerp,Vantaa,Daugavpils,Trieste,Subotica,Dubrovnik,Dijon,Minsk,Szeged,Maribor,Varna,Liberec,Gothenburg,Lille,Kópavogur,Dudelange,Pyongyang,Shenzhen,Kaohsiung,Kanazawa,Akita,Taipei,Nice,Toulouse,Wroclaw,Linz,Innsbruck,Bilbao,Reykjanesbær,Marseille,Málaga,Liverpool,Seville,Zaragoza,Hamburg,The Hague,Naples,Barcelona,Waterford,Birmingham,Leeds,Bydgoszcz,Tampere,Malmö,Winterthur,Munich,Basel,Aveiro,Stavanger,CastilianSpanishk,CastilianSpanisht,CastilianSpanishp,CastilianSpanishm,CastilianSpanishn,CastilianSpanishs,CastilianSpanishr,CastilianSpanishl,CastilianSpanishd,CastilianSpanishg,CastilianSpanishb",
+    b: "Madrid,Toledo,Segovia",
     status: "COMPLETE"
   },
   {
@@ -6558,7 +6428,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Castúo,Prilep,Łódź,Cork,Zaragoza,Athlone,Oulu,Podgorica,Baranovichi,Toulon,Banja Luka,Mykolaiv,Klagenfurt,Malmö,Antwerp,Tallinn,Reims,Korçë,Zrenjanin,Aberystwyth,Shkodër,Cetinje,Sofia,Sligo,Naples,Sheffield,Odesa,Valencia,Daloa,Ouagadougou,Cotonou,Accra,Jalingo,Conakry,Kano,Dakar,Monrovia,Kankan,Lomé,Gbarnga,Katsina,Sokodé,Praia,Ebebiyín,Gusau,Kaduna,Sunyani,Maiduguri,Garoua,Ziguinchor,Bouaké,Niamey,Abidjan,Nouakchott,Bamako,Castok,Castot,Castop,Castom,Caston,Castos,Castor,Castol,Castod,Castog,Castob",
+    b: "Badajoz,Caceres,Mérida",
     status: "COMPLETE"
   },
   {
@@ -6568,7 +6438,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Cremunés,Swansea,Poznań,Prilep,Porto,Linköping,Marseille,Bar,Reims,Kharkiv,Tuzla,Chișinău,Mykolaiv,Bruges,Sligo,Munich,Tallinn,Ruse,Brașov,Zrenjanin,Korçë,Toulouse,Varna,Cetinje,Cahul,Florence,Rotterdam,Graz,Abidjan,Bouaké,Bissau,Daloa,Tema,Katsina,Kankan,Banjul,Thiès,Korhogo,Ebebiyín,Bolama,Gusau,Koidu,Ségou,Monrovia,Bafatá,Sokodé,Zaria,Conakry,Ouagadougou,Saint-Louis,Basse,Nouakchott,Gbarnga,Dakar,Tambacounda,Cremunsk,Cremunst,Cremunsp,Cremunsm,Cremunsn,Cremunss,Cremunsr,Cremunsl,Cremunsd,Cremunsg,Cremunsb",
+    b: "Cremona,Mantua,Brescia",
     status: "COMPLETE"
   },
   {
@@ -6578,7 +6448,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Crișana,Newcastle,Aveiro,Zugdidi,Dubrovnik,Fier,Randers,Burgas,Szeged,Ruse,Genoa,Newport,Trondheim,Kópavogur,Klaipėda,Nottingham,Zrenjanin,Tuzla,Kraków,Pleven,Bilbao,Sofia,Sligo,Salzburg,Lugano,Cahul,Florence,Rotterdam,Kankan,Jos,Banjul,Nouakchott,Dakar,Freetown,Accra,Bissau,Kaolack,Daloa,Bamenda,Abidjan,Kayes,Koidu,Koudougou,Korhogo,Tenkodogo,Ouagadougou,Ngaoundéré,Maiduguri,Monrovia,Gusau,Warri,Assomada,Brikama,Tambacounda,Kumba,Crianak,Crianat,Crianap,Crianam,Crianan,Crianas,Crianar,Crianal,Crianad,Crianag,Crianab",
+    b: "Oradea,Arad,Timisoara",
     status: "COMPLETE"
   },
   {
@@ -6588,7 +6458,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Icelandic,Gabala,Telavi,Lahij,Yevlakh,Laryak,Hrazdan,Kropotkin,Shamakhi,Sochi,Qonagkend,Xinaliq,Balakan,Khachmaz,Vladimir,Salekhard,Stepanakert,Nice,Kotor,Liverpool,Brașov,Helsingør,Kaunas,Nottingham,Braga,Leipzig,Sofia,Ljubljana,Tbilisi,Kutaisi,Achkhoy-Martan,Poti,Kobuleti,Sukhumi,Gori,Makhachkala,Khasavyurt,Gagra,Ochamchire,Abinsk,Borjomi,Kizilyurt,Samashki,Urus-Martan,Izberbash,Avtury,Slavyansk-na-Kubani,Nalchik,Kaspiysk,Kizlyar,Vladikavkaz,Grozny,Alagir,Adygeysk,Icelandick,Icelandict,Icelandicp,Icelandicm,Icelandicn,Icelandics,Icelandicr,Icelandicl,Icelandicd,Icelandicg,Icelandicb",
+    b: "Reykjavik,Akureyri,Isafjordur",
     status: "COMPLETE"
   },
   {
@@ -6598,7 +6468,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Irish,Sheffield,Dubrovnik,Charleroi,Elbasan,Szeged,Plovdiv,Shkodër,Linköping,Turin,Niš,Cardiff,Kópavogur,Aalborg,Vilnius,Tuzla,Kragujevac,Kuopio,Sofia,Seville,Soroca,Waterford,Mdina,Lucerne,Florence,Cluj-Napoca,Craiova,Pécs,Bilbao,Krakow,Linz,Palermo,Nantes,Lisbon,Utrecht,Vejle,Naples,Plzeň,Stuttgart,Milan,Bordeaux,Chur,Munich,Berlin,Leipzig,London,Stockholm,Manchester,Poznan,Zurich,Leeds,Bologna,Oslo,Liberec,Irishk,Irisht,Irishp,Irishm,Irishn,Irishs,Irishr,Irishl,Irishd,Irishg,Irishb",
+    b: "Dublin,Cork,Galway",
     status: "COMPLETE"
   },
   {
@@ -6608,7 +6478,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Italo-Australian,Rabaul,Uaboe,Sogeri,Kone,Kavieng,Koror,Tabiteuea,Arno,Kolonia,Majuro,Palmerston North,Leulumoega,Kimbe,Noumén,Munda,Abaiang,Levuka,Denigomodu,Peleliu,Ohonua,Tarawa,Kairuku,Wollongong,Whangarei,Manchester,Niš,Sydney,Melbourne,Brisbane,Canberra,Fitzroy Crossing,Oodnadatta,Hobart,Wyndham,Mount Isa,Esperance,Newcastle,Geelong,Daly River,Gold Coast,Sunshine Coast,Derby,Kununurra,Karratha,Geraldton,Bunbury,Leigh Creek,Kalkarindji,Albany,Adelaide,Wadeye,Elcho Island,ItaloAustraliank,ItaloAustraliant,ItaloAustralianp,ItaloAustralianm,ItaloAustraliann,ItaloAustralians,ItaloAustralianr,ItaloAustralianl,ItaloAustraliand,ItaloAustraliang,ItaloAustralianb",
+    b: "Sydney,Melbourne,Adelaide",
     status: "COMPLETE"
   },
   {
@@ -6618,7 +6488,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Judeo-Aragonese,Bida,Koudougou,Tema,Kara,Kaduna,Bafatá,Yola,Kindia,Tchibanga,Aba,Parakou,Brikama,Gao,Gashua,Louga,Ijebu Ode,Koulikoro,Ségou,Tahoua,Wa,Enugu,Luba,Banfora,Faranah,Bata,Warri,Nkongsamba,Liège,Strasbourg,Toulouse,Madrid,Barcelona,Liverpool,Granada,Ghent,Dublin,Bilbao,Fredrikstad,Cork,Düsseldorf,Nice,Locarno,Bern,Bologna,Salzburg,Lucerne,Aveiro,Stockholm,Berlin,Edinburgh,Lyon,Florence,Warsaw,Drammen,JudeoAragonesek,JudeoAragoneset,JudeoAragonesep,JudeoAragonesem,JudeoAragonesen,JudeoAragoneses,JudeoAragoneser,JudeoAragonesel,JudeoAragonesed,JudeoAragoneseg,JudeoAragoneseb",
+    b: "Zaragoza,Huesca,Teruel",
     status: "COMPLETE"
   },
   {
@@ -6628,7 +6498,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Lower Sorbian,Canterbury,Soroca,The Hague,Viljandi,Daugavpils,Patras,Graz,Helsingør,Dubrovnik,Catania,Aberystwyth,Lisburn,Szeged,Mosta,Sliema,Akureyri,Zadar,Drammen,Kópavogur,Faro,Celje,Nice,Tuzla,Cetinje,Belfast,Niš,Strasbourg,Ufa,Moscow,Yekaterinburg,Omsk,Rostov-on-Don,Rijeka,Žilina,Perm,Zaporizhzhia,Chișinău,Kumanovo,Novosibirsk,Baranovichi,Poznań,Kharkiv,Babruysk,Mogilev,Elbląg,Saratov,Stara Zagora,Sofia,Voronezh,Subotica,Plovdiv,Burgas,Banská Bystrica,LowerSorbiank,LowerSorbiant,LowerSorbianp,LowerSorbianm,LowerSorbiann,LowerSorbians,LowerSorbianr,LowerSorbianl,LowerSorbiand,LowerSorbiang,LowerSorbianb",
+    b: "Cottbus,Leipzig,Dresden",
     status: "COMPLETE"
   },
   {
@@ -6638,7 +6508,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Maltese Italian,Glasgow,Soroca,Riga,Larissa,Daugavpils,Espoo,Drammen,Messina,Dubrovnik,Newry,Toulouse,Rabat,Szeged,Egilsstaðir,Antwerp,Šibenik,Ostrava,Niš,Aveiro,Kópavogur,Strasbourg,Vantaa,Luxembourg,Sligo,Bangor,Genoa,Dresden,Aleppo,Umm Qasr,Aqaba,Nablus,Asyut,Karbala,Irbid,Beirut,Doha,Kirkuk,Basra,Erbil,Khartoum,Muscat,Najaf,Istanbul,Gaza,Kuwait City,Antalya,Mosul,Cairo,Urfa,Salalah,Manama,Gaziantep,Port Said,Diyarbakir,MalteseItaliank,MalteseItaliant,MalteseItalianp,MalteseItalianm,MalteseItaliann,MalteseItalians,MalteseItalianr,MalteseItalianl,MalteseItaliand,MalteseItaliang,MalteseItalianb",
+    b: "Valletta,Sliema,Mdina",
     status: "COMPLETE"
   },
   {
@@ -6648,7 +6518,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Moldavian,Leicester,Daugavpils,Tromsø,Tallinn,Dubrovnik,Stara Zagora,Belfast,Odense,Szeged,Florence,Kharkiv,Aberystwyth,Valletta,Bergen,Panevėžys,Kópavogur,Zagreb,Nyíregyháza,Wrocław,Tuzla,Waterford,Sofia,Nikšić,Madrid,Zürich,Bristol,Toulon,Bissau,Tema,Kankan,Basse,Koidu,Conakry,Bata,Banfora,Nzérékoré,Korhogo,Tarrafal,Maiduguri,Praia,Kara,Freetown,Mopti,Nouakchott,Farafenni,Accra,Sokodé,Kayes,Zaria,Yamoussoukro,Bamako,Kumasi,Jos,Wa,Chisinau,Balti,Cahul,Ungheni,Soroca,Orhei,Hincesti,Comrat,Tiraspol,Bender,Straseni,Riscani,Drochia,Edinet,Briceni,Ocnita,Anenii Noi,Calarasi,Ialoveni,Singerei,Nisporeni,Rezina,Telenesti,Floresti,Soldanesti,Cimislia,Basarabeasca,Taraclia,Cantemir,Leova,Glodeni,Falesti,Criuleni,Dubasari,Grigoriopol,Slobozia,Camenca,Ribnita,Chisinau Nou,Vadul lui Voda,Cricova,Codru,Vatra,Durlesti,Stauceni,Bubuieci,Ciorescu,Bacioi,Colonita,Ghidighici,Budești,Cojusna,Crucea",
+    b: "Chisinau,Balti,Tiraspol",
     status: "COMPLETE"
   },
   {
@@ -6658,7 +6528,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Molisan,Newcastle,Aveiro,Zugdidi,Dubrovnik,Fier,Randers,Burgas,Szeged,Ruse,Genoa,Newport,Trondheim,Kópavogur,Klaipėda,Nottingham,Zrenjanin,Tuzla,Kraków,Pleven,Bilbao,Sofia,Sligo,Salzburg,Lugano,Brussels,Dijon,Nantes,Johannesburg,Bloemfontein,East London,Nelspruit,Pretoria,Mafikeng,Vereeniging,Mohale's Hoek,Gweru,Tembisa,Blantyre,Lilongwe,Mzuzu,Welkom,Mmabatho,Kwekwe,Ndola,Harare,Molepolole,Quelimane,Windhoek,Grootfontein,Rustenburg,Livingstone,Qacha's Nek,Mufulira,Kimberley,Molisank,Molisant,Molisanp,Molisanm,Molisann,Molisans,Molisanr,Molisanl,Molisand,Molisang,Molisanb",
+    b: "Campobasso,Termoli,Isernia",
     status: "COMPLETE"
   },
   {
@@ -6668,7 +6538,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Monégasque,Mogilev,Szczecin,Liège,Braga,Prilep,Toulouse,Sligo,Kotor,Dnipro,Canterbury,Bijeljina,Szeged,Belfast,Leuven,Mykolaiv,Frankfurt,Villach,Aalborg,Tallinn,Dijon,Berat,Zrenjanin,Ruse,Bremen,Manchester,Niš,Yerevan,Kampong Cham,Hat Yai,Lạng Sơn,Sihanoukville,Phan Thiet,Can Tho,Chiang Mai,My Tho,Hue,Surat Thani,Savannakhet,Luang Prabang,Hanoi,Hong Kong,Pakse,Takeo,Mandalay,Xieng Khouang,Phongsali,Wuzhou,Guiyang,Fangchenggang,Battambang,Siem Reap,Khon Kaen,Pursat,Mawlamyine,Mongasquek,Mongasquet,Mongasquep,Mongasquem,Mongasquen,Mongasques,Mongasquer,Mongasquel,Mongasqued,Mongasqueg,Mongasqueb",
+    b: "Monaco,Monte Carlo,La Condamine",
     status: "COMPLETE"
   },
   {
@@ -6688,7 +6558,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Paḷḷuezu,Owerri,Sokoto,Aba,Parakou,Thiès,Ebolowa,Kaduna,Louga,Ughelli,Kindia,Ambam,Tahoua,Wa,Okigwe,Gao,Awka,Faranah,Bida,Aksum,Ségou,Yamoussoukro,Moundou,Enugu,Sesheke,Zaria,Timbuktu,Douala,Tema,Daloa,Cotonou,Bissau,Katsina,Banjul,Man,Warri,Ouagadougou,Porto-Novo,Maiduguri,Kayes,Koudougou,Nouakchott,Bauchi,Mopti,Kaolack,Sikasso,Conakry,Malabo,Bafatá,Mindelo,Saint-Louis,Jalingo,Pauezuk,Pauezut,Pauezup,Pauezum,Pauezun,Pauezus,Pauezur,Pauezul,Pauezud,Pauezug,Pauezub",
+    b: "Oviedo,Gijon,Aviles",
     status: "COMPLETE"
   },
   {
@@ -6698,7 +6568,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Podlachian,Mogilev,Szczecin,Liège,Braga,Prilep,Toulouse,Sligo,Kotor,Dnipro,Canterbury,Bijeljina,Szeged,Belfast,Leuven,Mykolaiv,Frankfurt,Villach,Aalborg,Tallinn,Dijon,Berat,Zrenjanin,Ruse,Bremen,Coimbra,Vienna,Bordeaux,Bamako,Bouaké,Timbuktu,Conakry,Banjul,Dakar,Gusau,Abidjan,Daloa,Kara,Freetown,Ouagadougou,Nzérékoré,Niamey,Sunyani,Maiduguri,Koudougou,Kumasi,Kayes,Ségou,Ebebiyín,Bauchi,Yamoussoukro,Bafatá,Bamenda,Porto-Novo,Sokoto,Podlachiank,Podlachiant,Podlachianp,Podlachianm,Podlachiann,Podlachians,Podlachianr,Podlachianl,Podlachiand,Podlachiang,Podlachianb",
+    b: "Bialystok,Lublin,Brest",
     status: "COMPLETE"
   },
   {
@@ -6708,7 +6578,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Polabian,Swansea,Poznań,Prilep,Porto,Linköping,Marseille,Bar,Reims,Kharkiv,Tuzla,Chișinău,Mykolaiv,Bruges,Sligo,Munich,Tallinn,Ruse,Brașov,Zrenjanin,Korçë,Toulouse,Varna,Cetinje,Kranj,Oslo,Podgorica,Kuopio,Moscow,Babruysk,Ljubljana,Odesa,Ufa,Banská Bystrica,Omsk,Saint Petersburg,Subotica,Perm,Veliko Tarnovo,Gomel,Ungheni,Volgograd,Celje,Minsk,Stara Zagora,Vitebsk,Warsaw,Saratov,Plovdiv,Yekaterinburg,Sofia,Polabiank,Polabiant,Polabianp,Polabianm,Polabiann,Polabians,Polabianr,Polabianl,Polabiand,Polabiang,Polabianb",
+    b: "Lüneburg,Hamburg,Berlin",
     status: "COMPLETE"
   },
   {
@@ -6718,7 +6588,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Pomeranian,Mogilev,Szczecin,Liège,Braga,Prilep,Toulouse,Sligo,Kotor,Dnipro,Canterbury,Bijeljina,Szeged,Belfast,Leuven,Mykolaiv,Frankfurt,Villach,Aalborg,Tallinn,Dijon,Berat,Zrenjanin,Ruse,Bremen,Nara,Chiayi,Busan,Bouaké,Bamako,Tambacounda,Koidu,Warri,Accra,Abidjan,Gbarnga,Freetown,Dakar,Porto-Novo,Kankan,Ebebiyín,Sokodé,Basse,Monrovia,Saint-Louis,Koudougou,Cotonou,Maiduguri,Bauchi,Brikama,Garoua,Bamenda,Praia,Jos,Maroua,Pomeraniank,Pomeraniant,Pomeranianp,Pomeranianm,Pomeraniann,Pomeranians,Pomeranianr,Pomeranianl,Pomeraniand,Pomeraniang,Pomeranianb",
+    b: "Gdansk,Szczecin,Koszalin",
     status: "COMPLETE"
   },
   {
@@ -6728,7 +6598,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Ripuarian (Platt),N'Djamena,Mubi,Bida,Koudougou,Bole,Bamenda,Nguru,Bafatá,Gashua,Mongomo,Lafia,Aba,Parakou,Banjul,Senanga,Yola,Louga,Bo,Tema,Ambam,Jos,Wa,Kindia,Boké,Awka,Faranah,Abidjan,Dundalk,Liberec,Drogheda,Zaragoza,Barcelona,Stuttgart,Granada,Seville,Örebro,Cologne,Birmingham,Drammen,Hradec Králové,Turin,Munich,Leeds,Copenhagen,Naples,České Budějovice,Krakow,Aarhus,Kolding,Szczecin,Nice,Manchester,Dublin,Florence,Ripuariank,Ripuariant,Ripuarianp,Ripuarianm,Ripuariann,Ripuarians,Ripuarianr,Ripuarianl,Ripuariand,Ripuariang,Ripuarianb",
+    b: "Cologne,Düsseldorf,Aachen",
     status: "COMPLETE"
   },
   {
@@ -6738,7 +6608,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Romani,Prilep,Łódź,Cork,Zaragoza,Athlone,Oulu,Podgorica,Baranovichi,Toulon,Banja Luka,Mykolaiv,Klagenfurt,Malmö,Antwerp,Tallinn,Reims,Korçë,Zrenjanin,Aberystwyth,Shkodër,Cetinje,Sofia,Sligo,Wuhan,Kawasaki,Jeonju,Changsha,Lyon,Bilbao,Nice,Hamburg,Waterford,Prague,Málaga,Munich,Valencia,Copenhagen,Bydgoszcz,Trondheim,Frankfurt,Liège,Nantes,Warsaw,Dundalk,Leeds,Venice,Florence,Rome,Naples,Randers,Plzeň,Palermo,Leoben",
+    b: "Skopje,Belgrade,Sofia",
     status: "COMPLETE"
   },
   {
@@ -6748,7 +6618,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Serbo-Croatian,Plzeň,Glasgow,Viseu,Mogilev,Bordeaux,Esch-sur-Alzette,Prilep,Mariupol,Lyon,Kumanovo,Nyíregyháza,Reims,Trondheim,Hannover,Omagh,Armagh,Mykolaiv,Rijeka,Pärnu,Tallinn,Thessaloniki,Bonn,Paris,Kópavogur,Stirling,Koper,Kranj,Novosibirsk,Odesa,Saint Petersburg,Voronezh,Minsk,Rostov-on-Don,Volgograd,Ufa,Lviv,Szczecin,Krasnoyarsk,Zagreb,Kraków,Vitebsk,Perm,Brest,Kazan,Kharkiv,Omsk,Sarajevo,Gomel,Žilina,Ungheni,Nitra,Wrocław,SerboCroatiank,SerboCroatiant,SerboCroatianp,SerboCroatianm,SerboCroatiann,SerboCroatians,SerboCroatianr,SerboCroatianl,SerboCroatiand,SerboCroatiang,SerboCroatianb",
+    b: "Belgrade,Zagreb,Sarajevo",
     status: "COMPLETE"
   },
   {
@@ -6758,7 +6628,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Silesian German,Glasgow,Soroca,Riga,Larissa,Daugavpils,Espoo,Drammen,Messina,Dubrovnik,Newry,Toulouse,Rabat,Szeged,Egilsstaðir,Antwerp,Šibenik,Ostrava,Niš,Aveiro,Kópavogur,Strasbourg,Vantaa,Luxembourg,Newcastle,Swansea,Pécs,Vienna,Paris,Warsaw,Liverpool,Ghent,Helsinki,Waterford,Madrid,Granada,Bordeaux,Oslo,Venice,Palermo,Bydgoszcz,Reykjanesbær,Birmingham,Dublin,Leipzig,Florence,Bern,Málaga,Liège,Leeds,Bilbao,Liberec,SilesianGermank,SilesianGermant,SilesianGermanp,SilesianGermanm,SilesianGermann,SilesianGermans,SilesianGermanr,SilesianGermanl,SilesianGermand,SilesianGermang,SilesianGermanb",
+    b: "Katowice,Wroclaw,Opole",
     status: "COMPLETE"
   },
   {
@@ -6768,7 +6638,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Slovincian,Mogilev,Szczecin,Liège,Braga,Prilep,Toulouse,Sligo,Kotor,Dnipro,Canterbury,Bijeljina,Szeged,Belfast,Leuven,Mykolaiv,Frankfurt,Villach,Aalborg,Tallinn,Dijon,Berat,Zrenjanin,Ruse,Bremen,The Hague,Bologna,Gdańsk,Bamako,Freetown,Daloa,Ziguinchor,Kaolack,Banjul,Conakry,Sokodé,Bouaké,Korhogo,Bissau,Kayes,Bauchi,Ebebiyín,Praia,Maiduguri,Timbuktu,Lomé,Cotonou,Bobo-Dioulasso,Tamale,Man,Koudougou,Parakou,Monrovia,Tambacounda,Malabo,Slovinciank,Slovinciant,Slovincianp,Slovincianm,Slovinciann,Slovincians,Slovincianr,Slovincianl,Slovinciand,Slovinciang,Slovincianb",
+    b: "Kluki,Smołdzino,Gardna Wielka,Gardna Mała,Izbica,Łeba,Rowy,Słupsk,Leba,Smoldzino",
     status: "COMPLETE"
   },
   {
@@ -6778,17 +6648,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Standard Swedish,Panevėžys,České Budějovice,Rotterdam,Espoo,Rennes,Mogilev,Differdange,York,Tiraspol,Prilep,Tetovo,Zadar,Cluj-Napoca,Tromsø,Dresden,Zürich,Patras,Mykolaiv,Rakvere,Mostar,Heraklion,Tallinn,Liège,Liepāja,Bari,Linköping,Trondheim,Lyon,Gdansk,Nice,Strasbourg,Zaragoza,Zurich,Bordeaux,Tampere,Hamburg,Berlin,Chur,Frankfurt,Munich,Naples,Maastricht,Braga,Lausanne,Lucerne,London,Birmingham,Rome,Turin,Liberec,Edinburgh,Plzeň,Leeds,Glasgow,StandardSwedishk,StandardSwedisht,StandardSwedishp,StandardSwedishm,StandardSwedishn,StandardSwedishs,StandardSwedishr,StandardSwedishl,StandardSwedishd,StandardSwedishg,StandardSwedishb",
-    status: "COMPLETE"
-  },
-  {
-    name: "Swedish (native-speakers subset)",
-    i: 203035,
-    min: 4,
-    max: 11,
-    d: "",
-    m: 0,
-    b: "Swedish (native-speakers subset),Miskolc,Cluj-Napoca,Tromsø,Viljandi,Dresden,Klaipėda,Edinburgh,Groningen,Nova Gorica,Rakvere,Oulu,Heraklion,Timișoara,Larissa,Padua,Armagh,Malmö,Qormi,Mogilev,Hafnarfjörður,Glasgow,Dubrovnik,Prilep,Bangor,Celje,Linköping,Kharkiv,Strasbourg,Düsseldorf,Lyon,Nice,Granada,Frankfurt,Oslo,Linz,Valencia,Málaga,Munich,Esbjerg,Milan,Poznan,Rome,Florence,Bilbao,Stuttgart,Lucerne,Bristol,Naples,Liberec,Wroclaw,Seville,Bregenz,Funchal,Norrköping,Swedishk,Swedisht,Swedishp,Swedishm,Swedishn,Swedishs,Swedishr,Swedishl,Swedishd,Swedishg,Swedishb",
+    b: "Stockholm,Gothenburg,Malmö",
     status: "COMPLETE"
   },
   {
@@ -6798,7 +6658,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Upper Saxon,Oxford,Utrecht,Daugavpils,Narva,Bergen,Dubrovnik,Esbjerg,Cluj-Napoca,Verona,Szeged,Belfast,Poznań,Birkirkara,Reykjavík,České Budějovice,Rijeka,Kópavogur,Gdańsk,Randers,Coimbra,Tuzla,Lyon,Budva,Ghent,Vilnius,Malmö,Bilbao,Zurich,Granada,Liberec,Nantes,Dublin,Munich,Salzburg,Toulouse,Milan,Bordeaux,Berlin,Porto,Madrid,Rome,Leipzig,Amadora,Seville,Liège,Västerås,Vejle,Palermo,Lublin,Amsterdam,Plzeň,Stuttgart,UpperSaxonk,UpperSaxont,UpperSaxonp,UpperSaxonm,UpperSaxonn,UpperSaxons,UpperSaxonr,UpperSaxonl,UpperSaxond,UpperSaxong,UpperSaxonb",
+    b: "Dresden,Leipzig,Chemnitz",
     status: "COMPLETE"
   },
   {
@@ -6808,7 +6668,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Valdôtain,Yola,Aplahoué,Bissau,Aba,Minna,Umuahia,Rijau,Tambacounda,Louga,Bimbila,Sapele,Ambam,Kaolack,Wa,Maiduguri,Nsukka,Awka,Labé,Praia,Aksum,Takum,Yamoussoukro,Moundou,Neves,Sesheke,Okene,Timbuktu,Chiang Mai,Hanoi,Mandalay,Quy Nhon,Nanning,Chiang Rai,Kunming,My Tho,Luang Prabang,Phan Thiet,Vinh,Udon Thani,Savannakhet,Fangchenggang,Pattaya,Takeo,Hai Phong,Xieng Khouang,Pathein,Sihanoukville,Nakhon Ratchasima,Macau,Beihai,Battambang,Khon Kaen,Sơn La,Liuzhou,Valdtaink,Valdtaint,Valdtainp,Valdtainm,Valdtainn,Valdtains,Valdtainr,Valdtainl,Valdtaind,Valdtaing,Valdtainb",
+    b: "Aosta,Courmayeur,Saint-Vincent",
     status: "COMPLETE"
   },
   {
@@ -6818,7 +6678,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Walser German,Canterbury,Soroca,The Hague,Viljandi,Daugavpils,Patras,Graz,Helsingør,Dubrovnik,Catania,Aberystwyth,Lisburn,Szeged,Mosta,Sliema,Akureyri,Zadar,Drammen,Kópavogur,Faro,Celje,Nice,Tuzla,Cetinje,Oslo,Poznań,Padua,Toulouse,Lyon,Strasbourg,Hamburg,Rome,Liverpool,Malmö,Amsterdam,Manchester,Randers,Bristol,Turin,Edinburgh,Wroclaw,Bilbao,Bydgoszcz,Lucerne,Plzeň,Norrköping,Dundalk,Venice,Gdansk,Waterford,Copenhagen,Innsbruck,WalserGermank,WalserGermant,WalserGermanp,WalserGermanm,WalserGermann,WalserGermans,WalserGermanr,WalserGermanl,WalserGermand,WalserGermang,WalserGermanb",
+    b: "Brig,Sion,Martigny",
     status: "COMPLETE"
   },
   {
@@ -6828,7 +6688,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "West Polesian,Okigwe,Fada N'Gourma,Gwoza,Bafatá,Yola,Makokou,Bobo-Dioulasso,Aba,Parakou,Dosso,Rijau,Cotonou,Louga,Bitam,Niamey,Ambam,Sekondi,Wa,Kissidougou,Korhogo,Awka,Tema,Yusufari,Aksum,Katsina,Yamoussoukro,Moundou,Moscow,Novosibirsk,Sarajevo,Omsk,Volgograd,Babruysk,Saratov,Pančevo,Chișinău,Katowice,Zaporizhzhia,Saint Petersburg,Grodno,Yekaterinburg,Nizhny Novgorod,Vinnytsia,Mykolaiv,Wrocław,Subotica,Bratislava,Sofia,Kumanovo,Lviv,Brno,Tetovo,Zenica,Warsaw,WestPolesiank,WestPolesiant,WestPolesianp,WestPolesianm,WestPolesiann,WestPolesians,WestPolesianr,WestPolesianl,WestPolesiand,WestPolesiang,WestPolesianb",
+    b: "Brest,Lublin,Bialystok",
     status: "COMPLETE"
   },
   {
@@ -6838,7 +6698,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Wisconsin Walloon,Dundee,Podgorica,Liepāja,Soroca,Ioannina,Antwerp,Vantaa,Daugavpils,Trieste,Subotica,Dubrovnik,Dijon,Minsk,Szeged,Maribor,Varna,Liberec,Gothenburg,Lille,Kópavogur,Dudelange,Skopje,Genoa,Grenoble,Cardiff,Constanța,Rome,Limerick,Bydgoszcz,Trondheim,Funchal,Barcelona,Milan,Toulouse,Málaga,Zaragoza,Chur,Stuttgart,Liège,Seville,Glasgow,Gdansk,Florence,Frankfurt,Oulu,Cologne,České Budějovice,Innsbruck,Szczecin,Garðabær,Bologna,Brno,Palermo,Olomouc,WisconsinWalloonk,WisconsinWalloont,WisconsinWalloonp,WisconsinWalloonm,WisconsinWalloonn,WisconsinWalloons,WisconsinWalloonr,WisconsinWalloonl,WisconsinWalloond,WisconsinWalloong,WisconsinWalloonb",
+    b: "Madison,Milwaukee,Green Bay",
     status: "COMPLETE"
   },
   {
@@ -6848,7 +6708,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Wymysorys,Leicester,Daugavpils,Tromsø,Tallinn,Dubrovnik,Stara Zagora,Belfast,Odense,Szeged,Florence,Kharkiv,Aberystwyth,Valletta,Bergen,Panevėžys,Kópavogur,Zagreb,Nyíregyháza,Wrocław,Tuzla,Waterford,Sofia,Nikšić,Charleroi,Utrecht,Oslo,Kyiv,Bamenda,Accra,Bamako,Nouakchott,Gbarnga,Man,Cotonou,Conakry,Dakar,Mopti,Bouaké,Freetown,Lafia,Katsina,Kumasi,Lomé,Tambacounda,Koudougou,Niamey,Sunyani,Nzérékoré,Ouagadougou,Koidu,Bafatá,Ziguinchor,Kankan,Timbuktu,Wymysorysk,Wymysoryst,Wymysorysp,Wymysorysm,Wymysorysn,Wymysoryss,Wymysorysr,Wymysorysl,Wymysorysd,Wymysorysg,Wymysorysb",
+    b: "Bielsko-Biała,Żywiec,Wadowice",
     status: "COMPLETE"
   },
   {
@@ -6858,7 +6718,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Yenish,Prilep,Łódź,Cork,Zaragoza,Athlone,Oulu,Podgorica,Baranovichi,Toulon,Banja Luka,Mykolaiv,Klagenfurt,Malmö,Antwerp,Tallinn,Reims,Korçë,Zrenjanin,Aberystwyth,Shkodër,Cetinje,Sofia,Sligo,Porto-Novo,Oyo,Warri,Niamey,Praia,Conakry,Abidjan,Bissau,Daloa,Bamenda,Katsina,Ziguinchor,Kankan,Garoua,Freetown,Maiduguri,Kaolack,Koidu,Nouakchott,Ségou,Cotonou,Koudougou,Bertoua,Accra,Thiès,Bauchi,Ouagadougou,Monrovia,Korhogo,Jalingo,Yenishk,Yenisht,Yenishp,Yenishm,Yenishn,Yenishs,Yenishr,Yenishl,Yenishd,Yenishg,Yenishb",
+    b: "Strasbourg,Colmar,Mulhouse",
     status: "COMPLETE"
   },
   {
@@ -6868,7 +6728,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Zeelandic,Gabala,Telavi,Lahij,Yevlakh,Laryak,Hrazdan,Kropotkin,Shamakhi,Sochi,Qonagkend,Xinaliq,Balakan,Khachmaz,Vladimir,Salekhard,Stepanakert,Abéché,Yako,Sekondi,Bogoro,Gusau,Maiduguri,Accra,Jalingo,Warri,Thiès,Wa,Achkhoy-Martan,Tbilisi,Gori,Makhachkala,Kobuleti,Akhaltsikhe,Nalchik,Ochamchire,Batumi,Karabulaq,Rustavi,Gagra,Poti,Derbent,Avtury,Khabez,Vladikavkaz,Kizilyurt,Adygeysk,Izberbash,Kaspiysk,Mozdok,Argun,Shali,Slavyansk-na-Kubani,Abinsk,Nartkala,Zeelandick,Zeelandict,Zeelandicp,Zeelandicm,Zeelandicn,Zeelandics,Zeelandicr,Zeelandicl,Zeelandicd,Zeelandicg,Zeelandicb",
+    b: "Middelburg,Vlissingen,Goes",
     status: "COMPLETE"
   },
   {

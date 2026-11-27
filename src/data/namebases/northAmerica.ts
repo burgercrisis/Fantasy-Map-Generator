@@ -48,7 +48,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 20,
     d: "lnrm",
     m: 0.42,
-    b: "Maine,Vermont,New Hampshire,Massachusetts,Rhode Island,Connecticut,Aroostook County,Madawaska,Van Buren,Fort Kent,Presque Isle,Caribou,Lewiston,Auburn,Biddeford,Saco,Portland,Bangor,Burlington,Winooski,Plattsburgh,Lowell,Manchester,Fall River,New Bedford",
+    b: "Boston,Portland,Providence",
     status: "COMPLETE"
   },
   {
@@ -148,7 +148,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 26,
     d: "lnrt",
     m: 0.32,
-    b: "Edmundston,Saint-Basile,Saint-Léolin,Rivière-Verte,Lac-Baker,Haut-Madawaska,Saint-Joseph-de-Madawaska,Saint-Jacques,Saint-Hilaire,Baker Brook,Clair,Saint-François-de-Madawaska,Siegas,Sainte-Anne-de-Madawaska,Connors,Saint-Léonard,Madawaska,Fort Kent,Van Buren,Grand Isle,Saint-Agatha,Allagash,Eagle Lake,Fort Kent Mills,Wallagrass,Daigle,Upper Frenchville,St. David,Hamlin,Cyr Plantation,Frenchville,Saint-Quentin,Kedgwick,Saint-André",
+    b: "Madawaska,Edmundston,Campbellton",
     status: "COMPLETE"
   },
   {
@@ -188,7 +188,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 17,
     d: "lnrt",
     m: 0.57,
-    b: "Missouri,Illinois,St. Louis,Ste. Genevieve,Cape Girardeau,New Madrid,Carondalet,Prairie du Rocher,Kaskaskia,Fort de Chartres,Cahokia,Florissant,Portage des Sioux,Old Mines,Mine Renault,Potosi,Washington County,Ste. Mary,Perryville,Jackson",
+    b: "St. Louis,New Orleans,Mobile",
     status: "COMPLETE"
   },
   {
@@ -238,7 +238,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 15,
     d: "lnrt",
     m: 0,
-    b: "Grayling,Anvik,Shageluk,Holy Cross,Stony River,Dishkaket,Innoko River,Yukon River,Bonasila,Georgetown,McGrath,Kuskokwim River",
+    b: "Anchorage,Fairbanks,Nome",
     status: "COMPLETE"
   },
   {
@@ -288,7 +288,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 16,
     d: "lnrt",
     m: 0,
-    b: "Prescott,Fort McDowell,Camp Verde,Mazatzal,Verde,Rio Verde,Hassayampa,Wickenburg,Congress,Salome,Kirkland Valley,Wiltaika,Harquahala,Castle Dome,Pinal Mountains,McDowell Mountains,Four Peaks,Superstition Mountains,Mazatzal Mountains,Agua Fria,Black Hills,Sierra Ancha,Cordes,Cedar Bench,McDowell Range,Prescott Valley,Chino Valley,Wilhoit,Wagoner,Fossil Creek,Oak Creek,Dripping Springs,Walker Creek",
+    b: "Prescott,Camp Verde,Payson",
     status: "COMPLETE"
   },
   {
@@ -318,7 +318,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 27,
     d: "lnrt",
     m: 0.15,
-    b: "Oneida Castle,Kanawalohale,Old Oneida,Oriska,Nichols Pond,Cowassalon,Canaseraga,Ganadoga,Tkanetota,Tegasoke,Hostayuntwa,Ossewingo,Ostogeron,Schoherage,Solocka,Awegen,Cahunghage,Opolopong,Canowdowsa,Sevege,Southwold,Oneida Settlement,Oneida Nation of the Thames,Duck Creek,Chicago Corners,Green Bay,Oneida Lake,Utica,Canandaigua,Six Nations,Grand River,Brantford,London Ontario,Syracuse,Vernon,Oneida Nation of Wisconsin",
+    b: "Syracuse,Utica,Rome",
     status: "COMPLETE"
   },
   {
@@ -328,7 +328,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 16,
     d: "lnrt",
     m: 0,
-    b: "Nedrow,Ganakdagweniyogeh,Otiahanague,Touenho,Ahaouete,Gistwiahna,Deseroken,Tgasunto,Gannentaha,Kaneenda,Onondaghara,Onondahgegahgeh,Onontatacet,Gadoquat,Butternut,Indian Hill,Onondaga Nation,Syracuse,Lafayette,Pompey,Tully,Apulia,Fabius,Truxton,Marcellus,Six Nations,Ohsweken,Brantford,Grand River,Onondaga Lake,Salina,Liverpool,Geddes,Camillus,Van Buren",
+    b: "Syracuse,Utica,Rome",
     status: "COMPLETE"
   },
   {
@@ -368,7 +368,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 14,
     d: "lnrt",
     m: 0.45,
-    b: "Kingstown,Calliaqua,Georgetown,Biabou,Byera Hill,Stubbs,Richmond Hill,Mesopotamia,Chauncey,Argyle,Owia,Layou,Barrouallie,Chateaubelair,Wallilabou,Fitz Hughes,Colonarie,Mount Wynne,South Rivers,Cumberland,Edinboro,Questelles,Sion Hill,Fountain,Sharpes,New Ground,Victoria Park,Belmont,Greiggs,Rich Park,Spring Village,Park Hill,Rose Hall,Union Island,Mayreau,Canouan,Bequia,Mustique,Palm Island,Prune Island,Young Island,Peruvian Vale,Rutland Vale",
+    b: "Kingstown,Georgetown,Barrouallie",
     status: "COMPLETE"
   },
   {
@@ -398,7 +398,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0.1,
-    b: "Atka,Adak,Attu,Akutan,False Pass,King Cove,Nikolski,St. George,St. Paul,Biorka,Kashega,Makushin,Agattu,Kiska,Amak,Amaknak,Auginak,Avatanak,Belkofski,Chernofski,Eider,Iliuliuk,Kashiga,Korovinski,Mashik,Nazan,Sisaguk,Takamitka,Tigalda,Totchikala,Tulik,Ugamitzi,Umnak,Unalga,Unimak,Veselofski,Nikolskoye,Bering Island,Unalaska,Cold Bay,Sand Point",
+    b: "Unalaska,Adak,Atka",
     status: "COMPLETE"
   },
   {
@@ -428,7 +428,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Sault Ste. Marie,Mackinac Island,St. Ignace,Detroit,Fort Pontchartrain,Fort Michilimackinac,Fort St. Joseph,Fort Miami,Fort Ouiatenon,Fort Vincennes,Green Bay,Prairie du Chien,La Pointe,Fond du Lac,Lac Courte Oreilles,Lac du Flambeau,Bad River,Red Cliff,Mole Lake,St. Croix,Franklin,Hayward,Stone Lake,Reserve,Couderay,Exeland,Winter,Radisson,Ojibwa,Weirgor",
+    b: "Sault Ste. Marie,Thunder Bay,Kenora",
     status: "COMPLETE"
   },
   {
@@ -508,7 +508,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Fort Vancouver,Fort Astoria,Fort Victoria,Fort Langley,Fort Nisqually,Fort Walla Walla,Fort Colvile,Fort Edmonton,Fort St. James,Fort Kamloops,Oregon City,Portland,Seattle,Vancouver,The Dalles,Walla Walla,Yakima,Puget Sound,Willamette Valley,Columbia River,Victoria,Astoria,Olympia,Tacoma,Bellingham,Grand Ronde,Yale,New Westminster,Nanaimo,Salish Sea,Fraser River,Cascades,Mount Hood,Chinook,Wauna,Ilwaco",
+    b: "Vancouver,Seattle,Portland",
     status: "COMPLETE"
   },
   {
@@ -568,17 +568,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Sapelo Island,Hog Hammock,Hogg Hummock,Raccoon Bluff,Long Tabby,Chocolate,Belle Marsh,Shell Hummock,Lumber Landing,Drink Water,Behavior,Hanging Bull,Bourbon Field,St. Simons Island,Harrington,Dixville,Jekyll Island,Butler Island,Sea Islands,Edisto Island,Hilton Head Island,St. Helena Island,Port Royal Island,Parris Island,Daufuskie Island,Frogmore,Penn Center,St. Helena,Beaufort,Bluffton,Yamasee,Sun City,Ridgeland,Walterboro,Round O,Givhans,Ruffin,Smoaks,St. George,Moncks Corner,Hanahan,Ladson,North Charleston,Mt. Pleasant,Sullivan's Island,Isle of Palms,James Island,Johns Island,Wadmalaw Island,Kiawah Island,Seabrook Island,ACE Basin,Combahee River,Coosaw River,Ashepoo River,Edisto River,Savannah River,May River,New River,Broad River,Port Royal Sound,St. Helena Sound,Calibogue Sound,Doboy Sound,Altamaha River,Sapelo Sound,Hampton Island,Wassaw Island,Ossabaw Island,Blackbeard Island,Tybee Island,Whitemarsh Island,Wilmington Island,Skidaway Island,Burnside Island,Hutchinson Island,Colonels Island,Barataria,Pennside,White Bluff,Ford Plantation,Chisolm Island,Rose Dhu,Drayton Hall,Magnolia Plantation,Middleton Place,Boone Hall,Hampton Plantation,McLeod Plantation,Stono River,Cooper River,Ashley River,Back River,Elliott's Cut,The Battery,Old City Market,Cabbage Row,East Bay Street,Meeting Street,King Street,Broad Street,Tradd Street,Legare Street,South Bay Street,Waterfront Park,Rainbow Row,The Exchange,Old Slave Mart,Old Powder Magazine,Avery Research Center,Seashore Farmers Lodge,Folly Field,Charles Towne Landing,Francis Marion National Forest,Capers Island,Sandy Island,Bull Island,Price Island,Hog Island,Folly Island,Hardeeville,Harleyville,Summerville,Goose Creek,Folly Beach,Edisto Beach,Cathead Creek,Pin Point,Mulberry Grove,Oak Grove,Wappoo Creek,Patriots Point,Capers Creek",
-    status: "COMPLETE"
-  },
-  {
-    name: "Inuktitut-English Pidgin (dedicated)",
-    i: 1951,
-    min: 4,
-    max: 11,
-    d: "lnrt",
-    m: 0,
-    b: "Churchill,York Factory,Fort Chimo,Fort George,Great Whale River,Fort Rupert,Moose Factory,Fort Albany,Iqaluit,Pangnirtung,Pond Inlet,Arctic Bay,Resolute,Grise Fiord,Clyde River,Qikiqtarjuaq,Kimmirut,Cape Dorset,Sanikiluaq",
+    b: "Charleston,Savannah,Beaufort",
     status: "COMPLETE"
   },
   {
@@ -608,7 +598,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 15,
     d: "",
     m: 0.28,
-    b: "Waskaganish,Chisasibi,Mistissini,Ouje-Bougoumou,Waswanipi,Nemiscau,Eastmain,Wemindji,Whapmagoostui,Nemaska,Lac La Biche,Beaver Lake,Heart Lake,Onion Lake,Saddle Lake,Cold Lake,Frog Lake,Buffalo Lake,Sandy Lake,Big River,Montreal Lake,La Ronge,Stanley Mission,Black Lake,Fond du Lac,Stony Rapids,Beardy's,Okemasis,Muskeg Lake,Sweetgrass,Poundmaker,Little Pine,Moosomin,Cowessess,Ochapowace,Cote,Keeseekoose,The Pas,Opaskwayak,Moose Factory,Attawapiskat,Kashechewan,Fort Albany,Fort Severn,Peawanuck,Wabasca,Hobbema,Samson,Enoch,Alexis,Paul,Sturgeon Lake,Duncan's,Driftpile,Kapawe'no,Swan River,Chemawawin,Mathias Colomb,Nelson House,Norway House,Grand Rapids,Shoal Lake,Pelican Lake,Red Pheasant,Battleford,Thunderchild,Witchekan,Mistawasis,Ahtahkakoop,Muscowpetung",
+    b: "Edmonton,Prince Albert,Saskatoon",
     status: "COMPLETE"
   },
   {
@@ -618,7 +608,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 30,
     d: "abcdefghijkmnopswxyz'",
     m: 0.42,
-    b: "Gichi-gami,Misi-zaaga'igan,Naadowewi-gichigami,Wiinibiigoo-zaaga'igan,Aabitibiiwi-zaaga'igan,Animbiigoo-zaaga'igan,Zaaganagaans-zaaga'igan,Gaa-mitaawangaa-zaaga'igan,Gaa-waagamig-zaaga'igan,Gaa-namegosikaag-zaaga'igan,Gaa-okikaandagokaag-zaaga'igan,Gaa-miskwaabikaang,Mashkiigwagamaa-ziibi,Gaa-bibigwewanashkokaag-ziibi,Gaa-gichiwaaniniwangaag-ziibi,Gaa-gaagaagiwaabiko-ziibi,Gaa-maanazaadikaa-ziibi,Gaa-wiimbashk-ziibi,Gaa-giizhikensikaag-ziibi,Gaa-zhaaboominikaani-ziibi,Mashkiiziibii,Minong,Ozaagaateng,Animikii-wiikwed,Animikii Wajiw,Gaa-miskwaataawangag-wiikwed,Wiikwedoons,Nishkwaakwaansing,Gaa-nishike-pikwadinaag,Gojijiing,Maadaawaang,Manidoowazh,Mishibikwadinaang,Niswaakamog,Odaawaa-minis,Opwaaganasiniing,Waaseyaagami-wiikwed,Waawiyaataan,Wewebijiwang,Pimachiowin Aki,Noopiming,Misi-zaagiwininiwag,Baawitigowininiwag,Biitan-akiing-enabijig,Gichi-gamiwininiwag,Gichi-ziibiwininiwag,Goojijiwininiwag,Manoominikeshiinyag,Makandwewininiwag,Waaswaaganiwininiwag,Wazhashk-Onigamininiwag,Zagaakwaandagowininiwag,Odaawaa-zaaga'iganiwininiwag,Baawitigong,Gaa-zhiigwanaabikokaag,Namekosipiing,Onigaming,Niisaachewan,Wabauskang,Mitaanjigamiing,Naotkamegwanning,Ochiichagwe'Babigo'Ining,Sabaskong,Shoal Lake 40,Eabametoong,Neskantaga,Webequie,Martens Falls,Mishkeegogamang",
+    b: "Thunder Bay,Sault Ste. Marie,Kenora",
     status: "COMPLETE"
   },
   {
@@ -659,16 +649,6 @@ export const northAmericaNameBases: NameBase[] = [
     d: "abchddeghijklmnopstwxyzhłʼáéíóąęǫ ",
     m: 0.35,
     b: "Tségháhoodzání,Tsé Bitʼaʼí,Tó Naneesdizí,Kayenta,Tsééhí,Lókʼaaʼchʼégai,Dáʼákʼeh Halání,Názlíní,Tsé Binííʼtóhí,Shą́ą́ʼtóhí,Tʼiis Názbąs,Chilchinbįįh Bitoʼ,Deeníní Hótsoh,Kʼaiʼbiiʼtó,Kin Łichííʼ,Łeeʼgétóh,Łichííʼ,Dilkǫǫh,Jádító,Tóhááchʼįįh,Nákaii Bitoʼ,Náshįįhį́,Tsʼah Yiskʼid,Ánííʼtóh,Bitłʼááh Bitoʼ,Halchíítá,Ayání Bitoʼ,Naayízí,Náánáháázdá,Bitsįʼ Yishtłizh,Chʼínílíní,Halgaiitó,Hóyééʼ,Kʼaiʼtó,Kin Łitsʼííʼ,Nahatʼá,Náhásdzá,Shį́į́hí,Tó Sido Htsʼóʼ,Tséʼáán,Tsé Dziʼní,Tséyiʼ,Yáʼátʼééh,Tʼáá Bíighágii,Tʼááłáí,Beʼekʼid Bitoʼ,Dził Dziłí,Naatʼáanii Nééz,Tʼiistsʼózí,Lókʼaah,Nahata Dziil,Tséhootsooí,Dinétah",
-    status: "COMPLETE"
-  },
-  {
-    name: "Achi",
-    i: 2223,
-    min: 6,
-    max: 16,
-    d: "",
-    m: 0.4,
-    b: "Rabinal,Cubulco,Salamá,San Miguel Chicaj,San Jerónimo,El Chol,Granados,Tactic,San Cristóbal Verapaz,Chicamán,Ixcán,Purulhá,Ribalcó,Baja Verapaz,El Quiché",
     status: "COMPLETE"
   },
   {
@@ -778,7 +758,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 16,
     d: "lnrt",
     m: 0,
-    b: "Vancouver,Victoria,Seattle,Portland,Bellingham,Olympia,Tacoma,Yakima,Spokane,Kalispell,Missoula,Flathead Lake,Kamloops,Kelowna,Penticton,Nelson,Castlegar,Trail,Cranbrook,Fernie,Lillooet,Merritt,Hope,Chilliwack,Mission,New Westminster,Surrey,Delta,Richmond,Nanaimo,Comox,Courtenay,Port Alberni,Tofino,Ucluelet,Parksville,Duncan,Sidney,Sooke,Bamfield,Ahousaht,Hot Springs Cove,Zeballos,Tahsis,Gold River,Campbell River,Sayward,Woss,Port McNeill,Port Hardy,Sointula,Bella Bella,Bella Coola,Klemtu,Kitimat,Terrace,Prince Rupert,Maple Ridge,Qualicum Beach,Alert Bay,Hartley Bay,Sechelt",
+    b: "Vancouver,Seattle,Portland",
     status: "COMPLETE"
   },
   {
@@ -918,7 +898,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Eklutna,Knik,Tyonek,Susitna,Talkeetna,Nondalton,Lime Village,Seldovia,Kenai,Kustatan,Pedro Bay,Old Iliamna,Lake Iliamna,Tikahtnu,Ninilchik,Kasilof,Cooper Landing,Hope,Sunrise,Girdwood,Ninilchik Village,Sterling,Anchor Point,Homer,Soldotna,Idlughet,Niteh,Tubughnenq',Kahtnu,Ch'k'ituk't,Unhghenesditnu,Ch'ak'dalitnu,Qizhjeh,Hek'dichen Hdakaq',Nunvendaltin,Chickaloon,Montana Creek,Alexander Creek,Susitna Station,Salamatof,Kalifornsky Village",
+    b: "Anchorage,Kenai,Soldotna",
     status: "COMPLETE"
   },
   {
@@ -928,7 +908,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Fort McMurray,Fort McKay,Fort Chipewyan,Lac La Biche,Cold Lake,Bonnyville,St. Paul,Lloydminster,Athabasca,Wabasca,Peerless Lake,Trout Lake,Fort Vermilion,High Level,Rainbow Lake,Zama City,John D'Or Prairie,Garden River,Fort Smith,Hay River,Yellowknife,Fort Resolution,Lutselk'e,Fort Providence,Fort Simpson,Fond-du-Lac,Stony Rapids,Black Lake,Wollaston Lake,La Loche,Turnor Lake,Dillon,Patuanak,Lac Brochet,Tadoule Lake",
+    b: "Fort Chipewyan,Fort McMurray,Edmonton",
     status: "COMPLETE"
   },
   {
@@ -938,7 +918,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Holikachuk,Huligachagat,Xiyighelinghdi,Grayling,Dishkaket,Thompson Slough,Anvik,Shageluk,Holy Cross,Nikolai,Takotna,McGrath,Telida,Lime Village,Stony River,Kaltag,Nulato,Huslia,Hughes,Allakaket,Bettles,Evansville,Alatna,Tanana,Ruby,Sixno' Xidakagg,Diyhkagg,Hiyeghelinhdi,Doogh Qinag,Innoko River,Dishna River",
+    b: "Aniak,Grayling,Holy Cross",
     status: "COMPLETE"
   },
   {
@@ -958,7 +938,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Nikolai,Telida,McGrath,Medfra,Takotna,Slow Fork,Dennis Creek,Farewell,Tonzona,Big River,Salmon River,Pitka,Vinasale Mountain,Denali,Lake Minchumina,Trimokish Hills,Kolmakovsky",
+    b: "McGrath,Takotna,Nikolai",
     status: "COMPLETE"
   },
   {
@@ -978,7 +958,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 20,
     d: "lnrt",
     m: 0,
-    b: "Cache,Carnegie,Elgin,Lawton,Anadarko,Fort Cobb,Hobart,Mountain View,Gotebo,Cooperton,Roosevelt,Snyder,Headrick,Granite,Lone Wolf,Mountain Park,Fort Sill,Saddle Mountain,Prairie Dog,Prickly Pear,Navajo Mountain,Goat Mountain,Original Wichita Mountains,Stewart Mountain,Soldier Peak,King Mountain,Byrd Mountain,Caddo County,Kiowa County,Wichita,Tahlequah,Tahleah,Hawk Creek,Hog Creek,Mount Scott,Rainy Mountain",
+    b: "Anadarko,Carnegie,Hobart",
     status: "COMPLETE"
   },
   {
@@ -988,7 +968,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 18,
     d: "lnrt",
     m: 0,
-    b: "Nambe Pueblo,Pojoaque Pueblo,San Ildefonso Pueblo,Ohkay Owingeh,Santa Clara Pueblo,Tesuque Pueblo,Tewa Village,First Mesa,Rio Grande,Chama River,Puje,Yungue,Abiquiu,Analco,Cuyamungue,Jemez Mountains,Kha'p'o,Ts'uuyi,P'ohwhogeh,O'k'owingeh,Santo Domingo Pueblo,San Felipe Pueblo,Sandia Pueblo,Isleta Pueblo,Zia Pueblo,Cochiti Pueblo,Santa Ana Pueblo,San Juan de los Caballeros,Picuris Pueblo,Taos Pueblo,San Juan Pueblo",
+    b: "Santa Fe,Espanola,Taos",
     status: "COMPLETE"
   },
   {
@@ -1008,7 +988,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Okmulgee,Muskogee,Sapulpa,Henryetta,Wetumka,Jenks,Oologah,Eufaula,Oktaha,Olustee,Nuyaka,Ocmulgee River,Hickory Ground,Oce Vpofv,Locv Pokv,Coosa River,Tallapoosa River,Chattahoochee River,Flint River,Alabama River,Eufala,Weogufka,Tallassee,Tuscaloosa,Wetumpka,Ochese Creek",
+    b: "Okmulgee,Muskogee,Tulsa",
     status: "COMPLETE"
   },
   {
@@ -1018,7 +998,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 14,
     d: "lnrt",
     m: 0,
-    b: "Miccosukee,Immokalee,Ahfachokee,Ochopee,Clewiston,Pahokee,Belle Glade,Chokoloskee,Big Cypress,Tamiami Trail,Miccosukee Reservation,Big Cypress Reservation,Hollywood Reservation,Brighton Reservation,Everglades,Okaloacoochee Slough,Loxahatchee,Shark River,Ten Thousand Islands,Big Cypress Swamp,Apalachicola,Oconee,Sawokli,Chiaha,Okmulgee,Alachua,Okahumka,Okeechobee,Apalachee,Tallahassee,Withlacoochee,Alafia,Suwannee,Chipola,Aucilla,Wakulla,St. Marks,Caloosahatchee,Peke,Immokalee Reservation,Miccosukee Service Area,Billie Swamp,Loop Road,Alligator Alley,Fisheating Creek,Mangrove,Apalachicola Bay,Brighton,Hollywood,Tamiami,Indiantown",
+    b: "Miami,Tampa,Naples",
     status: "COMPLETE"
   },
   {
@@ -1028,7 +1008,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 18,
     d: "lnrt",
     m: 0,
-    b: "Lawton,Fletcher,Apache,Cyril,Indiahoma,Hastings,Marlow,Duncan,Olustee,Waurika,Grandfield,Tipton,Hollister,Frederick,Tom Steed Lake,Cache,Snyder,Elgin,Fort Sill,Wichita,Blue Beaver,North Canadian River,Salt Fork Arkansas,Wichita Mountains,Comanche County,Stephens County,Kiowa County,Jackson County,Tillman County,Cotton County,Texas,Abilene,Indian Territory,KCA Reservation,Sterling,Wichita Falls,Walters",
+    b: "Lawton,Altus,Anadarko",
     status: "COMPLETE"
   },
   {
@@ -1038,7 +1018,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 12,
     d: "lnrt",
     m: 0,
-    b: "Tuba City,Moenave,Hotevilla,Bacavi,Old Oraibi,Third Mesa,Oraibi,New Oraibi,Mishongnovi,Shungopavi,Sitsomovi,First Mesa,Walpi,Hano,Tewa Village,Polacca,Moenkopi,Keams Canyon,Winslow,Holbrook,Second Mesa,Sichomovi,Kykotsmovi,Sipaulovi,Lower Moenkopi,Upper Moenkopi,Shipaulovi,Musangnuvi,Songoopavi,Hotvela,Paaqavi,KiqÖtsmovi,Orayvi,Waalpi,Hanoki,Pinetop,Lakeside,Snowflake,Taylor,Show Low,Flagstaff",
+    b: "Flagstaff,Tuba City,Kykotsmovi",
     status: "COMPLETE"
   },
   {
@@ -1048,7 +1028,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 15,
     d: "lnrt",
     m: 0,
-    b: "Wells,Elko,Lamoille,North Fork,Tuscarora,Mountain City,Jackpot,Owyhee,Mountain Home,Idaho,Nevada,Utah,Wyoming,Fort Hall,Shoshone-Bannock,Duck Valley,Fort McDermitt,Pyramid Lake,Walker River,Fallon,Lovelock,Winnemucca,Battle Mountain,Ely,Spring Creek,Duckwater",
+    b: "Lander,Riverton,Rock Springs",
     status: "COMPLETE"
   },
   {
@@ -1088,7 +1068,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 13,
     d: "lnrtk",
     m: 0.1,
-    b: "Kodiak,Chignik,Port Lions,Old Harbor,Alitak,Akhiok,Uganik,Karluk,Ouzinkie,Port Graham,Nanwalek,Seldovia,Kasilof,Clam Gulch,Nikiski,Chickaloon,Susitna,Cordova,Valdez,Whittier,Seward,Kenai,Kodiak Island,Afognak,Shuyak,Chignik Lagoon,Larsen Bay,Chignik Bay",
+    b: "Kodiak,Anchorage,Homer",
     status: "COMPLETE"
   },
   {
@@ -1098,7 +1078,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 12,
     d: "lnrtk",
     m: 0,
-    b: "Ulukhaktok,Cambridge Bay,Kugluktuk,Bathurst Inlet,Umingmaktok,Gjoa Haven,Coppermine,Bay Chimo,Paulatuk,Sachs Harbour,Holman,Taloyoak,Kugaaruk,Pelly Bay,Repulse Bay,Igloolik,Hall Beach,Coral Harbour,Rankin Inlet,Pond Inlet,Resolute,Arctic Bay,Grise Fiord,Cape Dorset,Iqaluit,Iqaluktuuttiaq,Qurluqtuq,Uqsuqtuuq,Ulukhaqtuq,Ikahuak,Tuktuyaaqtuuq,Paulatuuq",
+    b: "Cambridge Bay,Kugluktuk,Gjoa Haven",
     status: "COMPLETE"
   },
   {
@@ -1358,7 +1338,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 11,
     d: "lnrtk",
     m: 0,
-    b: "Inuvik,Tuktoyaktuk,Aklavik,Paulatuk,Sachs Harbour,Ulukhaktok,Holman,Akłarvik,Inuuvik,Ikaahuk,Tuktuyaaqtuuq,Paulatuuq,Ulukhaktuuq,Aktlarvik,Herschel Island,Shingle Point,Komakuk Beach,Stokes Point,Norman Wells,Fort McPherson,Tsiigehtchic,Fort Good Hope,Colville Lake",
+    b: "Inuvik,Tuktoyaktuk,Aklavik",
     status: "COMPLETE"
   },
   {
@@ -1408,7 +1388,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "The Valley,The Quarter,North Hill,South Hill,Stoney Ground,Island Harbour,East End,West End,Sandy Ground,Crocus Hill,Blowing Point,Shoal Bay,Road Bay,Long Bay,Meads Bay,Rendezvous Bay,Maundays Bay,Forest Bay,Savannah Bay,Spring Bay,Sile Bay,Katouche Bay,George Hill,Betty Hill,White Hill,Mount Fortune,Junks Hole,Cannifist,Cauls Pond,Welches Hill,Little Harbour,Wallblake,True Loves,The Farrington,Rey Hill,Chalvilles,Gibbons Reef,Long Ground",
+    b: "The Valley,Stoney Ground,Blowing Point",
     status: "COMPLETE"
   },
   {
@@ -1429,16 +1409,6 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Bridgetown,Speightstown,Oistins,Holetown,Crab Hill,Bathsheba,Greenland,Six Cross Roads,Crane,Hastings,Worthing,Saint Lawrence,Saint James,Saint Peter,Saint Lucy,Saint George,Saint Michael,Saint Philip,Saint John,Saint Joseph,Saint Andrew,Saint Thomas,Saint Charles,Four Roads,Green Hill,The Valley,Bethel,Bushy Park,Ellerton,Glebe,Kingsland,Limegrove,Little Bay,Long Bay,Paynes,Prospect,Rock Hall,Salters,Silver Hill,Spring Garden,Sugar Hill,Walkers,Wanstead,Welches,Whitehall",
-    status: "COMPLETE"
-  },
-  {
-    name: "Belizean Creole (dedicated)",
-    i: 20109,
-    min: 4,
-    max: 11,
-    d: "lnrt",
-    m: 0,
-    b: "Belize City,Belmopan,Orange Walk,Corozal,Dangriga,San Pedro,Punta Gorda,Placencia,San Ignacio,Benque Viejo",
     status: "COMPLETE"
   },
   {
@@ -1468,7 +1438,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "The Valley,St. Johns,All Saints,Boland,Freetown,Carlisle,Parham,Willikies,Swetes,Pigotts,Cedar Grove,Old Road,Urlings,Johnson Point,Falmouth,Codrington,Barbuda,Charlestown,Newcastle,Gingerland,St. Paul,St. James,St. Thomas,St. George,St. Mary,St. Peter,St. John",
+    b: "Basseterre,Charlestown,Philipsburg",
     status: "COMPLETE"
   },
   {
@@ -1482,16 +1452,6 @@ export const northAmericaNameBases: NameBase[] = [
     status: "COMPLETE"
   },
   {
-    name: "Miskito Coast Creole (dedicated)",
-    i: 20178,
-    min: 4,
-    max: 11,
-    d: "lnrt",
-    m: 0,
-    b: "Bluefields,Puerto Cabezas,Prinzapolka,Rosita,Siuna,Waslala,El Rama,Kukra Hill,El Tortuguero,La Cruz de Rio Grande,El Ayote,La Libertad,San Carlos,San Juan de Nicaragua,El Castillo,San Miguelito,La Esperanza,La Union,San Jose,San Pedro",
-    status: "COMPLETE"
-  },
-  {
     name: "Montserrat Creole (dedicated)",
     i: 20179,
     min: 4,
@@ -1499,56 +1459,6 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Plymouth,Brades,Salem,St. John's,St. Peter's,Little Bay,Carr's Little Bay,Olveston,Elberton,Cork Hill,Lookout,St. George's Hill,Fox's,Rendezvous,Margetts,Fairfield,Harris,Trials,Long Ground,Blakes",
-    status: "COMPLETE"
-  },
-  {
-    name: "Turks and Caicos Creole (dedicated)",
-    i: 20185,
-    min: 4,
-    max: 11,
-    d: "lnrt",
-    m: 0,
-    b: "Cockburn Town,Bottle Creek,Duncan Town,Back Salina,Middle Caicos,North Caicos,South Caicos,Grand Turk,Providenciales,Salt Cay,Parrot Cay,Pine Cay,Ambergris Cay,Water Cay,East Caicos,West Caicos",
-    status: "COMPLETE"
-  },
-  {
-    name: "Vincentian Creole (dedicated)",
-    i: 20186,
-    min: 4,
-    max: 11,
-    d: "lnrt",
-    m: 0,
-    b: "Kingstown,Georgetown,Barrouallie,Chateaubelair,Layou,Richmond,Wallilabou,Buccament,Duffry,Rutland,Calliaqua,Edinboro,Stubbs,Fair Hall,New Montrose,Arnos Vale,Kingstown Park,Sion Hill,Fitz Hughes,Cumberland",
-    status: "COMPLETE"
-  },
-  {
-    name: "Virgin Islands Creole (dedicated)",
-    i: 20187,
-    min: 4,
-    max: 11,
-    d: "lnrt",
-    m: 0,
-    b: "Charlotte Amalie,Christiansted,Frederiksted,Cruz Bay,St. John,St. Thomas,St. Croix,Water Island,Hassel Island,Great St. James,Little St. James,Thatch Cay,Outer Brass,Inner Brass,Peter Island,Norman Island,Dead Chest,Salt Island,Cooper Island,Ginger Island",
-    status: "COMPLETE"
-  },
-  {
-    name: "Jamaican Maroon Creole (dedicated)",
-    i: 20188,
-    min: 4,
-    max: 11,
-    d: "lnrt",
-    m: 0,
-    b: "Accompong,Moore Town,Charles Town,Scotts Hall,Nanny Town,Cudjoe Town,Accompong Town,Mountain River,Quick Step,Ginger Hill,Top Hill,Bunker Hill,Flagstaff,Aberdeen,Windsor,Content,Brighton,Orange Hill,Cascade,Walderston",
-    status: "COMPLETE"
-  },
-  {
-    name: "Jersey Dutch (dedicated)",
-    i: 20213,
-    min: 4,
-    max: 15,
-    d: "lnrt",
-    m: 0.26,
-    b: "Jersey City,Hoboken,Newark,Paterson,Trenton,Princeton,New Brunswick,Somerville,Bridgewater,Morristown,Elizabeth,Union,Plainfield,Summit,Westfield,Cranford,Rahway,Linden,Perth Amboy,Sayreville,Middlesex,South River,Spotswood,Helmetta,Jamesburg,Monroe Township,Manalapan,Freehold,Howell,Brick,Toms River,Lakewood,Jackson,Englishtown",
     status: "COMPLETE"
   },
   {
@@ -1608,7 +1518,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Chiac,Moncton,Dieppe,Shediac,Bouctouche,Richibucto,Saint-Louis-de-Kent,Grand-Barachois,Petitcodiac,Hillsborough,Chipoudy,Miramichi,Bathurst,Edmundston,Saint-Quentin,Kedgwick,Saint-Léonard,Clair,Saint-Basile,Saint-Jacques,Saint-Hilaire,Baker Brook,Saint-François-de-Madawaska,Siegas,Sainte-Anne-de-Madawaska,Connors,Madawaska,Fort Kent,Van Buren,Grand Isle,Saint-Agatha,Saint-Fortunat,Saint-Rose,Notre-Dame-du-Portage,Rivière-du-Loup,Témiscouata-sur-le-Lac,Saint-Pascal,Saint-André,Lac Frontière,Estcourt Station,Allagash,Eagle Lake,Fort Kent Mills,Wallagrass,Daigle,Fournier,Lavertue,Upper Frenchville,Cleveland,St. David,Hamlin,Cyr Plantation,Saint John Plantation,Frenchville",
+    b: "Moncton,Dieppe,Shediac",
     status: "COMPLETE"
   },
   {
@@ -1648,7 +1558,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Iqaluit,Pangnirtung,Qikiqtarjuaq,Kimmirut,Kinngait,Sanikiluaq,Igloolik,Sanirajak,Arctic Bay,Clyde River,Pond Inlet,Resolute,Grise Fiord,Arviat,Whale Cove,Rankin Inlet,Baker Lake,Chesterfield Inlet,Naujaat,Coral Harbour,Cambridge Bay,Kugaaruk,Kugluktuk,Taloyoak,Gjoa Haven,Kuujjuaq,Kuujjuarapik,Umiujaq,Inukjuak,Puvirnituq,Akulivik,Ivujivik,Salluit,Kangiqsujuaq,Kangirsuk,Quaqtaq,Aupaluk,Tasiujaq,Nain,Hopedale,Makkovik,Postville,Rigolet,Inuvik,Tuktoyaktuk,Paulatuk,Ulukhaktok,Sachs Harbour",
+    b: "Iqaluit,Rankin Inlet,Cambridge Bay",
     status: "COMPLETE"
   },
   {
@@ -1658,7 +1568,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "White,Mountain,San,Carlos,Fort,Apache,Mescalero,Jicarilla,Warm,Cibecue,Whiteriver,East,Fork,Canyon,Day,Carrizo,Cedar,Creek,McNary,Hondah,North,Rainbow,City,Seven,Mile,Turkey,Forestdale,Bonito,Hawley,Lake,Alpine,Greer,Nutrioso,Eagar,Springerville,St,John-s,Concho,Defiance,Ganado,Sanders,Lupton,Michaels,Window,Rock,Salt,River,Globe,Miami,Peridot,Bylas,Gilson,Wash,Gila,Clifton,Safford,Pima,Thatcher,Eden,Junction,Morrison,Wagoner,Watonga,Thomas,Custer,Weatherford,Clinton,Arapaho,Cordell,Burns,Flat,Canute,Foss,Hammon,Butler,Carter,Elk,Cheyenne,Strong,Sayre,Sharon,Mutual,Vici,Camargo,Seiling,Longdale,Cleo,Ames,Drummond,Carrier,Billings,Alpha,Amorita,Byron,Burlington,Capron,Chester,Cherokee,Alva,Helena,Nash,Goltry,Hillsdale,Jet,Manchester,Medford,Pond,Renfalla,Ringwood,South,Haven,Wakita,Hardtner,Avard,Hopeton,Whitehorse,Mayfield,Kingfisher",
+    b: "Fort Apache,Whiteriver,Cibecue",
     status: "COMPLETE"
   },
   {
@@ -1688,27 +1598,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Odanak,Saint,Francois,du,Lac,Wolinak,Becancour,Bersimis,Pessamit,Betsiamites,Essipit,Manawan,Wemotaci,Coaticook,Reserve,River,Missisquoi,Bay,Lawrence,Champlain,Valley,Penobscot,Norridgewock,Old,Town,Pentagouet,Castine,Norway,Pigwacket,Fryeburg,Sokoki,Newbury,Coos,Contoocook,Boscowen,Winnipesaukee,Penacook,Concord,Pembroke,Nashua,Nashuaway,Salmon,Falls,Berwick,Dover,Cocheco,Oyster,Durham,Lee,Epping,Brentwood,Exeter,Hampton,Seabrook,Salisbury,Amesbury,Newburyport,Rowley,Ipswich,Gloucester,Rockport,Cape,Ann,Salem,Marblehead,Lynn,Revere,Chelsea,Boston,Braintree,Quincy,Milton,Dedham,Canton,Stoughton,Brockton,Plymouth,Kingston,Duxbury,Marshfield,Scituate,Cohasset,Hingham,Hull,Pemberton,Swanton,Highgate,Franklin,Georgia,Fairfax,Westford,Essex,Jericho,Bolton,Richmond,Huntington,Charlotte,Shelburne,Burlington,Colchester,St,Albans,Enosburgh,Berkshire,Sutton,Barthe",
-    status: "COMPLETE"
-  },
-  {
-    name: "Anguillian Creole",
-    i: 200625,
-    min: 4,
-    max: 16,
-    d: "lnrt",
-    m: 0,
-    b: "The Valley,The Quarter,North Hill,South Hill,Stoney Ground,Island Harbour,East End,West End,Sandy Ground,Crocus Hill,Blowing Point,Shoal Bay,Road Bay,Long Bay,Meads Bay,Rendezvous Bay,Maundays Bay,Forest Bay,Savannah Bay,Spring Bay,Sile Bay,Katouche Bay,George Hill,Betty Hill,White Hill,Mount Fortune,Junks Hole,Cannifist,Cauls Pond,Welches Hill,Little Harbour,Wallblake,True Loves,The Farrington,Rey Hill,Chalvilles,Gibbons Reef,Long Ground",
-    status: "COMPLETE"
-  },
-  {
-    name: "Bajan Creole",
-    i: 200627,
-    min: 4,
-    max: 16,
-    d: "lnrt",
-    m: 0.27,
-    b: "Bridgetown,Holetown,Oistins,Speightstown,Warrens,Black Rock,Folkestone,Fontabelle,Pinelands,Station Hill,Goodland,Carrington Village,Thyme Bottom,White Hill,St.George,St.Philip,St.Thomas,St.James,St.Michael,Christ Church,St.Peter,St.Andrew,St.Lucy,St.Joseph,St.John,St.Mary,St.Paul",
+    b: "Sherbrooke,Montreal,Quebec City",
     status: "COMPLETE"
   },
   {
@@ -1778,17 +1668,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 15,
     d: "lnrt",
     m: 0.16,
-    b: "Rama Cay,Sumu Kaat,Tiktik Kaanu,Wiring Cay,Bangkukuk,Indian River,Corn River,Greytown,Bluefields Lagoon,Punta Gorda,Raitipura,Kukalaya,Tasbapauni,Karawala,Bilwi,Prinzapolka,Ayapal,Tawira,Musawas,Lawas,Kiabsa,Layasiksa,Yulu,Alamikangban,Bilsum,Sukat,Nikla,Awaseri,Prata,Bikbila,Bamustak,Kurinwas,Bana",
-    status: "COMPLETE"
-  },
-  {
-    name: "Saint Kitts Creole",
-    i: 200640,
-    min: 4,
-    max: 24,
-    d: "lnrt",
-    m: 0.74,
-    b: "Basseterre,Sandy Point Town,Charlestown,Cayon,Dieppe Bay Town,Molyneux,Gingerland,Saint Paul Capesterre,Saint John Capesterre,Christ Church Nichola Town,Trinity Palmetto Point,Saint Mary Cayon,Saint Thomas Middle Island,Saint George Basseterre,Saint Peter Bassesterre,Middle Island,Old Road Town,Frigate Bay,Monkey Hill,Bath Village,Fig Tree,Market Shop,Newcastle,Cotton Ground,Brick Kiln,Mannings,Barnes Ghaut,Saddlers",
+    b: "Bluefields,Corn Island,Rama",
     status: "COMPLETE"
   },
   {
@@ -1888,17 +1768,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Iqaluit,Pangnirtung,PondInlet,ClydeRiver,Resolute,Kugaaruk,Inuvik,Tuktoyaktuk,Aklavik,FortMcPherson,NormanWells,Yellowknife,Lutselke,FortSmith,HayRiver,FortResolution,RankinInlet,Arviat,BakerLake,WhaleCove,Nain,HappyValley,Churchill,Labrador,Nunavik,BaffinIsland,York Factory,Fort Chimo,Fort George,Great Whale River,Fort Rupert,Moose Factory,Fort Albany,Pond Inlet,Arctic Bay,Grise Fiord,Clyde River,Qikiqtarjuaq,Kimmirut,Cape Dorset,Sanikiluaq",
-    status: "COMPLETE"
-  },
-  {
-    name: "Labrador Inuit Pidgin French",
-    i: 200949,
-    min: 4,
-    max: 23,
-    d: "lnrt",
-    m: 0,
-    b: "Labrador,Newfoundland,Nain,Hopedale,Makkovik,Postville,Rigolet,Cartwright,Black Tickle,Happy Valley-Goose Bay,North West River,Sheshatshiu,Natuashish,Davis Inlet,Okak,Hebron,Nutak,Ramah,Killiniq",
+    b: "Iqaluit,Rankin Inlet,Cambridge Bay",
     status: "COMPLETE"
   },
   {
@@ -1918,7 +1788,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Sydney,Port Jackson,New South Wales,Parramatta,Hawkesbury,Nepean,Richmond,Windsor,Liverpool,Campbelltown,Penrith,Blacktown,Baulkham Hills,Castle Hill,Ryde,Ermington,Milsons Point,Kirribilli,Neutral Bay,Manly,Bondi,Coogee,Randwick,Paddington,Surry Hills",
+    b: "Sydney,Newcastle,Wollongong",
     status: "COMPLETE"
   },
   {
@@ -1968,7 +1838,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 13,
     d: "lnrt",
     m: 0,
-    b: "Fort Mojave,Needles,Parker,Poston,Blythe,Fort Yuma,Parker Dam,Big River,Bluewater,Ehrenberg,Quartzsite,Salome,Bouse,Mohave Valley,Fort Mohave,Bullhead City,Arizona City,Yuma,Colorado River,Mohave City,Hardyville,Palo Verde,Mohave,Havasu,Topock,Lake Havasu City,Kingman,Laughlin,Davis Dam,Willow Beach,Golden Shores,Colorado River Indian Tribes",
+    b: "Needles,Lake Havasu City,Bullhead City",
     status: "COMPLETE"
   },
   {
@@ -1978,7 +1848,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Fort Yukon,Arctic Village,Venetie,Birch Creek,Chalkyitsik,Huslia,Hughes,Koyukuk,Nulato,Galena,Tanana,Minto,Eagle,Kaltag,Grayling,Anvik,Shageluk,Holy Cross,Ruby,Rampart,Stevens Village,Takotna,McGrath,Nikolai,Tetlin,Dot Lake,Healy Lake,Nenana,Behchoko,Deline,Fort Good Hope,Norman Wells,Tulita,Colville Lake,Hay River,Fort Simpson,Fort Liard,Aklavik,Tuktoyaktuk,Inuvik,Sachs Harbour,Lutsel'e,Dettah,Gameti,Whati,Yukon River,Tanana River,Koyukuk River,Mackenzie River,Great Slave Lake,Great Bear Lake,Lake Athabasca,Peel River,Draanjik River,Chandalar River,Sheenjek River",
+    b: "Yellowknife,Hay River,Fort Smith",
     status: "COMPLETE"
   },
   {
@@ -2018,7 +1888,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 14,
     d: "lnrt",
     m: 0,
-    b: "Uintah,Ouray,Fort Duchesne,Whiterocks,Randlett,Tridell,Gusher,Southern Ute,Ignacio,Towaoc,White Mesa,Aneth,Montezuma Creek,Mexican Hat,Bluff,Blanding,Monticello,Roosevelt,Myton,Vernal,Lapoint,Jensen,Maeser,Bonanza,Naples,Ballard,Halls Crossing,Navajo Mountain,Oljato",
+    b: "Salt Lake City,Denver,Albuquerque",
     status: "COMPLETE"
   },
   {
@@ -2118,7 +1988,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Hillsborough,Mebane,Burlington,Alamance County,Orange County,Caswell County,Little Texas,Fort Christanna,Clarksville,Roanoke River,Meherrin River,Greensville County,Durham,Chapel Hill,Texana,Eno River",
+    b: "Raleigh,Durham,Chapel Hill",
     status: "COMPLETE"
   },
   {
@@ -2128,7 +1998,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Pipil (Nawat),Uxmal,Quiotepec,Xochicalco,Huauchinango,Hanga Roa,Yohualichan,Machu Picchu,Tibes,Jayuya,Riobamba,Chavín de Huántar,Osorno,Tiahuanaco,Piedras Negras,Kaminaljuyú,Calchaquí,Alta Vista,Comalcalco,Texcoco,Teopanzolco,Coyoacán,Tlatelolco,Xochimilco,Tlaxcala,Cholula,Xochitécatl,Tula,Tijuana,Arriaga,Corozal,Mexico City,Tegucigalpa,Puebla,Tuxtla Gutiérrez,Orizaba,Hermosillo,Morelia,Tapachula,Querétaro,Zacatecas,Campeche,Ecatepec,Culiacán,Tehuacán,Toluca,Mazatlán,Puerto Cortés,Córdoba,Cobán,Ciudad del Carmen,Veracruz,Flores,Punta Gorda,Mapastepec,Pipilk,Pipilt,Pipilp,Pipilm,Pipiln,Pipils,Pipilr,Pipill,Pipild,Pipilg",
+    b: "San Salvador,Santa Ana,Sonsonate",
     status: "COMPLETE"
   },
   {
@@ -2148,7 +2018,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 14,
     d: "",
     m: 0,
-    b: "Taats'altęy,Dihthâad,Saages Cheeg',Menhdees Cheeg,Kelt'aaddh Měnn,Tok,K'ehtthiig,Mansfield Hill,Camp Lake,Long Cabin,Tanacross Mountain,Mt. Fairplay,Fish Creek,Glaman Lake,Robertson River,Sam Lake,Little Gerstle River,Yerrick Creek,Goodpaster",
+    b: "Tok,Glennallen,Chistochina",
     status: "COMPLETE"
   },
   {
@@ -2238,7 +2108,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 16,
     d: "lnrt",
     m: 0,
-    b: "Cordova,Eyak,Orca,Alaganik,Odiak,Kathleen,Kayak,Orca Inlet,Eyak River,Copper River,Gulkana,Katella,Martin Point,Icy Bay,Yakutat,Orca Bay,Hawkins Island,Hawkins Cutoff,Sheep Bay,Whale Island,Glacier Island,Montague Island,Montague Point,Port Etkins,Point Whitshed,Katalla,Controller Bay,Prince William Sound,Valdez,Chugach,Tlingit,Alutiiq,Igya'aq,Eyak Lake,Orca Mountain",
+    b: "Cordova,Valdez,Anchorage",
     status: "COMPLETE"
   },
   {
@@ -2252,23 +2122,13 @@ export const northAmericaNameBases: NameBase[] = [
     status: "COMPLETE"
   },
   {
-    name: "Guajajara",
-    i: 213035,
-    min: 4,
-    max: 16,
-    d: "lnrt",
-    m: 0,
-    b: "Santa Luzia,Grajaú,Amarante,Maranhão,Caxias,Codo,Peritoró,Bacabal,Codó,Timon,Imperatriz,Santa Inês,Zé Doca,Açailândia,Bom Jardim,Monção,Nina Rodrigues,Arame,Santa Rita,Bacurituba,Bacuri,Miranha,Vitorino Freire,Bela Vista do Maranhão,Centrolândia,Barra do Corda,Sítio Novo,Montes Altos,Aldeias Altas,Capinzão do Norte,Alto Alegre,São Mateus,Coroatá,São Luís,Tuntum",
-    status: "COMPLETE"
-  },
-  {
     name: "Havasupai–Hualapai",
     i: 213041,
     min: 4,
     max: 16,
     d: "lnrt",
     m: 0,
-    b: "Supai,Peach Springs,Valentine,Grand Canyon West,Kingman,Hualapai Hilltop,Grand Canyon,Colorado River,Havasu Canyon,Coconino,Mohave,Yavapai,Aubrey Cliffs,Seligman,Big Sandy,Hakataya,Cataract Canyon,Long Mesa,Tenderfoot Mesa,Great Thumb",
+    b: "Peach Springs,Kingman,Flagstaff",
     status: "COMPLETE"
   },
   {
@@ -2318,7 +2178,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 16,
     d: "lnrt",
     m: 0,
-    b: "Filadelfia,Mariscal Estigarribia,Loma Plata,Neuland,Santa Cruz de la Sierra,Cordillera Department,Alto Paraguay Department,Cordillera,Santiago,San Juan Bautista,San Rafael de Velasco,San José de Chiquitos,Concepción,San Miguel de Velasco,Santa Ana de Velasco,San Ignacio de Velasco,Santiago de Chiquitos,Ixiamas,Tumupasa,San Buenaventura,Capaina,Napaxe,Tahua,Reyes,Rurrenabaque,Alto Madidi,San Silvestre,Macahua,Carmen del Emero,San José de Uchupiamonas,Santa Rosa,San Miguel del Bala,Chalalán,San José,Villa Alcira,San Pedro,El Carmen",
+    b: "Santa Cruz,Ascuncion,Filadelfia",
     status: "COMPLETE"
   },
   {
@@ -2329,36 +2189,6 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Somerton,Wellton,El Mayor,Pozas Arvizu,Ejido Maclovio Rojas,San Luis,Yuma,Fort Yuma,Dateland,Mexicali,San Luis Río Colorado,Mohawk,Fortuna,Colorado City,Tacna,Vicente Guerrero,Ciudad Morelos,Golfo de Santa Clara,Puertecitos,Avenue B and C,Wall Lane,Tyson,Luis B Sánchez,Colonia Obrera,Gila Bend,North Reservation,East Reservation,West Reservation,Campo Camerina,Campo del Prado,Campo Flores,Campo Sonora,Colonia la Puerta,Ejido Cucapá Mestizo,Ejido Doctor Alberto Oviedo Mota,Ejido Durango,Ejido México,San Felipe,Somerton Arizona,Yuma Arizona",
-    status: "COMPLETE"
-  },
-  {
-    name: "Rama Cay Creole (dedicated)",
-    i: 300213,
-    min: 4,
-    max: 11,
-    d: "lnrt",
-    m: 0,
-    b: "Bluefields,Rama Cay,Pearl Lagoon,Corn Island,Prinzapolka,Puerto Cabezas,Sandy Bay,Monkey Point,Punta Gorda",
-    status: "COMPLETE"
-  },
-  {
-    name: "Tobagonian Creole (dedicated)",
-    i: 300215,
-    min: 4,
-    max: 11,
-    d: "lnrt",
-    m: 0,
-    b: "Scarborough,Roxborough,Charlotteville,Speyside,Delaford,Bloody Bay,Parlatuvier,L'Anse Fourmi,Castara,Englishman's Bay,Grafton,Buccoo,Bon Accord,Crown Point,Pigeon Point,Store Bay,Lowlands,Signal Hill,Mount Irvine,Black Rock",
-    status: "COMPLETE"
-  },
-  {
-    name: "Trinidadian Creole (dedicated)",
-    i: 300217,
-    min: 4,
-    max: 11,
-    d: "lnrt",
-    m: 0,
-    b: "Port of Spain,San Fernando,Chaguanas,Arima,Point Fortin,Scarborough,Sangre Grande,Princes Town,Couva,Toco,Mayaro,Siparia,Penal,Petit Valley,Diego Martin,San Juan,Tunapuna,Piarco",
     status: "COMPLETE"
   },
   {
@@ -2378,7 +2208,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Basseterre,Sandy Point,Cayon,Dieppe Bay,Tabernacle,Challengers,Mansion,Phillips,Old Road,St. Pauls,St. Thomas,St. Anne,St. George,St. James,St. John,St. Mary,St. Peter,Christ Church,Trinity,Palmetto Point,Molynes,Newtown,Ponds,Saddlers,Half Way Tree,Conaree,Frigate Bay,Monkey Hill,Ogee,Ottley's,Stonefence,Spooner's,Lodge,Greenlands,Shadwell,Nichola Town,Bird Rock,Mattingley,Parson's",
+    b: "Basseterre,Cayon,Sandy Point",
     status: "COMPLETE"
   },
   {
