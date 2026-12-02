@@ -2909,7 +2909,7 @@ export const europeNameBases: NameBase[] = [
     d: "nic-GH",
     m: 0,
     b: "Baoding,Wanning,Lingshui,Ding'an,Tunchang,Chengmai,Qionghai,Ledong",
-    status: "WAITING"
+    status: "COMPLETE"
   },
   {
     name: "Central Transdanubian",
@@ -6048,8 +6048,8 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Khanty-Mansiysk,Surgut,Nizhnevartovsk",
-    status: "WAITING"
+    b: "Berezovo,Igrim,Nyaksyolovskoye,Svetly,Saranpaul,Lombovozh,Van-Yugan,Sovetsky,Khanty-Mansiysk,Ushma,Ivdel,Priobye,Oktyabrskoye,Kondinskoye,Surgut,Nizhnevartovsk",
+    status: "COMPLETE"
   },
   {
     name: "Päijänne Tavastia",
@@ -6148,8 +6148,8 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Tartu,Võru,Valga",
-    status: "WAITING"
+    b: "Tartu,Võru,Valga,Põlva,Räpina,Otepää,Antsla,Kanepi,Rõuge,Mõniste,Sõmerpalu,Tsirguliina,Urvaste,Karula,Taheva,Nõo,Elva,Tõrva,Helme,Sangaste",
+    status: "COMPLETE"
   },
   {
     name: "South Vagilsk",
@@ -6188,8 +6188,8 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Khanty-Mansiysk,Surgut,Nizhnevartovsk",
-    status: "WAITING"
+    b: "Tavda,Nizhny Tagil,Verkhnyaya Tura,Chusovaya,Tyumen,Turinsk,Sloboda-Tavda,Baykalovo,Pokrovskoye,Berezovsky,Tagil,Tura",
+    status: "COMPLETE"
   },
   {
     name: "Southern Tavastian",
@@ -6398,8 +6398,8 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Milan,Monza,Como",
-    status: "WAITING"
+    b: "Monza,Como,Lecco,Seregno,Desio,Vimercate,Cantù,Merate,Arcore,Giussano,Seveso,Lissone,Muggiò,Varedo,Casatenovo,Missaglia,Oggiono,Erba,Inverigo,Lomagna,Carnate,Usmate,Triuggio,Lesmo,Barlassina,Bovisio-Masciago",
+    status: "COMPLETE"
   },
   {
     name: "Canzés",
@@ -6408,8 +6408,8 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Milan,Como,Lecco",
-    status: "WAITING"
+    b: "Canzo,Asso,Erba,Lecco,Como,Merate,Inverigo,Eupili,Longone al Segrino,Proserpio,Castelmarte,Carugo,Arosio,Brenna,Alserio,Monguzzo,Lurago d'Erba,Pontelambro,Caslino d'Asso,Barni",
+    status: "COMPLETE"
   },
   {
     name: "Castilian Spanish",

@@ -8,8 +8,8 @@ export const oceaniaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Wewak,Vanimo,Aitape",
-    status: "WAITING"
+    b: "Wewak,Vanimo,Aitape,Lormedu,Kini,Nuku,Drewin,Mapun,Kwesten,Maimbo",
+    status: "COMPLETE"
   },
   {
     name: "Bimin",
@@ -18,8 +18,8 @@ export const oceaniaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Tabubil,Kiunga,Telefomin",
-    status: "WAITING"
+    b: "Tabubil,Kiunga,Telefomin,Ok Tedi,Mankayan,Tifal,Ningeru,Yamam",
+    status: "COMPLETE"
   },
   {
     name: "Gadsup",
@@ -78,8 +78,8 @@ export const oceaniaNameBases: NameBase[] = [
     max: 14,
     d: "",
     m: 0,
-    b: "Ambunti,Pagwi,Maprik",
-    status: "WAITING"
+    b: "Ambunti,Pagwi,Maprik,Chambri,Timbun,Wogum,Blackwater",
+    status: "COMPLETE"
   },
   {
     name: "Iatm",
@@ -148,8 +148,8 @@ export const oceaniaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Lae,Finschhafen,Morobe",
-    status: "WAITING"
+    b: "Lae,Finschhafen,Morobe,Malahang,Butibam,Yalu,Busology",
+    status: "COMPLETE"
   },
   {
     name: "Gobasi",
@@ -178,8 +178,8 @@ export const oceaniaNameBases: NameBase[] = [
     max: 13,
     d: "",
     m: 0,
-    b: "Hualien,Taitung,Yilan",
-    status: "WAITING"
+    b: "Hualien,Taitung,Yilan,Jiaoxi,Shuangxi,Shuilin,Zhuangwei",
+    status: "COMPLETE"
   },
   {
     name: "Daga",
@@ -208,8 +208,8 @@ export const oceaniaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Wabag,Porgera,Mendi",
-    status: "WAITING"
+    b: "Wabag,Porgera,Mendi,Laiagam,Pyka,Lyak,Wapi",
+    status: "COMPLETE"
   },
   {
     name: "Ewage",
@@ -308,8 +308,8 @@ export const oceaniaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Port Moresby,Lae,Madang",
-    status: "WAITING"
+    b: "Wantoat,Winima,Pema,MUSA,Kandom,Wasu,Kabwum",
+    status: "COMPLETE"
   },
   {
     name: "Menya",
@@ -318,8 +318,8 @@ export const oceaniaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Port Moresby,Lae,Madang",
-    status: "WAITING"
+    b: "Menyamya,Aseki,Ambi,Kome,Morobe",
+    status: "COMPLETE"
   },
   {
     name: "Abun",
@@ -708,8 +708,8 @@ export const oceaniaNameBases: NameBase[] = [
     max: 20,
     d: "lnrt",
     m: 0.1,
-    b: "Majuro,Ebeye,Jaluit",
-    status: "WAITING"
+    b: "Majuro,Ebeye,Jaluit,Kwajalein,Ailinglaplap,Arno,Mejit,Mili,Wotje,Rongelap",
+    status: "COMPLETE"
   },
   {
     name: "Palauan",
@@ -748,8 +748,8 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Port Moresby,Lae,Madang",
-    status: "WAITING"
+    b: "Wabag,Laiagam,Porgera,Enga,Wapi,Pyka,Lyak",
+    status: "COMPLETE"
   },
   {
     name: "Kewa",
@@ -758,8 +758,8 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Port Moresby,Lae,Madang",
-    status: "WAITING"
+    b: "Mendi,Wola,Kagua,Muli,Kewa",
+    status: "COMPLETE"
   },
   {
     name: "Huli",
@@ -798,8 +798,8 @@ export const oceaniaNameBases: NameBase[] = [
     max: 16,
     d: "",
     m: 0,
-    b: "Port Moresby,Lae,Madang",
-    status: "WAITING"
+    b: "Mekeo,Rigo,Kalo,Aipina,Inau,Bisiatabu",
+    status: "COMPLETE"
   },
   {
     name: "Koita",
@@ -848,8 +848,8 @@ export const oceaniaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Port Moresby,Lae,Madang",
-    status: "WAITING"
+    b: "Collingwood Bay,Wanigela,Gadoi,Maisin,Oro",
+    status: "COMPLETE"
   },
   {
     name: "Motu",
@@ -1118,8 +1118,8 @@ export const oceaniaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Port Moresby,Lae,Madang",
-    status: "WAITING"
+    b: "Oksapmin,Telefomin,Sandaun,Ok Sibil,Yapsie",
+    status: "COMPLETE"
   },
   {
     name: "Orokaiva",
