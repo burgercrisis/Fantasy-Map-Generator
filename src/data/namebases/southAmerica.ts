@@ -309,7 +309,7 @@ export const southAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "VillaMontes,Yacuiba,Carapari,Boyuibe,SanFrancisco,ElPalmar,PalosBlancos,Camiri,Pocitos,Ballivián,GeneralMosconi,Embarcación,SalvadorMazza,Aguaray,Tartagal,YacuibaNueva,Pichanal,HipolitoYrigoyen,AguasBlancas,ElQuebrachal,LasLajitas,JoaquinVGonzalez,ApolinarioSarabia,GeneralGüemes,CampoDurán,SantaVictoriaEste,MisiónLaPaz,ElPotrillo,RamónLista,IngenieroJuárez,SantaMaría,Crevaux,PozoDelTigre,LasLomitas,LagunaYema",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Wichí Lhamtés Vejoz",
@@ -529,7 +529,7 @@ export const southAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Cúcuta,Tibú,Norte de Santander,Catatumbo,Sardinata,El Tarra,Convención,Teorama,San Calixto,Hacaritama,Branquiazul,La Gabarra",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Ese Ejja",
@@ -599,7 +599,7 @@ export const southAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Paraguay,Chaco,Boquerón,Filadelfia,Loma Plata,Mariscal Estigarribia,Pozo Colorado,General Eugenio A. Garay,Bañado Santiago,Nueva Asunción",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kanamari",
@@ -739,7 +739,7 @@ export const southAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "San José del Guaviare,Guaviare,Meta,Ariari,Guayabero,La Macarena,Vista Hermosa,Granada,Fuente de Oro,San Martín,Castilla la Nueva,San José",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Guajá",
@@ -779,7 +779,7 @@ export const southAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Lethem,Georgetown,Bonfim,Boa Vista,Nhamundá-Mapuera,Trombetas/Mapuera,Wai-Wai,Jatapuzinho,Anauá,Mapuera,Nhamundá,Jatapu,Essequibo,Kuyuwini,Masakinyari,Erepoimo,Parabara,Catual,Soma,Samaúma,Rupununi,Serra de Acaraí,Wayamu,Xaary",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Yukpa",
@@ -1099,7 +1099,7 @@ export const southAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Pilbara,Western Australia,Karratha,Roebourne,Port Hedland,Newman,Marble Bar,Nullagine,Yandeyarra,Wickham,Dampier",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Andoque",
@@ -1209,7 +1209,7 @@ export const southAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Bitagron,Heidoti,Kaaimanston,Pakka-Pakka,Makajapingo,Paramaribo",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Matawai",
@@ -1409,7 +1409,7 @@ export const southAmericaNameBases: NameBase[] = [
     d: "",
     m: 0.15,
     b: "San Borja,Rurrenabaque,Yucumo,San Ignacio de Moxos,Santa Ana del Yacuma,San Ambrosio,San Salvador,Rosario del Tacuaral,Jorori,Naranjal,Remanso,Socorro,San Antonio,San José de Yaranda,Cosincho,Santa María,El Triunfo,Yaranda,Manguito,Tacuaral del Mato,Maniquisito Alto,Reyes,San Ramon,Puerto Siles,Exaltación,Pilón Lajas,Isiboro Sécure,Santa Ana de Alto Beni,San Miguel de Huachi,Covendo,Mosetén",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tacana",

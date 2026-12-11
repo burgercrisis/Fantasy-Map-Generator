@@ -39,7 +39,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "cltr",
     m: 0.35,
     b: "Chipilo,Segusino,Quero-Vas,Valdobbiadene,San Pietro di Barbozza,Volpago del Montello,Feltre,Miane,Maser,Alano di Piave,Cornuda,Barcis,Pederobba,La Perla de Chipilo,Puebla,San Gregorio Atzompa,Atlixco,Cholula,Guanajuato,Chipilo de Francisco Javier Mina",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "New England French",
@@ -49,7 +49,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrm",
     m: 0.42,
     b: "Boston,Portland,Providence,Manchester,Lowell,Lewiston,Auburn,Biddeford,Sanford,Waterville,Augusta,Saco,Westbrook,Concord,Nashua,Berlin",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Newfoundland French",
@@ -69,7 +69,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0.29,
     b: "Oklahoma,Texas,Florida,Coahuila,Nacimiento de los Negros,Muskogee,Wewoka,Brackettville,Del Rio,Eagle Pass,San Antonio,Houston,Dallas,Tampa,Miami,Jacksonville,Pensacola,Tallahassee,Gainesville,Ocala",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Awakatek",
@@ -129,7 +129,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0.25,
     b: "Punta Chueca,El Desemboque,Isla Tiburón,Desemboque,Bahía de Kino,Hermosillo,San Carlos,Guaymas,Empalme,Ostimuri,San Esteban,Caborca,Pitiquito,Altar,Saric,Tubutama,Atil,Trinidad,Oquitoa,Puerto Libertad",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Acadian",
@@ -149,7 +149,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0.32,
     b: "Madawaska,Edmundston,Campbellton,Grand Falls,Saint-Leonard,Saint-Basile,Drummond,Hartland,Tobique,Plaster Rock,Perth-Andover",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "American Finnish",
@@ -189,7 +189,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0.57,
     b: "St. Louis,New Orleans,Mobile,Ste. Genevieve,Perryville,Cape Girardeau,Carondalet,Prairie du Rocher,Kaskaskia,New Madrid",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Muskrat French",
@@ -229,7 +229,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "New Amsterdam,Fort Nassau,Fort Orange,Schuyler Flatts,Esopus,Rensselaerswyck,Pavonia,Communipaw,Harsimus,Paulus Hook,Newark,Elizabethtown,Woodbridge,Piscataway,Raritan,Perth Amboy,South Amboy,Keyport,Middletown,Shrewsbury,Freehold,Manasquan,Toms River,Barnegat,Little Egg Harbor,Delaware,New Jersey,Pennsylvania,Philadelphia,Wilmington,Trenton,New Castle,Chester,Dover,Milford,Lewes,Rehoboth,Bridgeton,Salem,Burlington,Bristol,Germantown,Gwynedd,Skippack,Lansdale",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Deg Xinag",
@@ -239,7 +239,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Anchorage,Fairbanks,Nome,Anvik,Grayling,Holy Cross,Shageluk,Russian Mission,Marshall,Pilot Station",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tlicho",
@@ -249,7 +249,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Behchokǫ̀,Whatì,Gamètì,Wekweètì,Edzo,Dettah,Tsoti,Behchoko,Whati,Gameti,Wekweeti,Fort Rae,Fort Providence,Hay River,Yellowknife,Fort Smith,Fort Simpson,Lutselke,Deline,Norman Wells,Tulita,Fort Good Hope,Colville Lake,Inuvik,Aklavik,Ndilǫ,Rae,Frank Channel,Wıı̀lıı̀deh,Monfwi",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kiliwa",
@@ -289,7 +289,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Prescott,Camp Verde,Payson,Cottonwood,Clarkdale,Jerome,Black Canyon City,Mayer,Crown King",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Mohawk",
@@ -309,7 +309,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Goiogouen,Tiohero,Chonodote,Onnontare,Ganogeh,Gewauga,Neodakheat,Gandaseteigon,Kawauka,Kente,Oneniote,Onyadeakahyat,Ohsweken,Coreorgonel,Six Nations Reserve,New York,Senoa,Ganondagan,Tadoda,Tekoa,Canajoharie,Kahnawake,Akwesasne,Tuscarora,Onondaga,Cattaraugus,Six Nations,Grand River,Brantford,Caledonia,Hagersville,York,Dunnville,Port Dover,Port Rowan,Simcoe",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Oneida",
@@ -319,7 +319,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0.15,
     b: "Syracuse,Utica,Rome,Oneida,Canastota,Oneida Castle,Sherrill,New York",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Onondaga",
@@ -329,7 +329,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Syracuse,Utica,Rome,Onondaga,Nedrow,Jamesville,Manlius,Fayetteville",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Seneca",
@@ -399,7 +399,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0.1,
     b: "Unalaska,Adak,Atka,Nikolski,Akutan,Cold Bay,King Cove,St. George,St. Paul",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Quebec French",
@@ -519,7 +519,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Guanacaste,Nicoya,Rivas,Liberia,Santa Cruz,Filadelfia,Carrillo,Bagaces,Cañas,Tilarán,Puntarenas,San José,Alajuela,Cartago,Heredia,Masaya,Granada,Diriamba,Jinotepe,San Marcos",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Chicomuceltec",
@@ -529,7 +529,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Chicomuselo,Mazapa de Madero,Amatenango de la Frontera,Chiapas,Huehuetenango,Guatemala,Cotoque,Chikomuselteko,Chicomucelteco,Comalapa,La Trinitaria,Bella Vista,Honduras de la Sierra,Siltepec,El Porvenir,Frontera Comalapa",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Coxoh",
@@ -569,7 +569,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Charleston,Savannah,Beaufort,Hilton Head,St. Helena Island,Edisto Island,Wadmalaw Island,Johns Island",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Isthmus Zapotec",
@@ -589,7 +589,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "",
     m: 0.27,
     b: "Flores,San Andres,San Benito,La Libertad,Melchor de Mencos,Poptun,Dolores,San Luis,El Remate,San Jose,San Antonio",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Cree",
@@ -599,7 +599,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "",
     m: 0.28,
     b: "Edmonton,Prince Albert,Saskatoon,Fort McMurray,Slave Lake,Peace River,The Pas,Thompson,Moosonee,Attawapiskat",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Ojibwe",
@@ -609,7 +609,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "abcdefghijkmnopswxyz'",
     m: 0.42,
     b: "Thunder Bay,Sault Ste. Marie,Kenora,Duluth,Minneapolis,Green Bay,Manitoulin,Winnipeg",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Yupik",
@@ -669,7 +669,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Nain,Hopedale,Makkovik,Postville,Rigolet,Cartwright,Black Tickle,Norman Bay,Paradise River,Fox Harbour,St. Lewis,Port Hope Simpson,Mary's Harbour,Lodge Bay,Cape Charles,Battle Harbour,Red Bay,Forteau,L'Anse au Clair,West St. Modeste",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Lakota",
@@ -689,7 +689,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0.9,
     b: "Concepción Pápalo,San Andrés Teotilalpam,San Francisco Chapulapa,San Juan Bautista Cuicatlán,San Juan Tepeuxila,San Pedro Sochiapám,Santa María Pápalo,Santa María Tlalixtac,Santos Reyes Pápalo,Valerio Trujano,San Pedro Teutila,Chorro de Agua,San Andrés Pápalo,San Juan Teponaxtla,San Sebastián Tlacolula,San Pedro Cuyaltepec,San Juan Coyula,San Pedro Chicozapotes,Santa Catarina Tlaxila,San Juan Bautista Valle Nacional,San Felipe Usila,San José Chiltepec,Tuxtepec",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Ahtna",
@@ -709,7 +709,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Coban,San Pedro Carcha,San Juan Chamelco,San Cristobal Verapaz,Tactic,Tamahu,Fray Bartolome de las Casas,Chahal,Senahu,Cahabon,Chisec,Poptun,San Luis,Peten,Sayaxche,Dolores,San Francisco,El Estor,Livingston,Morales,Punta Gorda,Lanquin,Panzos,Santa Catalina La Tinta,Tucuru,Purulhá,La Libertad,Las Cruces,San Benito,El Chal,Melchor de Mencos,Flores,Raxruhá,Ixcán,Playa Grande,Uspantán,Los Amates,Puerto Barrios",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Yucatec-Maya",
@@ -739,7 +739,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "San Juan Ixcoy,San Pedro Soloma,Santa Eulalia,Santa Cruz Barillas,Yich K'ox,Tz'uluma',Jolom Konob',Yalmotx,Ixcán,Chajul,Catazajá,Amatenango de la Frontera,La Trinitaria,Bella Vista,Frontera Comalapa,Las Margaritas,Maravilla Tenejapa,Bacalar",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tlingit",
@@ -759,7 +759,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Vancouver,Seattle,Portland,Spokane,Kalispell,Missoula,Coeur d'Alene,Kelowna,Kamloops",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Innu",
@@ -789,7 +789,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Hueyapan de Ocampo,Soteapan,Tatahuicapan de Juárez,Acayucan,Catemaco,Sayula de Alemán,Mecayapan,Pajapan,Piedra Labrada,Santa Rosa Cintepec,San Fernando de Chimpa,Michapa,Corral de Piedra,El Huamuche",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tlapanec (Me'phaa)",
@@ -849,7 +849,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Totontepec Villa de Morelos,Mixistlan,Asuncion Cacalotepec,Ayutla,Tamazulapan del Espiritu Santo,San Juan Mazatlan,Guieje,Tepojaco,San Juan Cotzocon,Santiago Atitlan,Santa Maria Ayutla,San Pedro y San Pablo Ayutla,San Miguel Mixistlan,Matias Romero,San Juan Guichicovi,Zacatepec,Jiutepec,Villa Alta,Tuxtepec,Oaxaca,Coatlan,Tepantepec,Matiotzin",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tabasco Zoque",
@@ -899,7 +899,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Anchorage,Kenai,Soldotna,Homer,Ninilchik,Seldovia,Tyonek",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Chipewyan",
@@ -909,7 +909,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Fort Chipewyan,Fort McMurray,Edmonton,Fort Resolution,Hay River,Fond-du-Lac,Uranium City,La Loche,Beaverlodge",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Holikachuk",
@@ -919,7 +919,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Aniak,Grayling,Holy Cross,Kalskag,Lower Kalskag,Upper Kalskag,Russian Mission",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Koyukon",
@@ -929,7 +929,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Koyukuk,Galena,Nulato,Huslia,Hughes,Allakaket,Bettles,Evansville,Alatna,Tanana,Ruby,Rampart,Stevens Village,Circle,Fort Yukon,Voznesenka,Kaltag,Andreafsky,Anvik,Grayling,Holy Cross,Russian Mission,Marshall,Pitkas Point,Alakanuk,Beaver,Manley Hot Springs,Kokrines,Lake Minchumina,Notaalee Denh,Tlaa'ologhe,Hut'odlee Kkaakk'et,Ts'aateyhdenaadekk'onh Denh,Aalaa Kkaakk'et,Ggaał Doh,Noolaaghe Doh,Meneelghaadze' T'oh,Hohudodetlaatl Denh,Dleł Taaneets,Denyeet",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Upper Kuskokwim",
@@ -939,7 +939,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "McGrath,Takotna,Nikolai,Medfra,Telida,Stony River,Lime Village",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Upper Tanana",
@@ -949,7 +949,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Northway,Tetlin,Tok,Nabesna,Beaver Creek,Scottie Creek,Northway Village,Tanacross,Dot Lake,Dot Lake Village,Eagle,Manley Hot Springs,Minto,Nenana,Fairbanks,Delta Junction,Healy Lake,Cantwell,Slana,Gakona,Gulkana,Mentasta",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kiowa",
@@ -959,7 +959,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Anadarko,Carnegie,Hobart,Lawton,Altus,Apache,Marlow",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tewa",
@@ -969,7 +969,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Santa Fe,Espanola,Taos,San Ildefonso,Ohkay Owingeh,Santa Clara,Nambe,Pojoaque,Tesuque",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Choctaw",
@@ -989,7 +989,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Okmulgee,Muskogee,Tulsa,Eufaula,Okemah,Henryetta,Checotah",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Mikasuki",
@@ -999,7 +999,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Miami,Tampa,Naples,Everglades,Bonita Springs,Fort Myers,Immokalee",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Comanche",
@@ -1009,7 +1009,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Lawton,Altus,Anadarko,Cache,Elgin,Fletcher,Indiahoma",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Hopi",
@@ -1019,7 +1019,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Flagstaff,Tuba City,Kykotsmovi,Oraibi,Moenkopi,Polacca,Keams Canyon",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Shoshoni",
@@ -1029,7 +1029,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Lander,Riverton,Rock Springs,Fort Washakie,Ethete,Arapahoe,Shoshoni",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kalaallisut",
@@ -1049,7 +1049,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Nacajuca,Centla,Jonuta,Macuspana,Balancan,Tenosique,Tacotalpa,Emiliano Zapata,Cardenas,Comalcalco,Paraiso,Frontera,El Bosque,Jalpa de Mendez,Villahermosa,Huimanguillo,Cunducan,Teapa,Jalapa,Centro,Cárdenas,Paraíso,Benito Juárez,Lázaro Cárdenas,Adolfo López Mateos,Tamulté de las Sabanas,El Tigre,Saloya,Guatacalca,Olcuatitán,Tucta,Mazatehuapa,Tapotzingo,Guaytalpa,San Simón,Tecoluta,Oxiacapue,Guadalupe,El Sitio,Quintín Arauz",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Cora",
@@ -1059,7 +1059,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Jesus Maria de Oro,Mesa del Nayar,Santa Teresa,San Francisco,Corapan,Chicora,Presidio de los Reyes,Huaynamota,Dolores,Puertecitos,La Mesa,Mololon,San Blasito,Maria de Oro,El Nayar,La Yesca,Santa Maria del Oro,Huajicori,Jesús María,San Pedro Ixcatlán,Santa María del Oro,Rosamorada,San Blas,Acaponeta,Tepic,Ruiz,Jalisco,Durango,Mezquital,Santa Cruz del Guaybel,San Juan Corapan,Chimaltita,El Huicot,El Coyunque,Rancho Viejo,Linda Vista,Arroyo de Camarones,Gavilanes",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Alutiiq",
@@ -1069,7 +1069,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrtk",
     m: 0.1,
     b: "Kodiak,Anchorage,Homer,Old Harbor,Karluk,Larsen Bay,Uyak,Chiniak",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Inuinnaqtun",
@@ -1149,7 +1149,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Bethel,Bonampak,Maeva,Nahá,Ojo de Agua Chankín,Puerto Bello Metzabok,San Javier,San Quintín,Metzabok,Ocosingo,Palenque,Yaxchilán,Chankín,Lacandón",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Mam",
@@ -1169,7 +1169,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0.2,
     b: "Palín,Chinautla,Mixco,San Luis Jilotepeque,San Pedro Pinula,San Carlos Alzatate,Asunción Mita,Petapa,Amatitlán,Nimpoqom,Belej,Mixco Viejo,Sacoj Grande,Guatemala City,Villa Nueva,San Miguel Petapa,Palencia",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Poqomchi'",
@@ -1179,7 +1179,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "",
     m: 0.1,
     b: "San Cristóbal Verapaz,Santa Cruz Verapaz,Tactic,Tamahú,Tucurú,Purulhá,Chicamán,Belejú,El Estor,San Miguel Uspantán,Ribalcó,Alta Verapaz,Baja Verapaz",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tz'utujil",
@@ -1199,7 +1199,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Sacapulas,El Quiché,Río Blanco,Trapichitos,Paguayil,Chinajul,Chumulsnik,Saqiya',Cabricán,San Miguel Ixtahuacán",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Sipakapense",
@@ -1209,7 +1209,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Sipacapa,San Marcos,Saqiya',Kukumbol,Chupadero,Ixchol,Cuilco,San Miguel Ixtahuacán,Cabricán,Malacatancito,Comitancillo",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tektitek",
@@ -1219,7 +1219,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Tectitán,Cuilco,San Marcos,Tacaná,Amatenango de la Frontera,Frontera Comalapa,Mazapa de Madero,Chiapas,Huehuetenango,B'a'aj",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Mazahua",
@@ -1309,7 +1309,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Chínipas,Moris,Uruachi,Álamos,Quiriego,Guazapares,Arechuyvo,Aremeyvo,Cuiteco,Chacharachi,Gosogachi,Guasaremos,Jecopaco,Jicamorachi,Sipachi,Toribisachi,Bavícora,Burapaco,Mochibampo,Tecoripa,Sejaqui,Huataturi,Chorijoa,Batacosa",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Yaqui",
@@ -1419,7 +1419,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Bocas Town,Almirante,Changuinola,Chiriquí Grande,Cauchero,Punta Valiente",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Grenadian Creole English (dedicated)",
@@ -1429,7 +1429,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "St. George's,Gouyave,Victoria,St. David,Hillsborough,Sauteurs,Grenville,Tivoli,Belmont,Grand Anse,Morne Rouge,Calivigny,Woburn,Champs Fleurs,Constantine,Willis,Telescope,Dunfermline,Crochu",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Leeward Caribbean Creole English (dedicated)",
@@ -1449,7 +1449,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Limón,Puerto Limón,Moín,Matina,Guácimo,Siquirres,Tortuguero,Parismina,Cahuita,Puerto Viejo,Bribri,Sixaola,Gandoca,Manzanillo",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Montserrat Creole (dedicated)",
@@ -1459,7 +1459,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Plymouth,Brades,Salem,St. John's,St. Peter's,Little Bay,Carr's Little Bay,Olveston,Elberton,Cork Hill,Lookout,St. George's Hill,Fox's,Rendezvous,Margetts,Fairfield,Harris,Trials,Long Ground,Blakes",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tzeltal",
@@ -1519,7 +1519,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Moncton,Dieppe,Shediac,Memramcook,Bouctouche,Cocagne,Richibucto,Cap-Pelé,Saint-Louis",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kaqchikel",
@@ -1599,7 +1599,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Odanak,Wôlinak,Nicolet,Bécancour,Manseau,Lemieux,Parisville,Fortierville,Sorel-Tracy,Swanton,Newbury,Sherbrooke,Quebec City",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Belizean Creole",
@@ -1699,7 +1699,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "San José,San Andrés,Flores,Santa Elena,San Benito,Petén Itzá,Tayasal,Nojpetén,El Remate",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Mopan",
@@ -1709,7 +1709,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0.2,
     b: "San Luis,Poptún,Melchor de Mencos,Dolores,San Antonio,Pueblo Viejo,Stann Creek,Cayo,Toledo,Benque Viejo del Carmen,San Ignacio",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Sierra Juarez Zapotec",
@@ -1749,7 +1749,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Uspantán,Chicamán,Playa Grande Ixcán,Las Pacayas,La Lagunita,Chipaj,San Antonio La Esperanza,Cholá,Peñaflor,Tz'unun Kaab'",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Cauque Mayan",
@@ -1779,7 +1779,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "HawaiianIslands,Oahu,Maui,Hawaii,Kauai,Molokai,Lanai,Niihau,Kahoolawe,Honolulu,Hilo,Lahaina,Wailuku,Kahului,Lihue,Kapaa",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Port Jackson Pidgin English",
@@ -1819,7 +1819,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Eagle,Dawson City,Moosehide,Tr'ondëk,Tr'ochëk,Fort Reliance,Forty Mile,Ch'ëchozhù' Ndëk,Fort Cudahy,Fort Constantine,Fort Eagle,Black City,Johnny's Village,Charley's Village,Klondike,Forty Mile River,Dënezhu Graveyard,Fort Yukon,Circle,Central,Chicken,Fortymile,Boundary,Moose Lake,Scottie Creek,Fairbanks,Tanacross,Nuclako,Ch'ëdä Dëk,Tr'ondëk Hwëch'in,44 Mile,Rampart Creek,Eight Mile,Twelve Mile,King Solomon's Dome,Omineca",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Métis French",
@@ -1859,7 +1859,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Mezquital,Pueblo Nuevo,Tepehuanes,El Mezquital,Santa Maria Ocotan,Xoconostle,San Francisco Ocotan,Santiago Ocotan Teneraca,Santa Maria Magdalena Taxicaringa,Chico Milpillas,San Bernardino,San Francisco de Lajas,Huajicori,San Andres Milpillas Grande,Chinacates,Taxicaringa,Milpillas,Ocotan,Odam,Audam,Ocampo,Guadalupe y Calvo,Baborigame,Chínipas,Urique,San Andrés Milpillas Grande,San Bernardino Milpillas Chico,Santa María Magdalena de Taxicaringa,Santiago Teneraca,San Francisco de Ocotán,Juktɨr,Chianarkam,Koxbilhim,Nakaabtam,Aicham",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Northern Tepehuan",
@@ -1869,7 +1869,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Guadalupe y Calvo,Baborigame,Nararachi,Chinacates,El Vergel,Turicachi,Yepachi,Tepojichi,Guazapares,Ocampo,Chínipas,Urique,Temosachic,Uruachi,Maguarichi,Nonoava,Carichi,San Juanito,Samachique,Basaseachi,Basochil,Madera,Bachíniva,Temósachic,Guachochi,Nabogame,Llano Grande,Barbechitos,El Venadito,Balleza,Batopilas,Coloradas de los Chávez,Cinco Llagas,Borregos Quemados,El Muertecito,El Pinito,La Matanza,Mesa Colorada,Mesa de la Manga,San Gerónimo,San Juan Nepomuceno,Santa Rosa,Rancho Mares",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tłįchǫ",
@@ -1899,7 +1899,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Sacaton,Blackwater,Casa Blanca,Gila Crossing,Maricopa,Komakt,Komatke,Stotonic,Sweet Water,Vahki,Akw Chin,Lehi,Nogales,San Xavier,Tucson,Sells,Ajo,Why,Pisinemo,Topawa,San Miguel,Kaka,Gu Achi,Hickiwan,Yecora,Maycoba,Yepáchic,Mesa Blanca,Pinos Verdes,Mineral de Dolores,Redondeados,Mulatos,Madera,Agua Amarilla,Basaseachi,Pinos Altos,Santo Domingo,Sapareachi,Tierritas,Temósachi",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tohono O'odham",
@@ -2069,7 +2069,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "San Miguel Chicahua,Teotongo,San Miguel Huautla,Santa Magdalena Jicotlán,San Pedro Nopala,San Miguel Tequixtepec,San Francisco Teopan,Ocotlán,Santa María Nativitas,San Juan Bautista Coixtlahuaca,San Miguel Tulancingo",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Chontal of Oaxaca",
@@ -2099,7 +2099,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Cabrobó,Pernambuco,São Francisco,Crateús,Ceará,Porto Real do Colégio,Alagoas,Monte Santo,Barro,Assaré,Brejo Santo,Jardim,Potengi,Farias Brito,Porteiras,Pedra Branca,Abaiara,Altinho,Jucati,Paranatama,São José do Belmonte,Ouricouri,Tacaratu,Betânia,Granjeiro,Cacatu,São João do Cariri",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Eyak",
@@ -2119,7 +2119,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Tama,Iowa,Oskaloosa,Toledo,Newton,Pella,Grinnell,Marengo,Montezuma,Brooklyn,Deep River,Barnes City,South English,Keswick,What Cheer,Lynnville,Sully,Miller,Mingo,Cleghorn,Minburn,Dallas Center,Adel,Van Meter,Plover,Marshalltown,Des Moines,Iowa City,Green Bay,Saukenuk,Rock Island,Red Lake,Oklahoma City,Shawnee,Kansas City,Topeka,Wichita,Stillwater",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Havasupai–Hualapai",
@@ -2139,7 +2139,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Puerto Rondón,Tame,Saravena,Fortúl,Cumaral,Villavicencio,Puerto López,Puerto Carreño,La Paz,Munich,Santa Rosalía,Puerto Boyacá,Monterrey,Casanare,Arauca,Puerto Rico,Santa Fe,Iñapari,Tahualpa,San Antonio,Madre de Dios,San Lorenzo,San Felipe,Santa Cruz,San José,Bogotá,Boyacá,Cundinamarca,Tunja,Sogamoso,Duitama,Paipa,Chiquinquirá,Zipaquirá,Chía,Cajicá,Villapinzón,Aquitania,Nobsa,Tópaga,Mongua,Monguí,Gámeza,Corrales,Beteitiva",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Ika",
@@ -2159,7 +2159,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Rabinal,Cubulco,Salamá,San Miguel Chicaj,San Jerónimo,El Chol,Granados,Tactic,San Cristóbal Verapaz,Chicamán,Ixcán,Purulhá,Ribalcó,Baja Verapaz,El Quiché",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Apurinã",
@@ -2189,7 +2189,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Somerton,Wellton,El Mayor,Pozas Arvizu,Ejido Maclovio Rojas,San Luis,Yuma,Fort Yuma,Dateland,Mexicali,San Luis Río Colorado,Mohawk,Fortuna,Colorado City,Tacna,Vicente Guerrero,Ciudad Morelos,Golfo de Santa Clara,Puertecitos,Avenue B and C,Wall Lane,Tyson,Luis B Sánchez,Colonia Obrera,Gila Bend,North Reservation,East Reservation,West Reservation,Campo Camerina,Campo del Prado,Campo Flores,Campo Sonora,Colonia la Puerta,Ejido Cucapá Mestizo,Ejido Doctor Alberto Oviedo Mota,Ejido Durango,Ejido México,San Felipe,Somerton Arizona,Yuma Arizona",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Chipilo Venetian (chipileño)",
@@ -2199,7 +2199,7 @@ export const northAmericaNameBases: NameBase[] = [
     d: "cltr",
     m: 0.35,
     b: "Chipilo,Segusino,Quero-Vas,Valdobbiadene,San Pietro di Barbozza,Volpago del Montello,Feltre,Miane,Maser,Alano di Piave,Cornuda,Barcis,Pederobba,La Perla de Chipilo,Puebla,San Gregorio Atzompa,Atlixco,Cholula,Guanajuato",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Saint Kitts Creole (dedicated)",
@@ -2219,6 +2219,6 @@ export const northAmericaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0.1,
     b: "San Antonio,El Paso,Laredo,McAllen,Corpus Christi,Amarillo,Lubbock,Midland,Odessa,Albuquerque,Las Cruces,Tucson,Yuma,San Diego,Calexico,Imperial Valley,Riverside,San Bernardino,Anaheim,Santa Ana,Los Angeles,Oxnard,Ventura,Puerto Rico,San Juan,Mayagüez,Caguas,Bayamón,Toa Baja,Hatillo,Camuy,Moca,Brownsville,Long Beach,Ponce,Arecibo,Carolina,Guaynabo,Ciales,Aguadilla,Isabela",
-    status: "COMPLETE"
+    status: "WAITING"
   }
 ];

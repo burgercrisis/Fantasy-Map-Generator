@@ -259,7 +259,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Kemi,Tornio,Keminmaa,Tervola,Ylitornio,Pello,Muonio,Kittilä,Kolari,Sodankylä,Salla,Sompio,Kuolajärvi,Kitka,Maanselkä,Peltojärvi,Keminkylä",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kildin Sami",
@@ -359,7 +359,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "St Peter Port,St Sampson,Vale,Castel,St Martin,St Andrew,St Pierre du Bois,St Saviour,Torteval,Forest,St John,St Mary",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Jèrriais",
@@ -369,7 +369,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "St Helier,St Brelade,St Clement,St John,St Lawrence,St Martin,St Mary,St Ouen,St Peter,St Saviour,Trinity,Grouville",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Aragonese",
@@ -539,7 +539,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Ariano Irpino,Avellino,Benevento,Salerno,Naples,Foggia,Bari,Potenza,Melfi,Flumeri,Villamaina,Rocca San Felice,Fontanarosa,Grottaminarda,Melito Irpino,Bonito,Mirabella Eclano,Montemiletto,Torre Le Nocelle",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Barese",
@@ -1049,7 +1049,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Oradea,Arad,Salonta,Zalău,Carei,Chișineu-Criș,Beiuș,Marghita,Aleșd,Vașcău,Valea lui Mihai,Ineu,Curtuișeni,Biharia,Abdulăuți,Târnăveni,Cluj-Napoca,Alba Iulia,Aiud,Câmpeni,Turda,Dej,Huedin,Gherla,Nucet,Crémieu,Bourgoin-Jallieu,La Tour-du-Pin,Vienne,Lyon,Voiron,Meylan,Saint-Égrève,Crolles,Voreppe,Moirans,Tullins,Saint-Marcellin,Romans-sur-Isère,Bourg-de-Péage,Valence,Die,Nyons,Gap,Embrun",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Daco-Romanian",
@@ -1349,7 +1349,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Olbia,Tempio Pausania,Arzachena,Palau,La Maddalena,Santa Teresa di Gallura,San Teodoro,Luras,Badesi,Viddalba,Aglientu,Trinità d'Agultu e Vignola,Luogosanto,Bortigiadas,Mannaggia,Valledoria,Pattada,Buddusò,Alà dei Sardi,Berchidda,Calangianus,Telti,Oschiri,Ozieri,Padru,Golfo Aranci,Loiri Porto San Paolo,Sant'Antonio di Gallura,Casula,Tamara,Panedda,Caredda,Tombara,Li Pomi,Lari",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Gardiol",
@@ -1469,7 +1469,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Montpellier,Toulouse,Nîmes,Perpignan,Carcassonne,Narbonne,Béziers,Albi,Castres,Rodez,Mende,Aurillac,Saint-Flour,Figeac,Cahors,Moissac,Montauban,Millau,Ganges,Sète,Agde,Lodève,Bédarieux,Alès,Castelnaudary,Uzès,Limoux,Quillan,Espéraza,Couiza,Alet-les-Bains,Foix,Pamiers,Prades,Villefranche-de-Rouergue",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Leonese",
@@ -1839,7 +1839,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Novy Urengoy,Nadym,Salekhard,Labytnangi,Muravlenko,Pangody,Urengoy,Yamburg,Tazovsky,Novy Port,Mys Kamennyy,Shchuchye,Yar-Sale,Stary Nadym,Korotchaevo,Noyabrsk,Raduzhny,Shatrovo,Tyumen",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "North Estonian",
@@ -1919,7 +1919,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Pistoia,Firenze,Lucca,Pisa,Siena,Arezzo,Prato,Montecatini Terme,Quarrata,Serravalle Pistoiese,Buggiano,Monsummano Terme,Marliana,Massa e Cozzile,Uzzano,Chiesina Uzzanese,Lamporecchio,Piteglio,Cutigliano,San Marcello Piteglio,Abetone,Montale,Agliana,Pescia,Montecatini Alto,Pieve a Nievole,Ponte Buggianese,Sambuca Pistoiese,Spicchio,Vinci,Fucecchio,Castelnuovo di Garfagnana,Bagni di Lucca,Coreglia Antelminelli",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Poitevin-Saintongeais",
@@ -1979,7 +1979,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Snåsa,Røros,Os,Tydal,Storlien,Åre,Krokom,Bräcke,Ockelbo,Sandviken,Gävle,Hudiksvall,Ljusdal,Söderhamn,Bollnäs,Ovanåker,Nordanstig,Järvsö,Ånge,Strömsund,Härjedalen,Funäsdalen,Storsjö,Hammarstrand,Sveg,Hattfjelldal,Røyrvik,Östersund,Berg,Idre,Storuman,Vilhelmina,Åsele,Dorotea,Vefsn,Grane,Bindal,Namdalen,Verdal,Meråker,Hotagen,Offerdal,Sösjö,Kall,Skalstugan,Undersåker",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Provençal",
@@ -2139,7 +2139,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Nice,Tende,La Brigue,Breil-sur-Roya,Saorge,Sospel,Menton,Ventimiglia,Pigna,Dolceacqua,Apricale,Castel Vittorio,Olivetta San Michele,Airole,Fontan,Breil",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Sabino",
@@ -2279,7 +2279,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Ilanz,Glion,Disentis,Breil,Brigels,Obersaxen,Vals,Trun,Sumvitg,Flims,Laax,Falera,Sedrun,Tujetsch,Ruschein,Siat,Rueun,Pignataz,Duvin,Cumbel",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Vallader",
@@ -2509,7 +2509,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Lleida,Tarragona,Girona,Barcelona,Manresa,Vic,Berga,Ripoll,Olot,Figueres,Blanes,Lloret de Mar,Tossa de Mar,Sant Feliu de Guíxols,Palamós,Solsona,Balaguer,Tàrrega,Igualada,Puigcerdà,Seu d'Urgell,Sort,Àger,Os de Balaguer,Ponte de Suert,Valencia,Castelló,Alacant,Elx,Torrent,Gandia,Sagunt,Alcoi,Dénia,Xàtiva",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Western Sicilian",
@@ -2519,7 +2519,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Palermo,Trapani,Marsala,Alcamo,Castelvetrano,Sciacca,Mazara del Vallo,Partinico,San Vito Lo Capo,Erice,Custonaci,Castellammare del Golfo,Balestrate,Carini,Cinisi,Terrasini,Trappeto,Borgetto,Capaci,Ciaculli,Monreale,Cefalù,Corleone,Gibellina,Petralia Sottana,Agrigento,Menfi,Ribera,Burgio,Palazzo Adriano,Prizzi,Lercara Friddi,Termini Imerese,Caccamo,Marineo,Baucina",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Åsele",
@@ -2539,7 +2539,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Surgut,Nefteyugansk,Nizhnevartovsk,Megion,Langepas,Pyt-Yakh,Kogalym,Raduzhny,Uray,Nyagan,Yugorsk,Pokachi,Beloyarsky,Oktyabrskoye,Priobye",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Atlym-Nizyam Khanty",
@@ -2549,7 +2549,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Kazym,Nizyam,Atlym,Beryozovo,Igrim,Nyaksimvol,Saranpaul,Konda,Vanzhil,Lyamin,Belsky,Surgut,Nizhnevartovsk,Megion,Kogalym,Langepas,Raduzhny,Pokachi,Izluchinsk",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Nizyam",
@@ -2579,7 +2579,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Surgut,Nizhnevartovsk,Megion,Langepas,Kogalym,Raduzhny,Pokachi,Izluchinsk,Pyakyakhya,Kazym,Beryozovo,Igrim,Nyaksimvol,Saranpaul,Konda,Vanzhil,Lyamin,Belsky,Urai,Komsomolsky,Pionersky,Mayskij,Sovetsky,Yugan",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Ala-Satakunta",
@@ -2619,7 +2619,7 @@ export const europeNameBases: NameBase[] = [
     d: "nic-GH",
     m: 0,
     b: "Dhankuta,Terhathum,Sankhuwasabha,Bhojpur,Taplejung,Kathmandu,Patan,Bhaktapur,Dhulikhel,Banepa,Panauti,Namobuddha,Sindhupalchok,Kavre,Dolakha,Ramechhap,Sindhuli,Udayapur,Okhaldhunga,Khotang,Ilam,Panchthar",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Puma",
@@ -2629,7 +2629,7 @@ export const europeNameBases: NameBase[] = [
     d: "nic-GH",
     m: 0,
     b: "Diplung,Mauwabote,Devisthan,Pauwasera,Chisapani,Beltar,Saunechour,Siddipur,Madibas,Basaha,Chaudandi,Cabalokkha",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Saam",
@@ -2649,7 +2649,7 @@ export const europeNameBases: NameBase[] = [
     d: "nic-GH",
     m: 0,
     b: "Barpak,Kyaura,Laprak,Uiya,Jagat,Philim,Nyak,Bihi,Chak,Rana,Prok,Sirdibas,Khorla,Saurpani,Gorkha,Arughat,Ghyachchok,Chumchet",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Altai",
@@ -2659,7 +2659,7 @@ export const europeNameBases: NameBase[] = [
     d: "nic-GH",
     m: 0,
     b: "GornoAltaysk,KoshAgach,Turochak,Chemal,Mayma,Shebalino,Aktash,Inya,Onguday,UstKan,UstKoksa,KyzylOzek,Belyashi,Dzhazator,Kuray,ZhanaAul,ChaganUzun,Ulagan,Karakol",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Altai Uriankhai",
@@ -2669,7 +2669,7 @@ export const europeNameBases: NameBase[] = [
     d: "nic-GH",
     m: 0,
     b: "KoshAgach,Turochak,Chemal,Mayma,Shebalino,Aktash,Inya,Onguday,UstKan,UstKoksa,KyzylOzek,GornoAltaysk,Bulgan,Altai",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Alyutor",
@@ -2679,7 +2679,7 @@ export const europeNameBases: NameBase[] = [
     d: "nic-GH",
     m: 0,
     b: "Palana,Tigil,Ossora,Karaga,Tilichiki,Klyuchi,UstKamchatsk,Milkovo,Kozyrevsk,Esso,Anavgai,Beringovsky",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Ingrian",
@@ -2689,7 +2689,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Koporye,Ivangorod,Shlisselburg,Luga,Gatchina,Kingisepp,Tosno,Parakhino,Lyuban,Gostilitsy,Voznesenye,Sapernoye,Druzhnoye,Pikalyovo,Boksitogorsk",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kven",
@@ -2909,7 +2909,7 @@ export const europeNameBases: NameBase[] = [
     d: "nic-GH",
     m: 0,
     b: "Baoding,Wanning,Lingshui,Ding'an,Tunchang,Chengmai,Qionghai,Ledong",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Central Transdanubian",
@@ -2999,7 +2999,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Tornio,Haparanda,Pajala,Muonio,Enontekiö,Kittilä,Kolari,Sodankylä,Inari,Utsjoki,Saariselkä,Lemmenjoki,Nellim,Angeli,Kaamanen,Ylläs,Pallas,Pyhä,Levi,Olos,Hetta,Karesuvanto,Kemijärvi,Pello,Ylitornio,Kiruna,Gällivare,Kalix,Kukkola,Kaivoskylä,Saarentaus,Keränen,Korpilompolo,Palkehala,Vuollerim",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Tavastian",
@@ -3109,7 +3109,7 @@ export const europeNameBases: NameBase[] = [
     d: "nic-GH",
     m: 0,
     b: "Kabul,Kandahar,Herat,Jalalabad,Mazar-i-Sharif,Kunduz,Ghazni,Khost,Paktia,Farah,Bamyan,Kapisa,Gardez,Laghman,Logar,Wardak,Paktika,Badakhshan,Takhar,Baghlan",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Basque-Icelandic pidgin",
@@ -3149,7 +3149,7 @@ export const europeNameBases: NameBase[] = [
     d: "nic-GH",
     m: 0,
     b: "Funing,Napo,Guangnan,Yanshan,Maguan,Ecun,Zhelong,Nada,Longna,Langjia,Nianlang,Rongtun,Gonghe,Yongan,Bohe",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Central Erzya",
@@ -3209,7 +3209,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Tomsk,Novosibirsk,Barnaul,Omsk,Tobolsk,Nefteyugansk,Nizhnevartovsk,Megion,Langepas,Pyt-Yakh,Kogalym,Noyabrsk,Novy Urengoy,Salekhard,Labytnangi,Muravlenko,Nadym,Pangody,Raduzhny,Pokachi,Izluchinsk",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Petuh",
@@ -3319,7 +3319,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Jõhvi,Kohtla-Järve,Sillamäe,Maardu,Jõgeva,Pärnu,Põlva,Võru,Antsla,Narva-Jõesuu,Elva,Pärnu-Jaagupi,Kunda,Viimsi,Lüganuse,Mustvee",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Eastern Mari",
@@ -3329,7 +3329,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Volzhsk,Zvenigovo,Kozmodemyansk,Sernur,Mari-Turek,Kuzhener,Novy Toryal,Orshanka,Paranga,Morki,Medvedevo,Krasnogorsky,Kilemary,Yurino,Sovetsky,Suslonger,Privolzhsky,Krasnooktyabrsky,Dubovsky,Kokschaisk,Yoshkar-Ola",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Eastern Savonian",
@@ -3359,7 +3359,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Kingisepp,Luga,Gatchina,Tosno,Lomonosov,Kronstadt,Sosnovy Bor,Sertolovo,Volkhov,Kirishi,Chudovo,Novaya Ladoga,Shapki,Ivangorod,Slantsy,Vyborg,Volosovo,Soltsy",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Enets",
@@ -3449,7 +3449,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Kärdla,Orissaare,Salme,Valjala,Kihelkonna,Lümanda,Mustjala,Pühalepa,Emmaste,Kõrgessaare,Martna,Noarootsi,Nõva,Osmussaar,Ridala,Käina,Muhu,Vormsi,Ruhnu,Manilaid,Kihnu",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Alutaguse",
@@ -3569,7 +3569,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Izhevsk,Glazov,Sarapul,Votkinsk,Mozhga,Kambarka,Kiyasovo,Kizner,Malaya Purga,Syumsi,Tatyshly,Uva,Yakshur-Bodya,Yar,Kez,Debyosy,Karaidel,Balezino,Alnashi,Sharkan,Krasnogorskoye,Buranovo,Yukamenskoye",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Meadow Mari",
@@ -3629,7 +3629,7 @@ export const europeNameBases: NameBase[] = [
     d: "nic-GH",
     m: 0,
     b: "Yaniruma,Mabul,Khafalou,Myanu,Dayo,Baigon,Manggel,Wanggom,Kombai,Citak,Mitak",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Koryo-mar",
@@ -3649,7 +3649,7 @@ export const europeNameBases: NameBase[] = [
     d: "nic-GH",
     m: 0,
     b: "Lelu,Malem,Utwe,Tafunsak,Walung,Tofol,Innem,Yela,Okat",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kraasna",
@@ -3669,7 +3669,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Krasnoyarsk,Abakan,Kyzyl,Minusinsk,Achinsk,Kansk,Lesosibirsk,Taseyevo,Igarka,Dudinka,Norilsk,Turukhansk,Yeniseysk,Sharypovo,Nazarovo,Bogotol,Uzhur,Chernogorsk,Sayansk,Kodinsk",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Krevinian",
@@ -4589,7 +4589,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Lisbon,Porto,Belmonte,Amsterdam,Rotterdam,Hamburg,Bordeaux,Bayonne,Curaçao,Suriname,Jamaica,Coimbra,Castelo de Vide,Tomar,Viana do Castelo,Ponte de Lima,Amarante,Braga,Évora,Faro,Sagres,Lagos,Tavira",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Judeo-Provençal",
@@ -4639,7 +4639,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Barcelona,Girona,Lleida,Tarragona,Sabadell,Terrassa,Mataró,Manresa,Vic,Olot,Puigcerdà,La Seu d'Urgell,Solsona,Balaguer,Tàrrega,Cervera,Badalona,Sant Cugat del Vallès,Granollers,Rubí,Sant Andreu de la Barca,Mollet del Vallès,Pineda de Mar,Vilanova i la Geltrú,Sitges,L'Hospitalet,Santa Coloma de Gramenet,Cornellà,Esplugues,Gavà,Martorell,Parets,Sant Boi,Viladecans",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Andalusi Arabic",
@@ -4979,7 +4979,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Abja-Paluoja,Karksi-Nuia,Mõisaküla,Halliste,Paistu,Tarvastu,Helme,Viljandi,Tõrva,Sõlgi,Ala,Kulla,Karksi,Põdrala,Hummuli,Pärsti,Saaremaa,Mulgi,Abja",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Mysy",
@@ -4989,7 +4989,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Mysy,Mazunina,Podgora,Pronina,Pyatino,Yakina,Leninsk,Kudymkar,Inva,Kosa,Kochevo,Zyuzdino,Afanasyevo,Yazva,Upper Lupya,Kama,Myski,Mysinskaya,Mysy selposelenie,Leninsky,Leninskoye,Kudymkarsky",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Nerdva",
@@ -5049,7 +5049,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "On,Leninsk,Mazunina,Podgora,Pronina,Pyatino,Yakina,Kudymkar,Nerdva,Inva,Kosa,Kochevo,Zyuzdino,Afanasyevo,Yazva,Leninskoye,Leninsky,Kudymkarsky",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Orodezhi",
@@ -5279,7 +5279,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Tuorpon,Gällivare,Malmberget,Koskullskulle,Hakkas,Ullatti,Tjautjas,Jokkmokk,Porjus,Vuollerim,Kiruna,Arvidsjaur,Luleå,Boden,Jiellovárre,Váhčir,Dundret,Aitik,Nikkaluokta,Ritsem,Laponia",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Turku highlands",
@@ -5468,7 +5468,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Quebec City,Montreal,Sept-Iles",
+    b: "Sept-Iles,Tadoussac,Red Bay,Mecatina",
     status: "WAITING"
   },
   {
@@ -5509,7 +5509,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Dambulla,Sigiriya,Habarana,Polonnaruwa,Trincomalee,Batticaloa,Vavuniya,Mannar,Puttalam,Anuradhapura,Kurunegala,Kandy,Matale,Badulla,Monaragala,Hambantota",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Xieheyu",
@@ -6049,7 +6049,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Berezovo,Igrim,Nyaksyolovskoye,Svetly,Saranpaul,Lombovozh,Van-Yugan,Sovetsky,Khanty-Mansiysk,Ushma,Ivdel,Priobye,Oktyabrskoye,Kondinskoye,Surgut,Nizhnevartovsk",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Päijänne Tavastia",
@@ -6079,7 +6079,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Vadso,Tromso,Alta,Porsanger,Kafjord,Lyngen,Nordreisa,Storfjord,Varanger,Tana,Kvaenangen,Bugoyne,Skibotn",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Salaca Livonian",
@@ -6149,7 +6149,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Tartu,Võru,Valga,Põlva,Räpina,Otepää,Antsla,Kanepi,Rõuge,Mõniste,Sõmerpalu,Tsirguliina,Urvaste,Karula,Taheva,Nõo,Elva,Tõrva,Helme,Sangaste",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "South Vagilsk",
@@ -6189,7 +6189,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Tavda,Nizhny Tagil,Verkhnyaya Tura,Chusovaya,Tyumen,Turinsk,Sloboda-Tavda,Baykalovo,Pokrovskoye,Berezovsky,Tagil,Tura",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Southern Tavastian",
@@ -6219,7 +6219,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Minusinsk,Shushenskoye,Abakan,Krasnoyarsk,Tuba,Karatuzskoye",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Ter Sami",
@@ -6349,7 +6349,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Krasnovishersk,Cherdyn,Nyrob,Verkh-Yazva,Parshakova,Antipinskaya,Bychinskaya,Severny Kolchim,Krasny Bereg,Tsepel",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Ylä-Satakunta",
@@ -6389,7 +6389,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "London,Rouen,Caen,Bayeux,Cherbourg,Dieppe,Honfleur,Barfleur,Harfleur,Cabourg,Deauville,Le Havre",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Brianzöö",
@@ -6409,7 +6409,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Canzo,Asso,Erba,Lecco,Como,Merate,Inverigo,Eupili,Longone al Segrino,Proserpio,Castelmarte,Carugo,Arosio,Brenna,Alserio,Monguzzo,Lurago d'Erba,Pontelambro,Caslino d'Asso,Barni",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Castilian Spanish",
@@ -6549,7 +6549,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Metz,Thionville,Luxembourg,Étain,Longwy,Briey,Audun-le-Tiche,Audun-le-Roman,Sierck-les-Bains,Boulay,Bouzonville,Saint-Avold,Forbach,Sarreguemines,Bitche,Sarrebourg,Lunéville,Nancy,Pont-à-Mousson,Villerupt,Aumetz,Rosport",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Paḷḷuezu",
@@ -6639,7 +6639,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Kluki,Smołdzino,Gardna Wielka,Gardna Mała,Izbica,Łeba,Rowy,Słupsk,Leba,Smoldzino",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Standard Swedish",
@@ -6759,7 +6759,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Barga,Castelnuovo di Garfagnana,Piazza al Serchio,Castiglione di Garfagnana,Pieve Fosciana,Sillano Giuncugnano,Camporgiano,Careggine,Coreglia Antelminelli,Fabbriche di Vergemoli,Fosciandora,Gallicano,Minucciano,Molazzana,San Romano in Garfagnana,Vagli Sotto,Villa Collemandina",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Casalasco",
@@ -6769,7 +6769,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Casalmaggiore,Casalmorano,Bozzolo,Gussola,Scandolara Ravara,Torricella del Pizzo,Paderno Ponchielli,Voltido,Solarolo Rainerio,Pizzighettone",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Puter",
@@ -6779,7 +6779,7 @@ export const europeNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "St. Moritz,Silvaplana,Sils,Pontresina,Celerina,Zuoz,La Punt,Madulain,Bever,Samedan,Ftan,Champfèr,Guarda,S-chanf,Cinuos-chel,Vulpera",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Latin",
@@ -6839,7 +6839,7 @@ export const europeNameBases: NameBase[] = [
     d: "nic-GH",
     m: 0,
     b: "Okapa,Kainantu,Lufa,Henganofi,Goroka",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Mozarabic",
@@ -6849,6 +6849,6 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0.1,
     b: "Toledo,Cordoba,Seville,Granada,Zaragoza,Valencia,Murcia,Malaga,Lisbon,Silves,Faro,Merida,Badajoz,Santarem,Coimbra,Evora,Beja,Almeria,Denia,Tortosa,Lleida,Huesca,Calatayud,Teruel,Cuenca,Ubeda,Baeza,Jaen,Carmona,Ecija,Ronda,Antequera,Archidona,Guadalajara,Talavera,Orihuela,Alicante,Elche,Jativa,Alcira,Amposta,Almunia,Alarcos",
-    status: "COMPLETE"
+    status: "WAITING"
   }
 ];

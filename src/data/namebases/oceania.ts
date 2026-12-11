@@ -9,7 +9,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Wewak,Vanimo,Aitape,Lormedu,Kini,Nuku,Drewin,Mapun,Kwesten,Maimbo",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Bimin",
@@ -19,7 +19,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Tabubil,Kiunga,Telefomin,Ok Tedi,Mankayan,Tifal,Ningeru,Yamam",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Gadsup",
@@ -49,7 +49,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Moimo,Oiyana,Yauna,Jakila,Bakumo,Barapa,Karufi,Konaka,Prambi,Ta-Aku,Yababi,Yanabo,Sasaura,Famo,Kumanofi,Amena,Homena,Kasafempa,Barinenka,Bikumpa,Hayafaga,Homuri,Tuta,Unantu,Abifa-Moimo,Kainantu,Goroka,Lufa,Okapa,Henganofi,Asaro,Unjai,Kimi,Bamawaga",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kasua",
@@ -59,7 +59,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Fokomaiyu,Talesou,Musula,Iwatupu,Welio,Ikisalopo,Fogomaiyu,Sulamesi,Igiselebo,Iwatubu,Libano,Wabimisen,Wali",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kerewo",
@@ -79,7 +79,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Ambunti,Pagwi,Maprik,Chambri,Timbun,Wogum,Blackwater",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Iatm",
@@ -109,7 +109,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Kerema,Sawuve,Wiyagwa,Wunavai,Miyatnu,Ankai",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Aimele",
@@ -139,7 +139,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Nali village,Sopat,Penabu,Kapou,Karon,Karin,Laban,Laues,Malei,Nohang,Sira,Sohonilu,Yiriu,Ndanou,Bunai,Lengau,Kapo",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Bukawa",
@@ -149,7 +149,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Lae,Finschhafen,Morobe,Malahang,Butibam,Yalu,Busology",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Gobasi",
@@ -169,7 +169,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Kundiawa,Kerowagi,Gembogl,Karimui,Nomane,Chuave,Sinasina,Waiye,Dirima,Jiwaka",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kavalan",
@@ -179,7 +179,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Hualien,Taitung,Yilan,Jiaoxi,Shuangxi,Shuilin,Zhuangwei",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Daga",
@@ -209,7 +209,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Wabag,Porgera,Mendi,Laiagam,Pyka,Lyak,Wapi",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Ewage",
@@ -249,7 +249,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Daga,Gurubumena,Ibumena,Awamena,Foimena,Ifigi,Kafa,Kutubu,Mubi,Hengisu,Borutange,Herebu,Fimaga,Damaiu,Page,Kenahobu,Pingahugu,Erogahugu,Kuhu,Harebuio",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Fore",
@@ -259,7 +259,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Okapa,Goroka,Kainantu,Lufa,Henganofi,Daulo,Asaro,Unggai-Bena,Obura-Wonenara,Kimi,Bamawaga,Polioki,Purosa,E'sira,Kanaviara,Ontenu,Akuna,Gimi,Tupa,Karo,Wanevinti,Yagu,Kamano",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Fuyug",
@@ -299,7 +299,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Daulo,Asaro,Watabung,Goroka,Gahuku,Mimanalo,Henganofi,Kafentina,Dunantina,Fayantina,Kainantu,Agarabi,Gadsup,Tairora,Lufa,Yagaria",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Hamtai",
@@ -309,7 +309,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Wantoat,Winima,Pema,MUSA,Kandom,Wasu,Kabwum",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Menya",
@@ -319,7 +319,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Menyamya,Aseki,Ambi,Kome,Morobe",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Abun",
@@ -329,7 +329,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Sausapor,Ayamaru,Moraid,Werur Besar,Jokte,Emaos,Uigwem,Bondek,Karon Pantai,Senopi,Jembun,Mega",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Aneme Wake",
@@ -349,7 +349,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Barakoma,Biloa,Horaniu,Doveli,Iringila,Pusiju,Varese,Maravari,Munda,Vella Lavella,Barakoma Airfield,Nonda,Tambisala,Uzamba",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kamang",
@@ -359,7 +359,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Woisika,Lembur Timur,Apui,Sidabui,Silaipui,Langkuru,Pido,Taramana,Kamot,Sibo,Tiayai,Watang,Kamana,Kamang,Waisika,Lembur",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Ikobi",
@@ -379,7 +379,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Sorong,Aimas,Makbon,Sayosa,Inanwatan,Teminabuan,Ayamaru,Kokas,Klamono,Salawati,Batanta,Waigeo",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Philippine",
@@ -419,7 +419,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Uaripi,Mei'i,Lapari,Mirakere,Didimaua,Uriri,Silo,Uamai No. 1,Uamai No. 2,Karama,Pukari,Koaru,Meporo,Mamavu",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kiwai",
@@ -469,7 +469,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Panaras,Kama,Bol,Fanafiliuo,Liedan,Kabi,Naiama,Naliut,Nakalakalap,Patlangat,Bimun,Neiruaran",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kovojab",
@@ -499,7 +499,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Lakateng,Lantoka,Larna,Likara,Lipa,Makamang,Maukuru,PadangPanjang,Pisomu,Pumang,Salawaika,Takala,Watatuku,Watena,Welolo,Welona,Damalupa,Kaipera,Katpisi,Kungwera,Kolana,Kulamang,Kunatena,Alor Besar,Takpala,Alor,Pantar,Ternate,Adonara,Lembata,Lamaholot,Kabola,Klavang,Kalong,Wailolong,Lewoleba,Atadei,Kalabahi,Moru,Alor Timur,Alor Barat,Alor Selatan,Pantar Barat,Pantar Timur,Ternate Barat",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kyaka",
@@ -509,7 +509,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Yakasimanda,Kumbareta,Paisa,Baiyer",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Awin",
@@ -519,7 +519,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Kiunga,Ningerum,Awol,Ninggirurn,Olsobip,Tabubil,Daru,Morehead,Balimo,Nomad,Rumginae,Atkamba,Gasuke,Wadimrae,Mepu",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Māori",
@@ -579,7 +579,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Taiohae,Nuku Hiva,Ua Pou,Ua Huka,Fatu Hiva,Tahuata,Hiva Oa,Atuona,Puamau,Hanavave,Hatiheu",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Chuukese",
@@ -629,7 +629,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Goroka,Asaro,Unggai-Bena,Kainantu,Lufa,Henganofi,Okapa",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Boazi",
@@ -638,7 +638,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Port Moresby,Lae,Madang",
+    b: "Lake Murray,Fly River",
     status: "WAITING"
   },
   {
@@ -649,7 +649,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Kundiawa,Kerowagi,Gembogl,Sinaka,Bena Bena,Gahuku,Lufa,Goroka,Kainantu,Okapa,Henganofi",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Ipili",
@@ -659,7 +659,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Porgera,Paiam,Paula,Pungar,Piawi,Yarik,Yuyan,Tipinini,Mapaka,Kupari,Yenkisa,Tagini,Pokoli,Wapangi,Pyenae",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Jimi",
@@ -669,7 +669,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Jiwaka,Banz,Minj,Kup,Waghi,Kerowagi,Hagen,Tambul,Bumbita",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Hiri Motu (Port Moresby Villages)",
@@ -709,7 +709,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0.1,
     b: "Majuro,Ebeye,Jaluit,Kwajalein,Ailinglaplap,Arno,Mejit,Mili,Wotje,Rongelap",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Palauan",
@@ -749,7 +749,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Wabag,Laiagam,Porgera,Enga,Wapi,Pyka,Lyak",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kewa",
@@ -759,7 +759,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Mendi,Wola,Kagua,Muli,Kewa",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Huli",
@@ -769,7 +769,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Tari,Koroba,Kopiago,Hulia,Komo,Wage,Beneria,Hayapuga,Tagali,Tebi,Magarima",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Asaro",
@@ -779,7 +779,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Asaro,Watabung,Goroka,Gahuku,Mimanalo,Henganofi,Kafentina,Dunantina,Fayantina,Kainantu,Kamano,Agarabi,Gadsup,Lufa,Yagaria",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kaluli",
@@ -789,7 +789,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Mendi,Ialibu,Pangia,Kewabi,Wiru,Imbonggu,Kagua,Erave,Kuare,Aiya,Karints",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Mekeo",
@@ -799,7 +799,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Mekeo,Rigo,Kalo,Aipina,Inau,Bisiatabu",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Koita",
@@ -819,7 +819,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Alice Springs,Santa Teresa,Amoonguna,Hermannsburg,Alcoota,Harts Range,Bonya,Wallace Rockhole",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Yolŋu",
@@ -849,7 +849,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Collingwood Bay,Wanigela,Gadoi,Maisin,Oro",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Motu",
@@ -989,7 +989,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Mount Hagen,Wahgi Valley,Ogelbeng,Kuk,Tambul",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Ke’yagana",
@@ -999,7 +999,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Kainantu,Lufa,Goroka,Daulo,Henganofi,Okapa,Unggai,Bena,Watabung,Asaro,Lamari,Benna",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kilivila",
@@ -1119,7 +1119,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Oksapmin,Telefomin,Sandaun,Ok Sibil,Yapsie",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Orokaiva",
@@ -1148,7 +1148,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 23,
     d: "",
     m: 0,
-    b: "Merauke,Tanah Miring,Okaba,Sota,Kimaam,Waan,Boven Digoel,Mindiptana,Waropko,Ninati,Kombay,Yahiai,Ambai,Kaure,Kais,Puragi,Konda,Teminabuan,Ayamaru",
+    b: "Olsobip,Nomad,Koroba,Kopiago,Strickland",
     status: "WAITING"
   },
   {
@@ -1168,7 +1168,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 14,
     d: "",
     m: 0,
-    b: "Merauke,Tanah Miring,Okaba,Sota,Kimaam,Waan,Boven Digoel,Mindiptana,Waropko,Ninati,Kombay,Yahiai,Ambai,Kaure,Kais,Puragi,Konda,Teminabuan,Ayamaru",
+    b: "Paniogi,Piwi,Tamoi,Taupa,Tiwi,Uyeki,Watama,Wauwoga,Wiakopa,Womei,Yagepa,Yamapa",
     status: "WAITING"
   },
   {
@@ -1179,7 +1179,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Banievera,Sua Begen,Dirima 2,Dayani,Goroba,Ainabane,Perwi,Yopakeni,Yopaeri,Mogiagi,Morinil/Kori,Yopakul,Waido,Tapiekul,Kobiebalmil,Tapai,Yuribol,Mirima,Bori,Mulugra,Mankon,Kama,Gaima,Salt,Chimbu,Laiagam,Wabag,Enga,Porgera,Kandep,Wapenamanda",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Samberigi",
@@ -1359,7 +1359,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Okapa,Lufa,Goroka,Kainantu,Asaro",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Vaeakau-Taumako",
@@ -1399,7 +1399,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Pedeya,Pikiwa,Pisi,Saiwase,Sanabase,Semabo,Sialowa,Suame,Tai,Ugu,Uladu,Urio,Waligi,Wasapeya,Waya,Yau,Adiba",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Were",
@@ -1439,7 +1439,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Higivavi,Oliguti,Kami,Forapi No. 1,Litipinaga,Gotomi,Lufugu,Kiseveroka,Kogoraipa,Daginava,Nupuru,Goroka",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Yogo (Tamagario)",
@@ -1488,7 +1488,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "San Cristobal,Tuxtla Gutierrez,Comitan",
+    b: "Motozintla,Tuzantan,Toliman,Campana,Comitan",
     status: "WAITING"
   },
   {
@@ -1498,7 +1498,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Jakarta,Bogor,Depok",
+    b: "Semarang",
     status: "WAITING"
   },
   {
@@ -1508,7 +1508,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Jakarta,Bogor,Depok",
+    b: "Jakarta,Bandung,Semarang,Surabaya",
     status: "WAITING"
   },
   {
@@ -1529,7 +1529,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Goroka,Gahuku,Gamiga Village,Kefamo,Masi Village,Asaro,Bena,Uheto,Seigu,Gamusi,Famu",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Ari",
@@ -1549,7 +1549,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Merauke,Agats,Timika,Nabire,Enarotali,Mulia,Ilaga,Sinak,Yos Sudarso,Kolopom,Combu,Boven Digoel,Mappi,Waropko,Ninati,Kombay,Yahiai",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Australian Kriol",
@@ -1589,7 +1589,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Poindimié,Koné,Touho,Wagap,New Caledonia",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Javanese macro entry",
@@ -1599,7 +1599,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Jakarta,Surabaya,Bandung,Semarang,Yogyakarta,Solo,Malang,Pekalongan,Tegal,Cirebon,Tasikmalaya,Purwokerto,Kudus,Madiun,Kediri,Blitar,Jember,Banyuwangi,Situbondo,Probolinggo",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kaera",
@@ -1648,7 +1648,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Fakfak,Kaimana,Sorong",
+    b: "Kaimana,Namatota,Bicari,Kayu Merah,Sowa,Trikora,Keroi,Adijaya",
     status: "WAITING"
   },
   {
@@ -1669,7 +1669,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Oren,Manigara,Gairen,Gwareta,Pumani",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Mandobo",
@@ -1689,7 +1689,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Kimaam,Kalilam,Batu Merah,Fatagh,Muruba,Wetaghu,Pembru,Subendar",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Western Dani",
@@ -1699,7 +1699,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Wamena,Hubikiak,Kimbim,Temia,Wonenggulik,Pyramid,Muliama,Warne,Jiwika,Usilimo,Tulem,Wadangku,Pisugi,Bolakme,Wolo,Yalengga,Tagime,Molagalome,Tagineri,Bugi",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Gaagudju",
@@ -1749,7 +1749,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Darwin,Belyuen,Southport",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Murrinh Patha",
@@ -1759,7 +1759,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Wadeye,Palumpa,Darwin",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Ngaanyatjarra",
@@ -1769,7 +1769,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Warburton,Mantamaru,Irrunytju",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Ngarrindjeri",
@@ -1809,7 +1809,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Daly River,Anson Bay,Belyuen,Darwin",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Wajarri",
@@ -1829,7 +1829,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Ali Curung,Elliott",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Yankunytjatjara",
@@ -1849,7 +1849,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Hobart,Launceston,Devonport,Burnie,Ulverstone,Somerset,Wynyard,Smithton,George Town,Scottsdale,Perth,Longford,Deloraine,Sheffield,Latrobe,Queenstown,Strahan,Swansea,Bicheno,St Helens",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "panyjima",
@@ -1869,7 +1869,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Wahgi,Ogelbeng,Mbukl,Nggolke,Mope",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "pa",
@@ -1878,7 +1878,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Mount Hagen,Western Highlands",
+    b: "Elevala,Strickland,Lake Murray",
     status: "WAITING"
   },
   {
@@ -1889,7 +1889,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Otakwa,Fanamo,Omawita,Fakafuku,Pece,Owapu,Sumapero,Ohotya,Inafita,Omauga,Agimuga,Kiliarma,Aramsolki,Masasimamo,Timika,Mimika,Kamoro,Asmat,Okaba,Merauke",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Ninggerum",
@@ -1939,7 +1939,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Wurrumiyanga,Milikapiti,Pirlangimpi,Wurankuwu,Paru,Pickataramoor,Taracumbi,Yimpinari,Takampirmili,Pitjimirra,Four Mile",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Ekagi",
@@ -1979,7 +1979,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Kieta,Buka,Pirung,Kongara,Orami,Pakia-Sideronsi",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Mande Samo",
@@ -2019,7 +2019,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Goroka,Kainantu,Henganofi,Okapa,Lufa,Obura,Wonenara",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Maori",
@@ -2039,7 +2039,7 @@ export const oceaniaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Watabung,Anengu,Kombiangu,Amaiufa,Namta,Pikosa,Aneguyufa,Kwonggi No. 1,Kwonggi No. 2,Wesan",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kombai–Wanggom",
@@ -2048,7 +2048,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Merauke,Tanah Miring,Okaba,Sota,Kimaam,Waan,Boven Digoel,Mindiptana,Waropko,Ninati,Kombay,Yahiai",
+    b: "Bomakia,Kouh,Wanggemalo,Basman,Yafufla,Tarua,Wakuma,Merokima,Kawagit,Firiwage,Yaniruma",
     status: "WAITING"
   },
   {
