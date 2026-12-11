@@ -19,7 +19,7 @@ export const southAmericaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Boa Vista,Manaus,Amazonas,Roraima,Parima,Auaris,Maturacá,Demini,Xamaté,Kasiwa,Wapixana,Macuxi,Ingaricó,Taurepang,Pemon,Makiritare,Ye'kuana,Sanumá,Yanomamö,Namam,Yanomam,Shirianan,Waiká,Yanomami,Sanöma",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Cavineña",
@@ -59,7 +59,7 @@ export const southAmericaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Boa Vista,Manaus,Amazonas,Roraima,Parima,Auaris,Maturacá,Demini,Xamaté,Kasiwa,Wapixana,Macuxi,Ingaricó,Taurepang,Pemon,Makiritare,Ye'kuana,Sanumá,Yanomamö,Namam,Yanomam,Shirianan,Waiká,Yanomami,Sanöma",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Terêna",
@@ -1208,8 +1208,8 @@ export const southAmericaNameBases: NameBase[] = [
     max: 18,
     d: "lnrt",
     m: 0,
-    b: "Paramaribo",
-    status: "WAITING"
+    b: "Bitagron,Heidoti,Kaaimanston,Pakka-Pakka,Makajapingo,Paramaribo",
+    status: "COMPLETE"
   },
   {
     name: "Matawai",

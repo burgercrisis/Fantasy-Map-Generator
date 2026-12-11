@@ -1518,8 +1518,8 @@ export const northAmericaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Moncton,Dieppe,Shediac",
-    status: "WAITING"
+    b: "Moncton,Dieppe,Shediac,Memramcook,Bouctouche,Cocagne,Richibucto,Cap-Pelé,Saint-Louis",
+    status: "COMPLETE"
   },
   {
     name: "Kaqchikel",
@@ -1598,8 +1598,8 @@ export const northAmericaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Sherbrooke,Montreal,Quebec City",
-    status: "WAITING"
+    b: "Odanak,Wôlinak,Nicolet,Bécancour,Manseau,Lemieux,Parisville,Fortierville,Sorel-Tracy,Swanton,Newbury,Sherbrooke,Quebec City",
+    status: "COMPLETE"
   },
   {
     name: "Belizean Creole",

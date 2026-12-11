@@ -1109,7 +1109,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Catania,Siracusa,Ragusa,Noto,Lentini,Pachino,Augusta,Solarino,Floridia,Carlentini,Militello in Val di Catania,Palazzolo Acreide,Modica,Scicli,Comiso,Ispica,Vittoria,Acate,Gela,Butera,Mazzarino,Riesi,Barrafranca,Pietraperzia,Mussomeli,Sommatino,Caltagirone,Mazzarrone,Mineo,Adrano,Biancavilla,Paternò,Bronte,Sant'Alfio,Mascalucia,Misterbianco,San Giovanni la Punta,Aci Castello,Aci Catena,Aci Sant'Antonio,Tremestieri Etneo,Gravina di Catania,San Gregorio di Catania,Sant'Agata li Battiati",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Eastern Romanian",
@@ -1849,7 +1849,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Tallinn,Pärnu,Kohtla-Järve,Maardu,Sillamäe,Põlva,Jõgeva,Võru,Antsla,Narva-Jõesuu,Jõhvi,Elva,Pärnu-Jaagupi,Kunda,Viimsi,Lüganuse,Mustvee",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Western Estonian",
@@ -2229,7 +2229,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Catania,Siracusa,Ragusa,Noto,Lentini,Pachino,Augusta,Solarino,Floridia,Carlentini,Militello in Val di Catania,Palazzolo Acreide,Modica,Scicli,Comiso,Ispica,Vittoria,Acate,Gela,Butera,Mazzarino,Riesi,Barrafranca,Pietraperzia,Mussomeli,Sommatino,Caltagirone,Mazzarrone,Mineo,Adrano,Biancavilla,Paternò,Bronte,Sant'Alfio,Mascalucia,Misterbianco,San Giovanni la Punta,Aci Castello,Aci Catena,Aci Sant'Antonio,Tremestieri Etneo,Gravina di Catania,San Gregorio di Catania,Sant'Agata li Battiati",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Southern Aragonese",
@@ -2919,7 +2919,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Budapest,Debrecen,Szeged,Miskolc,Pécs,Győr,Nyíregyháza,Kecskemét,Székesfehérvár,Szombathely,Eger,Sopron,Veszprém,Zalaegerszeg,Salgótarján,Kaposvár,Békéscsaba,Dunaújváros,Hódmezővásárhely,Szekszárd,Kiskunfélegyháza,Cegléd,Jászberény,Paks,Baja,Szolnok,Tatabánya,Nagykanizsa,Dunakeszi,Vác,Gödöllő,Szentendre,Esztergom,Komárom,Gyula,Orosháza,Kazincbarcika,Várpalota,Pápa,Kiskunhalas,Mezőkövesd,Szarvas,Békés,Kisvárda,Sárvár,Mosonmagyaróvár,Csorna,Kapuvár,Tét,Pannonhalma,Zirc,Ajka,Balatonfüred,Siófok,Keszthely,Lenti,Letenye,Zalaszentgrót,Tapolca,Sümeg,Balatonalmádi,Fonyód,Marcali,Barcs,Sellye,Siklós,Mohács,Bóly,Pécsvárad,Villány,Komló,Szigetvár,Szentlőrinc,Sásd,Hegyhátmarcal,Mecseknádasd,Nagyatád,Lengyeltóti,Pogány,Bogád,Füzesabony,Hatvan,Gyöngyös,Pásztó,Bátonyterenye,Rétság",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Kárás",
@@ -2969,7 +2969,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Budapest,Debrecen,Szeged,Miskolc,Pécs,Győr,Nyíregyháza,Kecskemét,Székesfehérvár,Szombathely,Eger,Sopron,Veszprém,Zalaegerszeg,Salgótarján,Kaposvár,Békéscsaba,Dunaújváros,Hódmezővásárhely,Szekszárd,Kiskunfélegyháza,Cegléd,Jászberény,Paks,Baja,Szolnok,Tatabánya,Nagykanizsa,Dunakeszi,Vác,Gödöllő,Szentendre,Esztergom,Komárom,Gyula,Orosháza,Kazincbarcika,Várpalota,Pápa,Kiskunhalas,Mezőkövesd,Szarvas,Békés,Kisvárda,Sárvár,Mosonmagyaróvár,Csorna,Kapuvár,Tét,Pannonhalma,Zirc,Ajka,Balatonfüred,Siófok,Keszthely,Lenti,Letenye,Zalaszentgrót,Tapolca,Sümeg,Balatonalmádi,Fonyód,Marcali,Barcs,Sellye,Siklós,Mohács,Bóly,Pécsvárad,Villány,Komló,Szigetvár,Szentlőrinc,Sásd,Hegyhátmarcal,Mecseknádasd,Nagyatád,Lengyeltóti,Pogány,Bogád,Füzesabony,Hatvan,Gyöngyös,Pásztó,Bátonyterenye,Rétság",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Standard Finnish",
@@ -3279,7 +3279,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Helsinki,Turku,Tampere,Oulu,Jyväskylä,Kuopio,Lahti,Pori,Joensuu,Lappeenranta,Vaasa,Kokkola,Seinäjoki,Rovaniemi,Kemi,Tornio,Kajaani,Savonlinna,Mikkeli,Kotka,Hamina,Loviisa,Porvoo,Lohja,Hyvinkää,Nurmijärvi,Tuusula,Kerava,Kirkkonummi,Vihti,Raseborg,Salo",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Courland Livonian",
@@ -3349,7 +3349,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Tallinn,Pärnu,Kohtla-Järve,Maardu,Sillamäe,Põlva,Jõgeva,Võru,Antsla,Narva-Jõesuu,Jõhvi,Elva,Pärnu-Jaagupi,Kunda,Viimsi,Lüganuse,Mustvee",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Eastern Votic",
@@ -4079,7 +4079,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Helsinki,Turku,Tampere,Oulu,Jyväskylä,Kuopio,Lahti,Pori,Joensuu,Lappeenranta,Vaasa,Kokkola,Seinäjoki,Rovaniemi,Kemi,Tornio,Kajaani,Savonlinna,Mikkeli,Kotka,Hamina,Loviisa,Porvoo,Lohja,Hyvinkää,Nurmijärvi,Tuusula,Kerava,Kirkkonummi,Vihti,Raseborg,Salo",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Asturian",
@@ -5029,7 +5029,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Helsinki,Turku,Tampere,Oulu,Jyväskylä,Kuopio,Lahti,Pori,Joensuu,Vaasa,Rovaniemi,Kemi,Tornio,Kotka,Lappeenranta,Mikkeli,Savonlinna,Kouvola,Hämeenlinna,Porvoo,Lohja,Hyvinkää,Nurmijärvi,Tuusula,Kerava,Kirkkonummi,Vihti,Raseborg,Salo,Rauma,Kokkola,Pietarsaari,Kajaani,Kuhmo,Suomussalmi,Sotkamo,Kitee,Tohmajärvi,Ilomantsi,Lieksa,Espoo,Vantaa,Kauniainen,Seinäjoki,Hamina,Loviisa,Heinola,Sysmä,Imatra,Joutseno,Varkaus,Pieksämäki,Padasjoki,Mäntyharju,Hirvensalmi,Kangasniemi,Rantasalmi,Sulkava,Puumala,Enonkoski,Kerimäki,Ristiina,Suomenniemi,Lemi,Savitaipale,Parainen,Sipoo,Nokia,Ylöjärvi,Valkeakoski,Riihimäki,Jämsä,Keuruu,Virrat,Mänttä,Petäjävesi,Kuhmoinen,Luhanka,Jämsänkoski,Orimattila,Artjärvi,Asikkala,Hattula,Hauho,Janakkala,Lammi,Nastola,Tuulos,Vanaja,Vesilahti,Ypäjä,Hämeenkoski,Kylmäkoski,Luopioinen,Pälkäne,Urjala,Lempäälä,Orivesi,Toivakka,Kangasala",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Obdorsk",
@@ -5189,7 +5189,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Helsinki,Turku,Tampere,Oulu,Jyväskylä,Kuopio,Lahti,Pori,Joensuu,Vaasa,Rovaniemi,Kemi,Tornio,Kotka,Lappeenranta,Mikkeli,Savonlinna,Kouvola,Hämeenlinna,Porvoo,Lohja,Hyvinkää,Nurmijärvi,Tuusula,Kerava,Kirkkonummi,Vihti,Raseborg,Salo,Rauma,Kokkola,Pietarsaari,Kajaani,Kuhmo,Suomussalmi,Sotkamo,Kitee,Tohmajärvi,Ilomantsi,Lieksa,Espoo,Vantaa,Kauniainen,Seinäjoki,Hamina,Loviisa,Heinola,Sysmä,Imatra,Joutseno,Varkaus,Pieksämäki,Padasjoki,Mäntyharju,Hirvensalmi,Kangasniemi,Rantasalmi,Sulkava,Puumala,Enonkoski,Kerimäki,Ristiina,Suomenniemi,Lemi,Savitaipale,Parainen,Sipoo,Nokia,Ylöjärvi,Valkeakoski,Riihimäki,Jämsä,Keuruu,Virrat,Mänttä,Petäjävesi,Kuhmoinen,Luhanka,Jämsänkoski,Orimattila,Artjärvi,Asikkala,Hattula,Hauho,Janakkala,Lammi,Nastola,Tuulos,Vanaja,Vesilahti,Ypäjä,Hämeenkoski,Kylmäkoski,Luopioinen,Pälkäne,Urjala,Lempäälä,Orivesi,Toivakka,Kangasala",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Svaipa",
@@ -5529,7 +5529,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Petropavlovsk-Kamchatsky,Yelizovo,Vilyuchinsk,Esso,Milkovo,Klyuchi,UstBolsheretsk,Bolsheretsk,Nikolskoye,Sobolev,Tigil,Palana,Kovran,UstKhayryuzovo,Khayryuzovo,Sopochnoye,Moroshechnoye,Utkholok,Sedanka,Anavgay,Atlasovo,Paratunka,Termalny,Zaporozhye,Mutnovsky,YuzhnoKamchatsky,Apacha,Kamenskoye",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Western Itelmen",
@@ -5539,7 +5539,7 @@ export const europeNameBases: NameBase[] = [
     d: "lnrt",
     m: 0,
     b: "Petropavlovsk-Kamchatsky,Yelizovo,Vilyuchinsk,Esso,Milkovo,Klyuchi,UstBolsheretsk,Bolsheretsk,Nikolskoye,Sobolev,Tigil,Palana,Kovran,UstKhayryuzovo,Khayryuzovo,Sopochnoye,Moroshechnoye,Utkholok,Sedanka,Anavgay,Atlasovo,Paratunka,Termalny,Zaporozhye,Mutnovsky,YuzhnoKamchatsky,Apacha,Kamenskoye",
-    status: "COMPLETE"
+    status: "WAITING"
   },
   {
     name: "Central Ludic",
@@ -6388,8 +6388,8 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "London,Paris,Rouen",
-    status: "WAITING"
+    b: "London,Rouen,Caen,Bayeux,Cherbourg,Dieppe,Honfleur,Barfleur,Harfleur,Cabourg,Deauville,Le Havre",
+    status: "COMPLETE"
   },
   {
     name: "Brianzöö",
