@@ -178,7 +178,7 @@ export const asiaNameBases: NameBase[] = [
     max: 18,
     d: "",
     m: 0,
-    b: "Kampung Sungai Bumbun,Kampung Sungai Rambai,Kampung Kepau Laut,Kampung Sungai Kurau,Kampung Sungai Judah,Kampung Orang Asli Bukit Bangkong,Kampung Orang Asli Sungei Kurau,Kampung Orang Asli Sungei Judah,Kampung Orang Asli Sungei Bumbun,Kampung Orang Asli Sungei Jugra,Pulau Carey,Carey Island,Selangor,Sungai Pelek,Tanjung Sepat",
+    b: "Sungai Bumbun,Sungai Rambai,Kepau Laut,Sungai Kurau,Sungai Judah,Bukit Bangkong,Sungei Jugra,Carey,Selangor,Sungai Pelek,Tanjung Sepat,Klang,Langat,Banting",
     status: "WAITING"
   },
   {
@@ -958,7 +958,7 @@ export const asiaNameBases: NameBase[] = [
     max: 7,
     d: "",
     m: 0,
-    b: "Ta Put Kok Hai,Ban Kathu Neua,Ban Takiaw,Kamkok,Lak Sipet,Houayhe,Salavan,Sekong,Thateng,Lamam,Karum,Dakchung,Saravan,Ta Oy,La Nhakhoon,Ban Saenvang,Tad Lo,Paksong,Houei Kong,Kong Mi,Huei Daeng,Ban Kathu,Ta Put",
+    b: "Houayhe,Salavan,Sekong,Thateng,Lamam,Karum,Ta Oy,Paksong,Tad Lo,Palai,Attapeu,Kaleum",
     status: "WAITING"
   },
   {
@@ -2928,8 +2928,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Anapantham,Vazhachal,Pokalapara,Peringalkuthu,Vachumaram,Mukkumpuzha,Sholayar,Anakayam,Perumbara,Kuriarkutty,Parambikulam,Parambikulam Earth Dam,Thekkady 30-acre,Cherunelly,Kalluchadi,Erumapara,Udubanpara,Kallarkudi,Villoni Nedungkundru,Eathakuzhi,Kavarakal",
-    status: "WAITING"
+    b: "Anapantham,Vazhachal,Pokalapara,Vachumaram,Mukkumpuzha,Sholayar,Anakayam,Kuriarkutty,Cherunelly,Kalluchadi,Erumapara,Udubanpara,Kallarkudi,Eathakuzhi,Kavarakal,Valparai,Villoni,Earthdam,Pooyamkutty,Deriye,Potoli,Nagoda,Bapeli,Chalakudy,Athirapilly",
+    status: "COMPLETE"
   },
   {
     name: "Kaikadi",
@@ -2998,7 +2998,7 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Kongdang Village,Pukawang Village,Bapo Village,Maku Village,Dizhengdang Village,Longyuan Village,Qinlandang,Bingzhongluo Village,Jiasheng Village,Qiunatong Village,Shuangla Village,A Bing Village,Qiubaka Village",
+    b: "Kongdang,Pukawang,Bapo,Maku,Dizhengdang,Longyuan,Qinlandang,Jiasheng,Qiunatong,Shuangla,Qiubaka,Xianjiudang,Xiongdang,Chawalong,Cikai,Dulong,Gaoligong,Biluo",
     status: "WAITING"
   },
   {
@@ -3008,8 +3008,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Kalta Bazar,Roy Saheb Bazar,Narinda,Suritola,Moushandhi,Moushundi,Sutrapur,Bangsal,Gandaria,Hazaribagh,Chawkbazar,Chowkbazar,Lalbagh,Begumbazar,Dolaikhal,Nazira Bazar,Siddique Bazar,Kotwali,Malitola,Joarpull,Rahmatgonj,Green Garden,Dhaka,Narayanganj,Gazipur,Narsingdi,Manikganj,Munshiganj,Tangail,Kishoreganj,Mymensingh,Jamalpur,Sherpur,Netrokona,Sunamganj,Sylhet,Habiganj,Moulvibazar,Brahmanbaria,Comilla,Chandpur,Lakshmipur",
-    status: "WAITING"
+    b: "Narinda,Sutrapur,Bangsal,Gandaria,Hazaribagh,Lalbagh,Dolaikhal,Kotwali,Dhaka,Chawkbazar,Begumbazar,Wari,Posta,Luxmibazar,Banglabazar,Jaluanagar,Banianagar,Goalanagar,Tantibazar,Sutarnagar,Kamarnagar,Patuatuli,Armanitolla,Sadarghat,Babubazaar,Kumartuli,Kaettuli,Chankharpul,Rasabazar",
+    status: "COMPLETE"
   },
   {
     name: "Dhivehi",
@@ -3538,7 +3538,7 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Nanxun Village,Hongqi Village,Xiangmin Village,Weng Village,Yuanmen Village,Hongmao Village",
+    b: "Nanxun,Hongqi,Xiangmin,Weng,Yuanmen,Hongmao,Yinggeling",
     status: "WAITING"
   },
   {
@@ -5638,8 +5638,8 @@ export const asiaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Jaipur,Jodhpur,Udaipur,Bikaner,Ajmer,Bhilwara,Alwar,Sikar,Sri Ganganagar,Kota,Bundi,Chittorgarh,Pali,Nagaur,Tonk,Hanumangarh,Beawar,Jhunjhunu,Makrana,Kishangarh,Didwana,Ladnun,Jhalawar,Baran,Dholpur,Karauli,Sawai Madhopur,Dausa,Bhiwadi,Churu,Nokha,Suratgarh,Raisinghnagar,Pilibanga,Pokaran,Phalodi,Osian,Barmer,Jaisalmer,Balotra,Siwana,Dungarpur,Banswara,Pratapgarh,Mount Abu,Sirohi,Pindwara,Abu Road,Sojat,Jaitaran,Bilara,Bhopalgarh,Asind,Deoli,Todaraisingh,Uniara,Nainwa,Hindoli,Keshoraipatan,Sangod,Kaithoon,Mangrol,Anta,Chhabra,Atru,Kishanganj,Shahpura,Gulabpura,Jahazpur,Mandalgarh,Bhainsrorgarh,Raipur,Kotri,Malpura,Niwai,Jhalarapatan,Bhawanimandi,Aklera,Manohar Thana,Pirawa,Alirajpur,Bharatpur,Bayana,Rupbas,Kaman,Nadbai,Kumher,Bari,Rajakhera,Hindaun,Sapotra,Deeg,Bhusawar,Weir,Bansur,Thanagazi,Rajgarh,Behror,Khairthal,Tijara,Neemrana,Gangapur City,Sujangarh,Jalore,Rajsamand",
-    status: "WAITING"
+    b: "Jaipur,Jodhpur,Udaipur,Bikaner,Ajmer,Bhilwara,Alwar,Sikar,Kota,Bundi,Chittorgarh,Pali,Nagaur,Tonk,Hanumangarh,Beawar,Jhunjhunu,Makrana,Kishangarh,Didwana,Ladnun,Jhalawar,Baran,Dholpur,Karauli,Dausa,Bhiwadi,Churu,Nokha,Suratgarh,Pilibanga,Pokaran,Phalodi,Barmer,Jaisalmer,Balotra,Siwana,Dungarpur,Banswara,Pratapgarh,Sirohi,Pindwara,Abu Road,Sojat,Jaitaran,Bilara,Bhopalgarh,Asind,Deoli,Todaraisingh,Uniara,Nainwa,Sangod,Kaithoon,Mangrol,Anta,Chhabra,Atru,Kishanganj,Shahpura,Gulabpura,Jahazpur,Mandalgarh,Raipur,Malpura,Niwai,Jhalrapatan,Bhawanimandi,Aklera,Pirawa,Bharatpur,Bayana,Roopbas,Kaman,Nadbai,Kumher,Bari,Rajakhera,Hindaun,Sapotra,Deeg,Bhusawar,Weir,Bansur,Thanagazi,Rajgarh,Behror,Khairthal,Tijara,Neemrana,Gangapur,Sujangarh,Jalore,Rajsamand",
+    status: "COMPLETE"
   },
   {
     name: "Bundeli",
@@ -5878,8 +5878,8 @@ export const asiaNameBases: NameBase[] = [
     max: 16,
     d: "",
     m: 0,
-    b: "Kingston,Port of Spain,Georgetown,Bridgetown,Nassau,Castries,St Georges,St Johns,Basse-Terre,Fort-de-France,Oranjestad,The Valley,Gustavia,Charlotte Amalie,Grand Turk,Plymouth,Brades,Philipsburg,Cockburn Town,Road Town",
-    status: "WAITING"
+    b: "Kingston,Georgetown,Bridgetown,Nassau,Castries,St Georges,St Johns,Charlotte Amalie,Grand Turk,Plymouth,Brades,Philipsburg,Cockburn,Roseau,Kingstown,Basseterre,Hamilton,Belmopan,Belize,Paramaribo,Cayman,Limon,Panama,San Andrés,Trinidad,Tobago",
+    status: "COMPLETE"
   },
   {
     name: "Pacific English Creole",
@@ -9738,7 +9738,7 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Bida,Koudougou,Tema,Kara,Kaduna,Bafatá,Yola,Kindia,Tchibanga,Aba,Parakou,Brikama,Gao,Gashua,Louga,Ijebu Ode,Koulikoro,Ségou,Tahoua,Wa,Enugu,Luba,Banfora,Faranah,Bata,Warri,Nkongsamba,Bouaké,Accra,Bobo-Dioulasso,Timbuktu,Dakar,Ouagadougou,Cotonou,Ziguinchor,Sokodé,Lomé,Kaolack,Gusau,Monrovia,Nouakchott,Praia,Maiduguri,Bamako,Bauchi,Koidu,Yamoussoukro,Sikasso,Saint-Louis,Kano,Tambacounda",
+    b: "McPherson,Lapierre,Yukon,Rampart,Peel,Mackenzie,Athabasca,Selkirk,Herschel,Circle,Old Crow,Porcupine,Richardson,Arctic,Delta,Vuntut",
     status: "WAITING"
   },
   {

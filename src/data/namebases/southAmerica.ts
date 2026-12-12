@@ -308,8 +308,8 @@ export const southAmericaNameBases: NameBase[] = [
     max: 12,
     d: "lnrt",
     m: 0,
-    b: "VillaMontes,Yacuiba,Carapari,Boyuibe,SanFrancisco,ElPalmar,PalosBlancos,Camiri,Pocitos,Ballivián,GeneralMosconi,Embarcación,SalvadorMazza,Aguaray,Tartagal,YacuibaNueva,Pichanal,HipolitoYrigoyen,AguasBlancas,ElQuebrachal,LasLajitas,JoaquinVGonzalez,ApolinarioSarabia,GeneralGüemes,CampoDurán,SantaVictoriaEste,MisiónLaPaz,ElPotrillo,RamónLista,IngenieroJuárez,SantaMaría,Crevaux,PozoDelTigre,LasLomitas,LagunaYema",
-    status: "WAITING"
+    b: "VillaMontes,Yacuiba,Carapari,Boyuibe,Camiri,Pocitos,Ballivián,Embarcación,Aguaray,Tartagal,MisiónLaPaz,RamónLista,Crevaux,D'Orbigny,Mosconi,El Chorro,Lapacho,Cambai,Sachapera,La Mora,Misión Km 18,Mistoles,La Esperanza,Monte Sinaí,Lote 75,El Tráfico,Hickmann,San Ignacio",
+    status: "COMPLETE"
   },
   {
     name: "Wichí Lhamtés Vejoz",
@@ -778,8 +778,8 @@ export const southAmericaNameBases: NameBase[] = [
     max: 12,
     d: "lnrt",
     m: 0,
-    b: "Lethem,Georgetown,Bonfim,Boa Vista,Nhamundá-Mapuera,Trombetas/Mapuera,Wai-Wai,Jatapuzinho,Anauá,Mapuera,Nhamundá,Jatapu,Essequibo,Kuyuwini,Masakinyari,Erepoimo,Parabara,Catual,Soma,Samaúma,Rupununi,Serra de Acaraí,Wayamu,Xaary",
-    status: "WAITING"
+    b: "Jatapuzinho,Anauá,Mapuera,Nhamundá,Jatapu,Essequibo,Kuyuwini,Masakinyari,Erepoimo,Parabara,Catual,Soma,Samaúma,Rupununi,Kanashen,Akotopono,Sheparyimo,Cobra,Acarai,Kassikaityu,Kamoa,Sipu,Chodikar,Wassarai,Yahore,Komoa,Kaiawakua",
+    status: "COMPLETE"
   },
   {
     name: "Yukpa",
@@ -1408,8 +1408,8 @@ export const southAmericaNameBases: NameBase[] = [
     max: 13,
     d: "",
     m: 0.15,
-    b: "San Borja,Rurrenabaque,Yucumo,San Ignacio de Moxos,Santa Ana del Yacuma,San Ambrosio,San Salvador,Rosario del Tacuaral,Jorori,Naranjal,Remanso,Socorro,San Antonio,San José de Yaranda,Cosincho,Santa María,El Triunfo,Yaranda,Manguito,Tacuaral del Mato,Maniquisito Alto,Reyes,San Ramon,Puerto Siles,Exaltación,Pilón Lajas,Isiboro Sécure,Santa Ana de Alto Beni,San Miguel de Huachi,Covendo,Mosetén",
-    status: "WAITING"
+    b: "San Borja,Rurrenabaque,Yucumo,San Salvador,Jorori,Naranjal,Remanso,San Antonio,Cosincho,Santa María,El Triunfo,Los Manguitos,Reyes,Pilón Lajas,Corachunchu,Chaco Brasil,La Palca,Aguas Negras,Curiraba,Jamanchi,Nuevo Mundo,Maraca,Cuverene,Saisal,Rodeo",
+    status: "COMPLETE"
   },
   {
     name: "Tacana",

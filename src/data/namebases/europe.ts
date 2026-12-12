@@ -6408,8 +6408,8 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Canzo,Asso,Erba,Lecco,Como,Merate,Inverigo,Eupili,Longone al Segrino,Proserpio,Castelmarte,Carugo,Arosio,Brenna,Alserio,Monguzzo,Lurago d'Erba,Pontelambro,Caslino d'Asso,Barni",
-    status: "WAITING"
+    b: "Canzo,Asso,Erba,Lecco,Como,Merate,Inverigo,Eupili,Proserpio,Castelmarte,Carugo,Arosio,Brenna,Alserio,Monguzzo,Pontelambro,Barni,Monza,Seregno,Desio,Giussano,Limbiate,Lissone,Meda,Seveso",
+    status: "COMPLETE"
   },
   {
     name: "Castilian Spanish",

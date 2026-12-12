@@ -1518,7 +1518,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Fakfak,Kaimana,Sorong",
+    b: "Fakfak",
     status: "WAITING"
   },
   {
@@ -1658,7 +1658,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Oksibil",
+    b: "Iwur,Kurumkim,Dewok,Dipol,Arin",
     status: "WAITING"
   },
   {
