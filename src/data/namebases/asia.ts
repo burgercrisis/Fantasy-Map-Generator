@@ -268,7 +268,7 @@ export const asiaNameBases: NameBase[] = [
     max: 14,
     d: "",
     m: 0,
-    b: "Campbell Bay,Great Nicobar,Little Nicobar,Kondul,Pulo Milo",
+    b: "Campbell,Great Nicobar,Little Nicobar,Kondul,Pulo Milo,Menchal,Treis,Trak,Meroe,Kabra,Pigeon,Megapod,Indira,Galathea,Alexandra,Dagmar,Thullier,Sambelong,Lo'ong",
     status: "WAITING"
   },
   {
@@ -1778,7 +1778,7 @@ export const asiaNameBases: NameBase[] = [
     max: 14,
     d: "",
     m: 0,
-    b: "Kyzyl,Abakan,Krasnoyarsk,Ak-Dovurak,Chadan,Shagonar,Turan,Erzin,Tere-Khol,Toora-Khem,Bay-Aksy,Sut-Khol,Chaa-Khol,Samagaltai,Bii-Khem,Kyzyl-Mazhalyk",
+    b: "Kyzyl,Abakan,Krasnoyarsk,Ak-Dovurak,Chadan,Shagonar,Turan,Erzin,Tere-Khol,Toora-Khem,Sut-Khol,Chaa-Khol,Samagaltai,Bii-Khem,Kyzyl-Mazhalyk",
     status: "WAITING"
   },
   {
@@ -1888,7 +1888,7 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Mường Khương,Tung Chung Phố,Nậm Chảy",
+    b: "Nậm Chảy",
     status: "WAITING"
   },
   {
@@ -2248,8 +2248,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Ganhetan,Meipo,Dadun,Gaoli,Dahejia,Liuji,Nianduhu,Guomare,Gasare,Bao'an Xiazhuang,Bao'an Town",
-    status: "WAITING"
+    b: "Ganhetan,Meipo,Dadun,Gaoli,Dahejia,Liuji,Nianduhu,Guomari,Gasari,Bao'an,Weizui,Zhouliujia,Lingshang,Yingjiashan,Shangwujia,Machigou,Gaozhaojia,Xiaojia,Tuanjie,Shijiawo,Anminwan,Yangwo,Shijiashi,Xietao,Yinwo,Yuanjia,Fenggou,Linping,Chuimatan,Liugou,Xiaoguan",
+    status: "COMPLETE"
   },
   {
     name: "Bonan-Kangjia",
@@ -2528,8 +2528,8 @@ export const asiaNameBases: NameBase[] = [
     max: 14,
     d: "",
     m: 13,
-    b: "Zamboanga,Cavite,Manila,Zamboanga Sibugay,Basilan,Isabela City,Cotabato,Ternate,Bacoor,Kawit,Imus,General Trias",
-    status: "WAITING"
+    b: "Zamboanga,Cavite,Basilan,Isabela,Cotabato,Ternate,Tungawan,Lantawan,Sulu,Tawi-Tawi,Jolo,Lamitan,Dipolog,Dapitan,Pagadian,Ipil,Davao,Semporna,Ermita,Kabasalan,Talusan,Malangas,Titay,Naga,Maluso,Sumisip,Tipo-Tipo,Tuburan",
+    status: "COMPLETE"
   },
   {
     name: "Chechen",
@@ -3978,7 +3978,7 @@ export const asiaNameBases: NameBase[] = [
     max: 15,
     d: "",
     m: 0,
-    b: "Khonokh,Khvarshi,Kwantlada,Upper Inkhokwari,Lower Inkhokwari,Santlada,Khwayni,Oktyabrskoe,Pervomayskoe,Komsomolskoe,Kizilyurt,Mutsalaul,Aksaj,Khasavyurt",
+    b: "Khonokh,Kwantlada,Santlada,Khwarshi,Khwayni,Oktyabrskoe,Pervomayskoe,Komsomolskoe,Kizilyurt,Mutsalaul,Aksaj,Khasavyurt,Kizlyar,Agvali,Tsumada",
     status: "WAITING"
   },
   {
@@ -4108,7 +4108,7 @@ export const asiaNameBases: NameBase[] = [
     max: 17,
     d: "",
     m: 0,
-    b: "Sa Kaew,Maha Sarakham,Phimai,Prasat Phimai,Surin City,Surin,Sisaket,Buriram,Roi Et,Prachinburi,Chanthaburi,Ubon Ratchathani,Nakhon Ratchasima",
+    b: "Phimai,Surin,Sisaket,Buriram,Ubon Ratchathani,Nakhon Ratchasima,Amnat Charoen,Yasothon,Chaiyaphum,Phanom Rung,Muang Tam,Ta Muean,Phra Wihan",
     status: "WAITING"
   },
   {
@@ -4878,7 +4878,7 @@ export const asiaNameBases: NameBase[] = [
     max: 19,
     d: "",
     m: 0,
-    b: "Roing,Anini,Dibang Valley",
+    b: "Roing,Anini,Dibang",
     status: "WAITING"
   },
   {
@@ -6498,7 +6498,7 @@ export const asiaNameBases: NameBase[] = [
     max: 10,
     d: "Magar Kham is a Sino-Tibetan language spoken in Nepal by the Kham Magar people.",
     m: 0,
-    b: "Rukum,Rolpa,Salyan,Pyuthan,Dang,Surkhet,Dailekh,Jajarkot,Dolpa,Jumla,Mugu,Humla,Kalikot",
+    b: "Rukum,Rolpa,Salyan,Pyuthan,Surkhet,Dailekh,Jajarkot,Dolpa,Jumla,Humla,Kalikot",
     status: "WAITING"
   },
   {
@@ -6658,7 +6658,7 @@ export const asiaNameBases: NameBase[] = [
     max: 13,
     d: "lnrt",
     m: 0,
-    b: "Marayoor,Vattavada,Suryanelli,Bison Valley,Mankulam,Adimali,Kuttampuzha,Adichithotti,Devikulam,Kothamangalam,Idamalakkudy,Vellathooval,Pooyamkutty,Idamalayar,Kanthaloor,Munnar,Rajakkad",
+    b: "Marayoor,Vattavada,Suryanelli,Bison,Mankulam,Adimali,Kuttampuzha,Adichithotti,Devikulam,Kothamangalam,Idamalakkudy,Vellathooval,Pooyamkutty,Idamalayar,Kanthaloor,Munnar,Rajakkad",
     status: "WAITING"
   },
   {
@@ -6748,7 +6748,7 @@ export const asiaNameBases: NameBase[] = [
     max: 16,
     d: "lnrt",
     m: 0,
-    b: "Ho Chi Minh City,Saigon,Vung Tau,Can Tho,Rach Gia,My Tho,Ben Tre,Tay Ninh,Long Khanh,Dong Nai,Bien Hoa,Vinh,Lam Dong,Phan Rang,Ca Mau,Cao Lanh,Pleiku",
+    b: "Ho Chi Minh,Vung Tau,Can Tho,Rach Gia,My Tho,Ben Tre,Tay Ninh,Long Khanh,Dong Nai,Bien Hoa,Vinh,Lam Dong,Phan Rang,Ca Mau,Cao Lanh,Pleiku",
     status: "WAITING"
   },
   {
@@ -6778,8 +6778,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Qaraqosh,Telkepe,Batnaya,Baqopa,Tisqopa,Alqosh,Karimlesh,Baghdida,Mosul,Fereydunkenar,Nowshahr,Siahkal,Poldasht,Omidiyeh,Nujin,Siahcheshmeh,Hashtpar",
-    status: "WAITING"
+    b: "Qaraqosh,Telkepe,Batnaya,Baqopa,Tisqopa,Alqosh,Karimlesh,Bartella,Bashiqa,Bahzani,Baritle,Sharafiya,Araden,Betanure,Belejane,Tel Skuf,Mangesh,Zakho,Urmi,Kerend,Komane,Nerwa,Rustaqa,Salamas,Shaqlawa,Solduz,Zawitha",
+    status: "COMPLETE"
   },
   {
     name: "Awsānian",
@@ -7548,7 +7548,7 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Port Blair,Mayabunder,Diglipur",
+    b: "Blair,Mayabunder,Diglipur",
     status: "WAITING"
   },
   {
@@ -8088,7 +8088,7 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Pathanamthitta,Kollam,Thiruvananthapuram",
+    b: "Kollam",
     status: "WAITING"
   },
   {
@@ -8268,8 +8268,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Sakon Nakhon,Nakhon Phanom,Mukdahan",
-    status: "WAITING"
+    b: "Mukdahan,Kalasin,Chanuman,Nong Sung,Kuchinarai,Na Kae,Kham Cha Ee,Phasuk,Sang Koh,Lao Yai,Dong Nua,Manao,Kham Kung,Khok Kong,Kut Wa,Non Hom,Phu Phan,Yasothon,Si That,Wang Sam Mo,Loengnoktha,Moeiwadi,Nong Khai,Loei,Bueng Kan",
+    status: "COMPLETE"
   },
   {
     name: "Qifu",
@@ -8548,7 +8548,7 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Kampong Speu,Phnom Sruoch,Oral,Thpong",
+    b: "Oral,Trang,Putrea,Tanil,Chumtab,Kontuot,Phnom Aural,Pursat,Te Tek Pus",
     status: "WAITING"
   },
   {
@@ -8658,7 +8658,7 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Nakhon Phanom,Sakon Nakhon,Mukdahan",
+    b: "Mukdahan",
     status: "WAITING"
   },
   {
@@ -8828,7 +8828,7 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Kas,Kardial,Bishigram,Tangai Banda,Madyan,Chail",
+    b: "Kardial,Bishigram,Madyan,Chail",
     status: "WAITING"
   },
   {
@@ -8878,8 +8878,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Ho Chi Minh City,Can Tho,Vung Tau",
-    status: "WAITING"
+    b: "Ho Chi Minh,Can Tho,Vung Tau,Bien Hoa,Thu Dau Mot,Long Xuyen,My Tho,Rach Gia,Ca Mau,Soc Trang,Bac Lieu,Tra Vinh,Vinh Long,Ben Tre,Tay Ninh,Dong Xoai,Phan Thiet,Da Lat,Nha Trang,Tan An,Chau Doc,Ha Tien,Cao Lanh,Vi Thanh,Phu My",
+    status: "COMPLETE"
   },
   {
     name: "Vietnamese US",
@@ -8928,7 +8928,7 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Kalpetta,Sultan Bathery,Mananthavady",
+    b: "Kalpetta",
     status: "WAITING"
   },
   {

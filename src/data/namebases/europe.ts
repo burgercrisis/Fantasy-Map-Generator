@@ -358,7 +358,7 @@ export const europeNameBases: NameBase[] = [
     max: 20,
     d: "lnrt",
     m: 0,
-    b: "St Peter Port,St Sampson,Vale,Castel,St Martin,St Andrew,St Pierre du Bois,St Saviour,Torteval,Forest,St John,St Mary",
+    b: "St Peter,St Sampson,Vale,Castel,St Martin,St Andrew,St Pierre du Bois,St Saviour,Torteval,Forest,St John,St Mary",
     status: "WAITING"
   },
   {
@@ -2688,7 +2688,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Koporye,Ivangorod,Shlisselburg,Luga,Gatchina,Kingisepp,Tosno,Parakhino,Lyuban,Gostilitsy,Voznesenye,Sapernoye,Druzhnoye,Pikalyovo,Boksitogorsk",
+    b: "Koporye,Ivangorod,Luga,Gatchina,Kingisepp,Tosno,Parakhino,Lyuban,Gostilitsy,Voznesenye,Sapernoye,Druzhnoye,Pikalyovo",
     status: "WAITING"
   },
   {
@@ -5468,7 +5468,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Sept-Iles,Tadoussac,Red Bay,Mecatina",
+    b: "Sept-Iles,Tadoussac,Mecatina",
     status: "WAITING"
   },
   {
@@ -6218,7 +6218,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Minusinsk,Shushenskoye,Abakan,Krasnoyarsk,Tuba,Karatuzskoye",
+    b: "Minusinsk,Abakan,Krasnoyarsk,Tuba",
     status: "WAITING"
   },
   {
