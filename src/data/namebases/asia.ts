@@ -458,7 +458,7 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "nic-GH",
     m: 0,
-    b: "Yonaguni,Sonai,Kubura,Higawa,Irizaki,Tindabana,Agariyama,Utaki,San-ninu-dai,Nandahama,Kitabokujo,Kuburabari",
+    b: "Yonaguni,Sonai,Kubura,Higawa,Irizaki,Tindabana,Agariyama,Utaki,Nandahama,Kitabokujo,Kuburabari",
     status: "WAITING"
   },
   {
@@ -548,7 +548,7 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Tokunoshima,Amagi,Isen,Kametsu,Asama,Kinen,Kanami,Inokawa,Kobake,San,Mikyo,Totomi,Hetono,Kametoku,Inutabu",
+    b: "Tokunoshima,Amagi,Isen,Kametsu,Inokawa,Kanami,Hetono,Kametoku,Boma,Kaminomine,Kedoku,Shimokushi,Shirai,Shoda,Tete,Todoroki,Tokuwase,Itokina,Matsubara",
     status: "WAITING"
   },
   {
@@ -1168,7 +1168,7 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "Dungmali is a Kiranti language spoken in eastern Nepal with ~5,000 speakers.",
     m: 0,
-    b: "Bhojpur,Khotang,Udayapur,Sankhuwasabha,Dhankuta,Terhathum,Taplejung,Panchthar,Ilam",
+    b: "Bhojpur,Khotang,Udayapur,Dhankuta,Terhathum,Taplejung,Panchthar,Ilam",
     status: "WAITING"
   },
   {
@@ -1338,8 +1338,8 @@ export const asiaNameBases: NameBase[] = [
     max: 10,
     d: "pp",
     m: 1,
-    b: "Bakhdida,Bartella,Tel Keppe,Tesqopa,Alqosh,Karamlesh,Hamdaniya,Shekhan,Duhok,Erbil,Zakho,Mosul,Urmia,Salmas,Sumail,Merki,Barwari,Kirkuk,Dora",
-    status: "WAITING"
+    b: "Bakhdida,Bartella,Tel Keppe,Tesqopa,Alqosh,Karamlesh,Hamdaniya,Shekhan,Dohuk,Erbil,Zakho,Merki,Bandwaya,Balawat,Baqofah,Dashqotan,Khorsabad,Sharafiya,Ain Sifni,Armash,Azakh,Beboze,Tilan,Jambour,Ankawa,Aqrah,Amadiya,Semele",
+    status: "COMPLETE"
   },
   {
     name: "Daur",
@@ -1388,7 +1388,7 @@ export const asiaNameBases: NameBase[] = [
     max: 12,
     d: "north munda",
     m: 1,
-    b: "Hatru,Chilati,Semadoh,Jarida,Payvihir,Nayakheda,Ektai,Rui Pathar,Raipur,Dolar,Marita,Churni,Mandu,Boryathakheda,Khanapur,Amdhana,Lahi",
+    b: "Hatru,Chilati,Semadoh,Jarida,Payvihir,Nayakheda,Ektai,Rui Pathar,Raipur,Dolar,Marita,Churni,Mandu,Khanapur,Amdhana,Lahi",
     status: "WAITING"
   },
   {
@@ -1418,7 +1418,7 @@ export const asiaNameBases: NameBase[] = [
     max: 13,
     d: "angkuic austroasiatic",
     m: 1,
-    b: "Xiaomanmi,Damanmi,Jiangtou Manmi,Manmi,Sanjia",
+    b: "Xiaomanmi,Damanmi,Manmi,Sanjia",
     status: "WAITING"
   },
   {
@@ -1458,8 +1458,8 @@ export const asiaNameBases: NameBase[] = [
     max: 12,
     d: "Baoan (Bonan) is a Southern Mongolic language of the Shirongol (Baoanic) group, spoken by the Bonan people of Gansu and Qinghai, China. Endonym Manikacha; heavily influenced by Chinese and Amdo Tibetan.",
     m: 0,
-    b: "Nianduhu,Guomare,Gasare,Bao'an Xiazhuang,Ganhetan,Dadun,Meipo,Gaoli,Dahejia,Liuji",
-    status: "WAITING"
+    b: "Nianduhu,Guomari,Gasari,Ganhetan,Dadun,Meipo,Gaoli,Dahejia,Liuji,Weizui,Zhouliujia,Lingshang,Yingjiashan,Shangwujia,Machigou,Gaozhaojia,Xiaojia,Tuanjie,Shijiawo,Anminwan,Yangwo,Shijiashi,Xietao,Yinwo,Yuanjia,Fenggou,Linping,Chuimatan,Liugou,Xiaoguan,Lijia,Yatou,Saltar,Wutun,Balachihai,Laka",
+    status: "COMPLETE"
   },
   {
     name: "Baoting Hlai",
@@ -1478,7 +1478,7 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Huangyandong,Malindong,Dazhendong",
+    b: "Malindong,Dazhendong",
     status: "WAITING"
   },
   {
@@ -1538,7 +1538,7 @@ export const asiaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Kapu,Zhemi,Pinghu,Tangbian,Kedu,Datang,Tongzhou,Yazhou,Jiacha,Zhangbu,Liudongba,Jiaqing,Balang,Yaoshao,Xiayou,Xiguan Shangmo",
+    b: "Kapu,Zhemi,Pinghu,Tangbian,Kedu,Datang,Tongzhou,Yazhou,Jiacha,Zhangbu,Liudongba,Jiaqing,Balang,Yaoshao,Xiayou",
     status: "WAITING"
   },
   {
@@ -1868,7 +1868,7 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Bản Phát,Bản Cốc Lắc,Hanoi,Hoa Binh,Son La,Dien Bien,Lai Chau,Thanh Hoa,Nghe An,Ha Tinh,Quang Binh,Quang Tri,Thua Thien Hue,Da Nang",
+    b: "Bản Phát,Bản Cốc Lắc,Hanoi,Hoa Binh,Son La,Dien Bien,Lai Chau,Thanh Hoa,Nghe An,Ha Tinh,Quang Binh,Quang Tri,Da Nang",
     status: "WAITING"
   },
   {
@@ -1898,8 +1898,8 @@ export const asiaNameBases: NameBase[] = [
     max: 15,
     d: "",
     m: 0,
-    b: "Bangkok,Chiang Mai,Nakhon Ratchasima,Phetchaburi,Chonburi,Rayong,Chanthaburi,Trat,Songkhla,Surat Thani",
-    status: "WAITING"
+    b: "Bangkok,Chiang Mai,Phetchaburi,Chonburi,Rayong,Chanthaburi,Trat,Songkhla,Surat Thani,Hat Yai,Phuket,Lop Buri,Khon Kaen,Pattaya,Nakhon Pathom,Ayutthaya,Phitsanulok,Lampang,Nonthaburi,Pak Kret,Samut Prakan,Pathum Thani,Samut Sakhon,Chiang Rai,Chumphon",
+    status: "COMPLETE"
   },
   {
     name: "min-zhuang",
@@ -1918,8 +1918,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "Tai Long (Shan) is a Southwestern Tai language spoken in Shan State, Myanmar, northern Thailand, Yunnan China, Laos, and Assam India. ISO 639-3: thi. Major towns include Taunggyi, Lashio, Kengtung, Tachileik, Muse, Namkham, Hsipaw, Kyaukme, Mong Hsat, Mong Nai, Kholam, Kunhing, Mong Pan, Mawkmai, Panglong, Loilem, Hopong, Hsi Hseng, Namhsan, Mantong, Kyaing Tong, Mae Hong Son, Chiang Mai, Chiang Rai, Fang, Mae Sai, Ruili, Mangshi, Luxi, Longchuan, Yingjiang, Tengchong, Zayü, Menglian, Ximeng, Cangyuan, Gengma, Lancang, Menghai, Jinghong, Mengla, Xishuangbanna, Muang Sing, Luang Namtha, Muang Long, Vieng Phoukha, Nalae, Dien Bien Phu, Son La, Lai Chau, Phongsaly, Houay Xai, Luang Prabang, Vientiane, Muang Phuan, Xiangkhouang, Phonsavan, Sam Neua, Xam Neua, Houaphanh, Na Klang, Muang Mok, Muang Kham, Dien Bien, Tuan Giao, Muong Lay, Than Uyen, Binh Lu, Sa Pa, Bac Ha, Si Ma Cai, Bac Quang, Ha Giang, Yen Minh, Dong Van, Meo Vac, Xin Man, Hoang Su Phi, Vi Xuyen, Bac Me, Quang Binh, Yen Binh, Luc Yen, Van Chan, Mu Cang Chai, Tram Tau, Yen Bai, Nghia Lo, Van Yen, Van Chan, Yen The, Luc Ngan, Son Dong, Tan Yen, Luc Nam, Hiep Hoa, Yen Dung, Tan Hiep, Phu Binh, Phu Luong, Dong Hy, Vo Nhai, Dinh Hoa, Phu Luong, Vo Nhai, Dinh Hoa, Phu Binh, Cho Moi, Na Ri, Ba Be, Cho Don, Bach Thong, Pac Nam, Thong Nhat, Yen Son, Ham Yen, Chiem Hoa, Na Hang, Lam Binh, Son Duong, Yen Son, Tuyen Quang, Son Duong, Yen Son, Ham Yen, Chiem Hoa, Na Hang, Lam Binh, Tuyen Quang, Bac Kan, Ba Be, Cho Don, Pac Nam, Thong Nhat, Yen Son, Ham Yen, Chiem Hoa, Na Hang, Lam Binh, Tuyen Quang, Thai Nguyen, Phu Luong, Vo Nhai, Dinh Hoa, Phu Binh, Cho Moi, Na Ri, Ba Be, Cho Don, Bach Thong, Pac Nam, Thong Nhat, Yen Son, Ham Yen, Chiem Hoa, Na Hang, Lam Binh, Tuyen Quang, Cao Bang, Bao Lac, Bao Lam, Thong Nong, Ha Quang, Tra Linh, Trung Khanh, Nguyen Binh, Quang Uyen, Thach An, Ha Lang, Hoa An, Bao Lam, Thong Nong, Ha Quang, Tra Linh, Trung Khanh, Nguyen Binh, Quang Uyen, Thach An, Ha Lang, Hoa An, Lang Son, Binh Gia, Van Lang, Van Quan, Bac Son, Chi Lang, Cao Loc, Dinh Lap, Huu Lung, Loc Binh, Trang Dinh, Van Lang, Van Quan, Bac Son, Chi Lang, Cao Loc, Dinh Lap, Huu Lung, Loc Binh, Trang Dinh, Bac Giang, Yen The, Luc Ngan, Son Dong, Tan Yen, Luc Nam, Hiep Hoa, Yen Dung, Tan Hiep, Phu Binh, Phu Luong, Dong Hy, Vo Nhai, Dinh Hoa, Phu Binh, Cho Moi, Na Ri, Ba Be, Cho Don, Bach Thong, Pac Nam, Thong Nhat, Yen Son, Ham Yen, Chiem Hoa, Na Hang, Lam Binh, Tuyen Quang, Thai Nguyen, Phu Luong, Vo Nhai, Dinh Hoa, Phu Binh, Cho Moi, Na Ri, Ba Be, Cho Don, Bach Thong, Pac Nam, Thong Nhat, Yen Son, Ham Yen, Chiem Hoa, Na Hang, Lam Binh, Tuyen Quang, Lang Son, Binh Gia, Van Lang, Van Quan, Bac Son, Chi Lang, Cao Loc, Dinh Lap, Huu Lung, Loc Binh, Trang Dinh, Van Lang, Van Quan, Bac Son, Chi Lang, Cao Loc, Dinh Lap, Huu Lung, Loc Binh, Trang Dinh",
     m: 0,
-    b: "Hanoi,Hoa Binh,Son La,Dien Bien,Lai Chau,Thanh Hoa,Nghe An,Ha Tinh,Quang Binh,Quang Tri,Thua Thien Hue,Da Nang",
-    status: "WAITING"
+    b: "Hanoi,Hoa Binh,Son La,Dien Bien,Lai Chau,Thanh Hoa,Nghe An,Ha Tinh,Quang Binh,Quang Tri,Da Nang,Hue,Cao Bang,Lang Son,Quang Ninh,Ha Long,Lao Cai,Phu Tho,Bac Ninh,Hung Yen,Hai Phong,Ninh Binh,Quang Ngai,Gia Lai,Khanh Hoa,Nha Trang,Dak Lak,Lam Dong,Dong Nai,Tay Ninh,Dong Thap,Vinh Long,An Giang,Can Tho,Ca Mau,Tuyen Quang,Bac Giang",
+    status: "COMPLETE"
   },
   {
     name: "yei-zhuang",
@@ -2038,7 +2038,7 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Gongxing,Enqi,Xinhua,Jinman,Ega,Tuoluo,Xiaodian",
+    b: "Gongxing,Enqi,Xinhua,Jinman,Tuoluo,Xiaodian",
     status: "WAITING"
   },
   {
@@ -2608,8 +2608,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Hakha,Falam,Tedim,Thantlang,Matupi,Mindat,Kanpetlet,Paletwa,Tonzang,Kalay,Kale,Mawlaik,Saw,Sidoktaya,Minbya,Kyauktaw",
-    status: "WAITING"
+    b: "Hakha,Falam,Tedim,Thantlang,Matupi,Mindat,Kanpetlet,Paletwa,Tonzang,Sidoktaya,Minbya,Khaikam,Lialaipi,Phunom,Rezua,Rikhawdar,Sami,Cikha,Webula,Hnaring,Buanman,Laibung,Tuithang,Vangteh,Vingpi",
+    status: "COMPLETE"
   },
   {
     name: "Chinese Korean",
@@ -2918,7 +2918,7 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Kavaratti,Andrott,Amini,Agatti,Kadmat,Kalpeni,Bitra,Chetlat,Kiltan,Suheli Cheriyakara,Bangaram",
+    b: "Kavaratti,Andrott,Amini,Agatti,Kadmat,Kalpeni,Bitra,Chetlat,Kiltan,Bangaram",
     status: "WAITING"
   },
   {
@@ -3688,7 +3688,7 @@ export const asiaNameBases: NameBase[] = [
     max: 13,
     d: "",
     m: 0,
-    b: "Jiri,Sikri,Kot,Ratmate,Kharayoban,Yarsa,Jungu,Chhetrapa,Jhyaku,Paldung,Jugu,Sindhupalchok,Darjeeling,Sikkim",
+    b: "Jiri,Sikri,Ratmate,Kharayoban,Yarsa,Jungu,Chhetrapa,Jhyaku,Paldung,Jugu,Sindhupalchok,Darjeeling,Sikkim",
     status: "WAITING"
   },
   {
@@ -4598,8 +4598,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "nic-GH",
     m: 0,
-    b: "Imphal,Churachandpur,Ukhrul",
-    status: "WAITING"
+    b: "Imphal,Thoubal,Kakching,Moirang,Bishnupur,Nambol,Lilong,Andro,Oinam,Kumbi,Kwakta,Heirok,Wangjing,Yairipok,Sugnu,Wangoi,Sekmai,Lamlai,Jiribam,Lamsang,Thongju,Porompat,Heingang,Khongman,Kiyamgei,Kshetrigao,Langjing,Sagolband,Samurou",
+    status: "COMPLETE"
   },
   {
     name: "Karenic",
@@ -6268,8 +6268,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Amami,Naze,Kasari,Tatsugo,Yuwan,Sumiyo,Koniya,Setouchi,Uken,Yamato,Akina,Kominato,Kakeroma,Yoro,Uke,Ashiki,Shimaiji",
-    status: "WAITING"
+    b: "Koniya,Setouchi,Kakeroma,Yoro,Katoku,Sekko,Aminoko,Kachiura,Agina,Sokaru,Katetsu,Seisui,Kunetsu,Adetsu,Konase,Nishikomi,Shinokawa,Amurogama,Nominoura,Oshikaku,Shokazu,Ikenma,Tokuhama,Shodon,Nomiyama",
+    status: "COMPLETE"
   },
   {
     name: "Hokkaido Ainu",
@@ -6288,8 +6288,8 @@ export const asiaNameBases: NameBase[] = [
     max: 13,
     d: "lnrt",
     m: 0,
-    b: "Helambu,Melamchi,Sermathang,Tarkeghyang,Nuwakot,Sindhupalchowk,Lamjung,Ilam,Ramecchap,Kathmandu,Pokhara,Syuba,Kagate",
-    status: "WAITING"
+    b: "Helambu,Melamchi,Sermathang,Tarkeghyang,Nuwakot,Lamjung,Ilam,Ramecchap,Kathmandu,Nakote,Kangyul,Norbugoun,Timbu,Kutumsang,Chhimi,Kakani,Tharepati,Panchpokhari,Thangpal,Boudhanath,Rasuwa,Sindhupalchok,Dhading,Dupcheshwor,Gorkha,Chitwan,Kiul,Gyalthum,Chhajogang,Ichowk,Mahakal,Palchok",
+    status: "COMPLETE"
   },
   {
     name: "Jadgali",
@@ -6388,8 +6388,8 @@ export const asiaNameBases: NameBase[] = [
     max: 14,
     d: "lnrt",
     m: 0,
-    b: "Kangra,Hamirpur,Una,Bilaspur,Mandi,Chamba,Kullu,Gurdaspur,Hoshiarpur,Pathankot,Punjab,Himachal Pradesh",
-    status: "WAITING"
+    b: "Kangra,Hamirpur,Una,Bilaspur,Mandi,Chamba,Kullu,Gurdaspur,Hoshiarpur,Pathankot,Punjab,Dharamshala,Palampur,Shahpur,Baijnath,Jawalamukhi,Nurpur,Jawali,Dehra,Nagrota Bagwan,Sujanpur,Nadaun,Barsar,Ghumarwin,Santokhgarh,Bhotta,Gagret",
+    status: "COMPLETE"
   },
   {
     name: "Kasong",
@@ -6698,8 +6698,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Nanning,Guangxi,Guilin,Liuzhou,Wuzhou,Beihai,Qinzhou,Fangchenggang,Chongzuo,Baise,Hechi,Laibin,Guigang,Yulin,Hezhou",
-    status: "WAITING"
+    b: "Nanning,Guilin,Liuzhou,Hechi,Laibin,Guigang,Baise,Wuming,Hengxian,Pingguo,Tiandong,Tianyang,Lingyun,Tianlin,Fengshan,Longlin,Donglan,Nandan,Huanjiang,Rongshui,Sanjiang,Yongfu,Longsheng,Liujiang,Liucheng,Xincheng,Yishan,Mashan,Luzhai,Lipu,Yangshuo,Binyang,Qiubei,Guangnan,Lianshan,Luocheng",
+    status: "COMPLETE"
   },
   {
     name: "Odia",
@@ -8138,7 +8138,7 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Buon Ma Thuot,Gia Nghia,Bao Loc,Cu Jut,Krong No,Dak Mil,Dak Song,Di Linh,Da Huoai",
+    b: "Gia Nghia,Bao Loc,Cu Jut,Krong No,Dak Mil,Dak Song,Di Linh,Da Huoai",
     status: "WAITING"
   },
   {
@@ -8418,8 +8418,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Solukhumbu,Namche Bazaar,Lukla",
-    status: "WAITING"
+    b: "Solukhumbu,Lukla,Namche,Khumjung,Khunde,Thame,Tengboche,Pangboche,Dingboche,Pheriche,Phortse,Kunde,Gokyo,Lobuche,Dole,Machhermo,Chhukung,Deboche,Phakding,Monjo,Jorsale,Kharikhola,Toktok,Junbesi,Nunthala,Marulung,Thamo,Syangboche",
+    status: "COMPLETE"
   },
   {
     name: "Shina",
@@ -8558,8 +8558,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Ambikapur,Surguja,Baikunthpur,Jashpur,Manendragarh,Korea,Raigarh",
-    status: "WAITING"
+    b: "Ambikapur,Surguja,Baikunthpur,Jashpur,Korea,Raigarh,Pathalgaon,Bagicha,Kotba,Kunkuri,Lodam,Chirmiri,Jhagrakhand,Khongapani,Katkona,Balrampur,Bhatgaon,Bishrampur,Govindpur,Jarhi,Kusmi,Lakhanpur,Pratappur,Premnagar,Rajpur,Ramanujganj,Sitapur,Surajpur,Wadrafnagar",
+    status: "COMPLETE"
   },
   {
     name: "Sylheti",
@@ -8678,8 +8678,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Sakon Nakhon,Nakhon Phanom,Udon Thani",
-    status: "WAITING"
+    b: "Udon Thani,Mukdahan,Wan Yai,Don Tan,Tha Uthen,Na Wa,Phon Sawan,Tha Bo,Nong Khai,Kut Bak,Song Dao,Bueng Kan,Sa Kaeo,Pakkading,Pakxan,Borikhan,Hinboun,Bolikhamxai,Khammouan,Chanot,Pong Kham,Pho Sai,Pa Rai,Lao Mi,Na Sameng",
+    status: "COMPLETE"
   },
   {
     name: "Takua",
@@ -9748,7 +9748,7 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Honolulu,Suva,Port Moresby",
+    b: "Honolulu",
     status: "WAITING"
   },
   {

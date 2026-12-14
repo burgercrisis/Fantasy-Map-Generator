@@ -138,7 +138,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 10,
     d: "",
     m: 0,
-    b: "Nali village,Sopat,Penabu,Kapou,Karon,Karin,Laban,Laues,Malei,Nohang,Sira,Sohonilu,Yiriu,Ndanou,Bunai,Lengau,Kapo",
+    b: "Sopat,Penabu,Kapou,Karon,Karin,Laban,Laues,Malei,Nohang,Sira,Sohonilu,Yiriu,Ndanou,Bunai,Lengau",
     status: "WAITING"
   },
   {
@@ -238,7 +238,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 10,
     d: "",
     m: 0,
-    b: "Port Moresby,Kerema,Gulf",
+    b: "Sirinumu,Goldie,Sogeri,Tubuseleia,Barakau,Gaile,Hunter,Musgrave,Varirata,Laloki,Erima",
     status: "WAITING"
   },
   {
@@ -348,8 +348,8 @@ export const oceaniaNameBases: NameBase[] = [
     max: 13,
     d: "",
     m: 0,
-    b: "Barakoma,Biloa,Horaniu,Doveli,Iringila,Pusiju,Varese,Maravari,Munda,Vella Lavella,Barakoma Airfield,Nonda,Tambisala,Uzamba",
-    status: "WAITING"
+    b: "Barakoma,Biloa,Horaniu,Doveli,Iringgila,Pusiju,Varese,Maravari,Vella Lavella,Nonda,Tambisala,Uzamba,Ndovele,Paraso,Simbilando,Kokolope,Kumbolia,Ruruvai,Lotiloti,Eleoteve,Joroveto,Sambora,Paramata,Lunga,Serulando,Lajaka,Mundimundi",
+    status: "COMPLETE"
   },
   {
     name: "Kamang",
@@ -1548,8 +1548,8 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Merauke,Agats,Timika,Nabire,Enarotali,Mulia,Ilaga,Sinak,Yos Sudarso,Kolopom,Combu,Boven Digoel,Mappi,Waropko,Ninati,Kombay,Yahiai",
-    status: "WAITING"
+    b: "Agats,Timika,Semendoro,Aworket,Basim,Piramat,Bakair,Otenep,Kaimo,Ambisu,Amanamkai,Ayam,Uwus,Beriten,Yamas,Nakai,Erma,Agani,Komor,Temor,Umari,Poraoka,Maparpe,Manoare,Ipirawea,Yaraya,Kaokonao,Atuka,Wapuka,Mioko,Amamapare,Pikapu,Mukaowe,Naekiripi",
+    status: "COMPLETE"
   },
   {
     name: "Australian Kriol",

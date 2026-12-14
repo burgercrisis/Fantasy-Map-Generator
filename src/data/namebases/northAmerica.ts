@@ -318,8 +318,8 @@ export const northAmericaNameBases: NameBase[] = [
     max: 27,
     d: "lnrt",
     m: 0.15,
-    b: "Syracuse,Utica,Rome,Oneida,Canastota,Oneida Castle,Sherrill,New York",
-    status: "WAITING"
+    b: "Oneida,Canastota,Oneida Castle,Sherrill,Verona,Vernon,Stockbridge,Lenox,Lincoln,Sullivan,Smithfield,Fenner,Cazenovia,Augusta,Vienna,Durhamville,Chittenango,Bridgeport,Sylvan Beach,Oriskany,Hobart,Ashwaubenon,Howard,Pittsfield,Chicago Corners,Southwold,London,Delaware,Ohsweken,Brantford",
+    status: "COMPLETE"
   },
   {
     name: "Onondaga",
@@ -1198,8 +1198,8 @@ export const northAmericaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Sacapulas,El Quiché,Río Blanco,Trapichitos,Paguayil,Chinajul,Chumulsnik,Saqiya',Cabricán,San Miguel Ixtahuacán",
-    status: "WAITING"
+    b: "Sacapulas,El Quiché,Río Blanco,Trapichitos,Paguayil,Chupacay,Choaj,San Jorge,Xexac,Tzambaj,Chusacabal,Chisijil,Chumixquin,Xalpaxac,Piyuxyek,Xetininal,Chuvillil,Xeviyil,Xetabal,Chujay,Pasaul,Pacan,Chutinimit,Chacayá,Chuchún,Chicoxoy,Xetzajel,Patzajel,Chimux,Chitzak",
+    status: "COMPLETE"
   },
   {
     name: "Sipakapense",
@@ -1778,8 +1778,8 @@ export const northAmericaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "HawaiianIslands,Oahu,Maui,Hawaii,Kauai,Molokai,Lanai,Niihau,Kahoolawe,Honolulu,Hilo,Lahaina,Wailuku,Kahului,Lihue,Kapaa",
-    status: "WAITING"
+    b: "Oahu,Maui,Hawaii,Kauai,Molokai,Lanai,Niihau,Kahoolawe,Honolulu,Hilo,Lahaina,Wailuku,Kahului,Lihue,Kapaa,Waipahu,Kailua,Kaneohe,Kihei,Kapolei,Wahiawa,Waianae,Waimea,Makaha,Aiea,Kula",
+    status: "COMPLETE"
   },
   {
     name: "Port Jackson Pidgin English",
@@ -1888,8 +1888,8 @@ export const northAmericaNameBases: NameBase[] = [
     max: 14,
     d: "lnrt",
     m: 0,
-    b: "Salt Lake City,Denver,Albuquerque",
-    status: "WAITING"
+    b: "Altamont,Altonah,Ballard,Bluebell,Bonanza,Duchesne,Fruitland,Hanna,Lapoint,Myton,Neola,Ouray,Randlett,Roosevelt,Tabiona,Talmage,Tridell,Whiterocks,Ignacio,Towaoc,Allison,Arboles,Tiffany,Oxford,Red Mesa,White Mesa,Bayfield",
+    status: "COMPLETE"
   },
   {
     name: "Pima",
@@ -1998,8 +1998,8 @@ export const northAmericaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "San Salvador,Santa Ana,Sonsonate",
-    status: "WAITING"
+    b: "Santa Ana,Sonsonate,Chiltiupan,Comasagua,Cuisnahuat,Izalco,Jicalapa,Juayua,Nahulingo,Nahuizalco,Tacuba,Teotepeque,Apaneca,Ateos,Caluco,Opico,Olocuilta,Cojutepeque,Ahuachapan,San Jacinto,Panchimalco,Acajutla,Armenia,Salcoatitán,Sonzacate",
+    status: "COMPLETE"
   },
   {
     name: "Guna",

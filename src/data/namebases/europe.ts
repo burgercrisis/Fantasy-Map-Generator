@@ -2538,7 +2538,7 @@ export const europeNameBases: NameBase[] = [
     max: 13,
     d: "lnrt",
     m: 0,
-    b: "Surgut,Nefteyugansk,Nizhnevartovsk,Megion,Langepas,Pyt-Yakh,Kogalym,Raduzhny,Uray,Nyagan,Yugorsk,Pokachi,Beloyarsky,Oktyabrskoye,Priobye",
+    b: "Surgut,Nefteyugansk,Megion,Langepas,Pyt-Yakh,Kogalym,Raduzhny,Uray,Nyagan,Yugorsk,Pokachi,Beloyarsky,Oktyabrskoye,Priobye",
     status: "WAITING"
   },
   {
@@ -2658,8 +2658,8 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "nic-GH",
     m: 0,
-    b: "GornoAltaysk,KoshAgach,Turochak,Chemal,Mayma,Shebalino,Aktash,Inya,Onguday,UstKan,UstKoksa,KyzylOzek,Belyashi,Dzhazator,Kuray,ZhanaAul,ChaganUzun,Ulagan,Karakol",
-    status: "WAITING"
+    b: "KoshAgach,Turochak,Chemal,Mayma,Shebalino,Aktash,Inya,Onguday,UstKan,UstKoksa,KyzylOzek,Belyashi,Kuray,ZhanaAul,ChaganUzun,Ulagan,Karakol,Anos,Askat,Ayula,Cheposh,Elanda,Kuyus,Oroktoy,Uznezya,Choya,Paspaul",
+    status: "COMPLETE"
   },
   {
     name: "Altai Uriankhai",
@@ -2668,7 +2668,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "nic-GH",
     m: 0,
-    b: "KoshAgach,Turochak,Chemal,Mayma,Shebalino,Aktash,Inya,Onguday,UstKan,UstKoksa,KyzylOzek,GornoAltaysk,Bulgan,Altai",
+    b: "Bulgan,Altai,Duut,Altantsogts,Bugat,Buyant,Deluun,Sagsai,Tolbo",
     status: "WAITING"
   },
   {
@@ -2678,7 +2678,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "nic-GH",
     m: 0,
-    b: "Palana,Tigil,Ossora,Karaga,Tilichiki,Klyuchi,UstKamchatsk,Milkovo,Kozyrevsk,Esso,Anavgai,Beringovsky",
+    b: "Palana,Tigil,Ossora,Karaga,Tilichiki,Klyuchi,Milkovo,Kozyrevsk,Esso,Anavgai,Beringovsky",
     status: "WAITING"
   },
   {
@@ -6638,8 +6638,8 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Kluki,Smołdzino,Gardna Wielka,Gardna Mała,Izbica,Łeba,Rowy,Słupsk,Leba,Smoldzino",
-    status: "WAITING"
+    b: "Kluki,Smołdzino,Gardna Mała,Izbica,Łeba,Rowy,Główczyce,Wicko,Cecenowo,Stojcino,Żarnowska,Charbrowo,Czysta,Siecie,Równo,Pobłocie,Gardno,Łebsko,Retowo,Wysoka,Żelazo,Ciemino,Komnino,Objazda,Witkowo,Człuchy",
+    status: "COMPLETE"
   },
   {
     name: "Standard Swedish",
@@ -6668,8 +6668,8 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Aosta,Courmayeur,Saint-Vincent",
-    status: "WAITING"
+    b: "Aosta,Courmayeur,Allein,Arnad,Arvier,Avise,Ayas,Aymavilles,Bard,Bionaz,Brissogne,Brusson,Chambave,Chamois,Champdepraz,Champorcher,Charvensod,Cogne,Donnas,Doues,Gaby,Gignod,Gressan,Hône,Introd",
+    status: "COMPLETE"
   },
   {
     name: "Walser German",
@@ -6698,8 +6698,8 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Madison,Milwaukee,Green Bay",
-    status: "WAITING"
+    b: "Green,Brussels,Rosiere,Walhain,Champion,Namur,Duval,Missiere,Dyckesville,Thiry Daems,Luxemburg,Gardner,Delwiche,Marchand,Martinville,Grandlez,St. Sauveur,La Misere,Rouge,L'Union,Cesarville,Kewaunee,Sturgeon,De Pere,Union",
+    status: "COMPLETE"
   },
   {
     name: "Wymysorys",

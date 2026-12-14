@@ -528,7 +528,7 @@ export const southAmericaNameBases: NameBase[] = [
     max: 12,
     d: "lnrt",
     m: 0,
-    b: "Cúcuta,Tibú,Norte de Santander,Catatumbo,Sardinata,El Tarra,Convención,Teorama,San Calixto,Hacaritama,Branquiazul,La Gabarra",
+    b: "Cúcuta,Tibú,Catatumbo,Sardinata,El Tarra,Convención,Teorama,San Calixto,Hacaritama,Branquiazul,La Gabarra",
     status: "WAITING"
   },
   {
@@ -658,8 +658,8 @@ export const southAmericaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Puerto Natales,Punta Arenas,Puerto Williams",
-    status: "WAITING"
+    b: "Natales,Williams,Jetarkte,Wellington,Taitao,Brecknock,Penas,Magallanes,Porvenir,Dawson,Navarino,Byron,Hambre,Messier,Fallos,Trinidad,Sarmiento,Smith,Nelson,Barbara,Skyring,Otway,Adalberto,Mornington,Carlos,Morton,Dulce,Europa",
+    status: "COMPLETE"
   },
   {
     name: "Cabiyari",
