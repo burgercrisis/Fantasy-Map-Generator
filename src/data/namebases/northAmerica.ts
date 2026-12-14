@@ -38,7 +38,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 22,
     d: "cltr",
     m: 0.35,
-    b: "Chipilo,Segusino,Quero-Vas,Valdobbiadene,San Pietro di Barbozza,Volpago del Montello,Feltre,Miane,Maser,Alano di Piave,Cornuda,Barcis,Pederobba,La Perla de Chipilo,Puebla,San Gregorio Atzompa,Atlixco,Cholula,Guanajuato,Chipilo de Francisco Javier Mina",
+    b: "Chipilo,Segusino,Quero-Vas,Valdobbiadene,Feltre,La Perla de Chipilo,Puebla,San Gregorio Atzompa,Guanajuato",
     status: "WAITING"
   },
   {
@@ -68,7 +68,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 22,
     d: "lnrt",
     m: 0.29,
-    b: "Oklahoma,Texas,Florida,Coahuila,Nacimiento de los Negros,Muskogee,Wewoka,Brackettville,Del Rio,Eagle Pass,San Antonio,Houston,Dallas,Tampa,Miami,Jacksonville,Pensacola,Tallahassee,Gainesville,Ocala",
+    b: "Oklahoma,Texas,Florida,Coahuila,Brackettville,Eagle Pass,Nacimiento,El Moral,Muzquiz,Parras,Matamoros,Clark,Seminole,Andros,Duncan",
     status: "WAITING"
   },
   {
@@ -598,8 +598,8 @@ export const northAmericaNameBases: NameBase[] = [
     max: 15,
     d: "",
     m: 0.28,
-    b: "Edmonton,Prince Albert,Saskatoon,Fort McMurray,Slave Lake,Peace River,The Pas,Thompson,Moosonee,Attawapiskat",
-    status: "WAITING"
+    b: "Edmonton,Prince Albert,Saskatoon,Slave,Peace,McMurray,The Pas,Thompson,Moosonee,Attawapiskat,La Ronge,Creighton,Meadow,Norway House,Cross,Nelson House,Grand Rapids,Easterville,Oxford House,York Factory,Brochet,Shamattawa,Moose,Pelican,Birch,Split",
+    status: "COMPLETE"
   },
   {
     name: "Ojibwe",
@@ -688,8 +688,8 @@ export const northAmericaNameBases: NameBase[] = [
     max: 28,
     d: "lnrt",
     m: 0.9,
-    b: "Concepción Pápalo,San Andrés Teotilalpam,San Francisco Chapulapa,San Juan Bautista Cuicatlán,San Juan Tepeuxila,San Pedro Sochiapám,Santa María Pápalo,Santa María Tlalixtac,Santos Reyes Pápalo,Valerio Trujano,San Pedro Teutila,Chorro de Agua,San Andrés Pápalo,San Juan Teponaxtla,San Sebastián Tlacolula,San Pedro Cuyaltepec,San Juan Coyula,San Pedro Chicozapotes,Santa Catarina Tlaxila,San Juan Bautista Valle Nacional,San Felipe Usila,San José Chiltepec,Tuxtepec",
-    status: "WAITING"
+    b: "Concepción Pápalo,San Andrés Teotilalpam,San Francisco Chapulapa,San Juan Bautista Cuicatlán,San Juan Tepeuxila,San Pedro Sochiapam,Santa María Pápalo,Santa María Tlalixtac,Santos Reyes Pápalo,Valerio Trujano,San Pedro Teutila,Chorro de Agua,San Andrés Pápalo,San Juan Teponaxtla,San Sebastián Tlacolula,San Pedro Cuyaltepec,San Juan Coyula,San Pedro Chicozapotes,Santa Catarina Tlaxila,Chiquihuitlán,San Miguel Santa Flor,San Pedro Jaltepetongo,San Pedro Jocotipac,Santa Ana Cuauhtémoc,Santa María Texcatitlán,Santiago Nacaltepec",
+    status: "COMPLETE"
   },
   {
     name: "Ahtna",
@@ -938,7 +938,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "McGrath,Takotna,Nikolai,Medfra,Telida,Stony River,Lime Village",
+    b: "McGrath,Takotna,Nikolai,Medfra,Telida,Stony,Minchumina,Farewell,Tonzona,Selatna,Pitka,Dennis,Vinasale,Ophir",
     status: "WAITING"
   },
   {
@@ -1168,7 +1168,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0.2,
-    b: "Palín,Chinautla,Mixco,San Luis Jilotepeque,San Pedro Pinula,San Carlos Alzatate,Asunción Mita,Petapa,Amatitlán,Nimpoqom,Belej,Mixco Viejo,Sacoj Grande,Guatemala City,Villa Nueva,San Miguel Petapa,Palencia",
+    b: "Palín,Chinautla,Mixco,Petapa,Amatitlán,Jilotepeque,Pinula,Alzatate,Mita,Guatemala,Michatoya,Verapaz,Cuscatlán",
     status: "WAITING"
   },
   {
@@ -1218,7 +1218,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Tectitán,Cuilco,San Marcos,Tacaná,Amatenango de la Frontera,Frontera Comalapa,Mazapa de Madero,Chiapas,Huehuetenango,B'a'aj",
+    b: "Tectitán,Cuilco,Tacaná,Chiapas,Amatenango,Comalapa,Mazapa,Chinab'ajul",
     status: "WAITING"
   },
   {
@@ -1388,7 +1388,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "The Valley,Stoney Ground,Blowing Point",
+    b: "Harbour,Sandy,Sandy Hill,Quarter,North Side,Farrington,George,Forest,Fountain,Cauls,Scrub,Brimegin,Bethel,Betty,Cannifist,Bottom,Long Path",
     status: "WAITING"
   },
   {
@@ -1418,8 +1418,8 @@ export const northAmericaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Bocas Town,Almirante,Changuinola,Chiriquí Grande,Cauchero,Punta Valiente",
-    status: "WAITING"
+    b: "Bocas,Almirante,Changuinola,Chiriquí,Cauchero,Colón,Bastimentos,Old Bank,Guabito,Laurel,Oscura,Cristóbal,Sixaola,Empalme,Las Tablas,Silencio,Gloria,Delicias,Cochigró,Finca 30,Finca 6,Finca 60,Bajo Cedro,Miramar,Peña",
+    status: "COMPLETE"
   },
   {
     name: "Grenadian Creole English (dedicated)",
@@ -1458,8 +1458,8 @@ export const northAmericaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Plymouth,Brades,Salem,St. John's,St. Peter's,Little Bay,Carr's Little Bay,Olveston,Elberton,Cork Hill,Lookout,St. George's Hill,Fox's,Rendezvous,Margetts,Fairfield,Harris,Trials,Long Ground,Blakes",
-    status: "WAITING"
+    b: "Plymouth,Brades,Salem,St. John's,St. Peter's,Olveston,Elberton,Cork Hill,Lookout,Fox's,Fairfield,Harris,Trials,Long Ground,Blakes,Baker Hill,Banks,Barzeys,Carr's,Cudjoe Head,Davy Hill,Drummonds,Flemings,Gerald's,Fogarty",
+    status: "COMPLETE"
   },
   {
     name: "Tzeltal",
@@ -1768,8 +1768,8 @@ export const northAmericaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Iqaluit,Rankin Inlet,Cambridge Bay",
-    status: "WAITING"
+    b: "Iqaluit,Rankin,Cambridge,Tuktoyaktuk,Inuvik,Aklavik,Ulukhaktok,Kugluktuk,Gjoa,Taloyoak,Kugaaruk,Baker,Coral,Repulse,Hall,Igloolik,Pond,Arctic,Clyde,Sanikiluaq,Kinngait,Grise,Resolute,Whale,Sachs,Paulatuk",
+    status: "COMPLETE"
   },
   {
     name: "Pidgin Hawaiian",
@@ -1838,7 +1838,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 13,
     d: "lnrt",
     m: 0,
-    b: "Needles,Lake Havasu City,Bullhead City",
+    b: "Needles,Bullhead,Havasu,Parker,Mojave",
     status: "WAITING"
   },
   {
@@ -2068,8 +2068,8 @@ export const northAmericaNameBases: NameBase[] = [
     max: 16,
     d: "lnrt",
     m: 0,
-    b: "San Miguel Chicahua,Teotongo,San Miguel Huautla,Santa Magdalena Jicotlán,San Pedro Nopala,San Miguel Tequixtepec,San Francisco Teopan,Ocotlán,Santa María Nativitas,San Juan Bautista Coixtlahuaca,San Miguel Tulancingo",
-    status: "WAITING"
+    b: "Teotongo,San Pedro Nopala,Ocotlán,Chicahua,Huautla,Jicotlán,Tequixtepec,Teopan,Nativitas,Coixtlahuaca,Tulancingo,Boquerón,Tierra Colorada,Buenavista,Ihuitlán,Tepelmeme,Tlacotepec,Agua Dulce,Buena Vista,Gasucho,Loma Larga,Tlapiltepec,Tepetlapa,El Progreso,Tecomate,Los Batos",
+    status: "COMPLETE"
   },
   {
     name: "Chontal of Oaxaca",
@@ -2218,7 +2218,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 20,
     d: "lnrt",
     m: 0.1,
-    b: "San Antonio,El Paso,Laredo,McAllen,Corpus Christi,Amarillo,Lubbock,Midland,Odessa,Albuquerque,Las Cruces,Tucson,Yuma,San Diego,Calexico,Imperial Valley,Riverside,San Bernardino,Anaheim,Santa Ana,Los Angeles,Oxnard,Ventura,Puerto Rico,San Juan,Mayagüez,Caguas,Bayamón,Toa Baja,Hatillo,Camuy,Moca,Brownsville,Long Beach,Ponce,Arecibo,Carolina,Guaynabo,Ciales,Aguadilla,Isabela",
-    status: "WAITING"
+    b: "San Antonio,El Paso,Laredo,McAllen,Corpus Christi,Amarillo,Lubbock,Midland,Odessa,Albuquerque,Las Cruces,Tucson,Yuma,San Diego,Calexico,Imperial,Riverside,San Bernardino,Anaheim,Santa Ana,Los Angeles,Oxnard,Ventura,Puerto Rico,San Juan,Mayagüez,Caguas,Bayamón,Toa Baja,Hatillo,Camuy,Moca,Brownsville,Long Beach,Ponce,Arecibo,Carolina,Guaynabo,Ciales,Aguadilla,Isabela",
+    status: "COMPLETE"
   }
 ];

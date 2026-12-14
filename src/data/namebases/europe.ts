@@ -1468,8 +1468,8 @@ export const europeNameBases: NameBase[] = [
     max: 13,
     d: "lnrt",
     m: 0,
-    b: "Montpellier,Toulouse,Nîmes,Perpignan,Carcassonne,Narbonne,Béziers,Albi,Castres,Rodez,Mende,Aurillac,Saint-Flour,Figeac,Cahors,Moissac,Montauban,Millau,Ganges,Sète,Agde,Lodève,Bédarieux,Alès,Castelnaudary,Uzès,Limoux,Quillan,Espéraza,Couiza,Alet-les-Bains,Foix,Pamiers,Prades,Villefranche-de-Rouergue",
-    status: "WAITING"
+    b: "Montpellier,Toulouse,Nîmes,Carcassonne,Narbonne,Béziers,Albi,Castres,Rodez,Mende,Aurillac,Figeac,Cahors,Moissac,Montauban,Millau,Ganges,Sète,Agde,Lodève,Bédarieux,Alès,Castelnaudary,Uzès,Limoux,Quillan,Espéraza,Couiza,Foix,Pamiers",
+    status: "COMPLETE"
   },
   {
     name: "Leonese",
@@ -1838,8 +1838,8 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Novy Urengoy,Nadym,Salekhard,Labytnangi,Muravlenko,Pangody,Urengoy,Yamburg,Tazovsky,Novy Port,Mys Kamennyy,Shchuchye,Yar-Sale,Stary Nadym,Korotchaevo,Noyabrsk,Raduzhny,Shatrovo,Tyumen",
-    status: "WAITING"
+    b: "Nadym,Salekhard,Labytnangi,Muravlenko,Pangody,Urengoy,Yamburg,Tazovsky,Novy,Shchuchye,Yar-Sale,Stary Nadym,Korotchaevo,Noyabrsk,Raduzhny,Tyumen,Kamennyy,Gubkinsky,Tarko-Sale,Kharp,Aksarka,Seyakha,Sabeta,Salemal,Panaevsk",
+    status: "COMPLETE"
   },
   {
     name: "North Estonian",
@@ -1918,8 +1918,8 @@ export const europeNameBases: NameBase[] = [
     max: 21,
     d: "lnrt",
     m: 0,
-    b: "Pistoia,Firenze,Lucca,Pisa,Siena,Arezzo,Prato,Montecatini Terme,Quarrata,Serravalle Pistoiese,Buggiano,Monsummano Terme,Marliana,Massa e Cozzile,Uzzano,Chiesina Uzzanese,Lamporecchio,Piteglio,Cutigliano,San Marcello Piteglio,Abetone,Montale,Agliana,Pescia,Montecatini Alto,Pieve a Nievole,Ponte Buggianese,Sambuca Pistoiese,Spicchio,Vinci,Fucecchio,Castelnuovo di Garfagnana,Bagni di Lucca,Coreglia Antelminelli",
-    status: "WAITING"
+    b: "Pistoia,Montecatini Terme,Quarrata,Serravalle Pistoiese,Buggiano,Monsummano Terme,Marliana,Massa e Cozzile,Uzzano,Chiesina Uzzanese,Lamporecchio,Piteglio,Cutigliano,San Marcello Piteglio,Abetone,Montale,Agliana,Pescia,Pieve a Nievole,Ponte Buggianese,Sambuca Pistoiese,Larciano,Mammiano,Limestre,Popiglio",
+    status: "COMPLETE"
   },
   {
     name: "Poitevin-Saintongeais",
@@ -2618,8 +2618,8 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "nic-GH",
     m: 0,
-    b: "Dhankuta,Terhathum,Sankhuwasabha,Bhojpur,Taplejung,Kathmandu,Patan,Bhaktapur,Dhulikhel,Banepa,Panauti,Namobuddha,Sindhupalchok,Kavre,Dolakha,Ramechhap,Sindhuli,Udayapur,Okhaldhunga,Khotang,Ilam,Panchthar",
-    status: "WAITING"
+    b: "Dhankuta,Terhathum,Bhojpur,Ilam,Pangma,Angala,Higuwa,Khorande,Bardeu,Gairiaula,Malta,Sitalpati,Dhupu,Bodhe,Mounabudhuk,Bhedetar,Rajaran,Devitar,Khartuwa,Yaphu,Tumlingtar,Hedangna,Khandbari,Dharan,Itahari,Letang",
+    status: "COMPLETE"
   },
   {
     name: "Puma",
@@ -2918,8 +2918,8 @@ export const europeNameBases: NameBase[] = [
     max: 16,
     d: "lnrt",
     m: 0,
-    b: "Budapest,Debrecen,Szeged,Miskolc,Pécs,Győr,Nyíregyháza,Kecskemét,Székesfehérvár,Szombathely,Eger,Sopron,Veszprém,Zalaegerszeg,Salgótarján,Kaposvár,Békéscsaba,Dunaújváros,Hódmezővásárhely,Szekszárd,Kiskunfélegyháza,Cegléd,Jászberény,Paks,Baja,Szolnok,Tatabánya,Nagykanizsa,Dunakeszi,Vác,Gödöllő,Szentendre,Esztergom,Komárom,Gyula,Orosháza,Kazincbarcika,Várpalota,Pápa,Kiskunhalas,Mezőkövesd,Szarvas,Békés,Kisvárda,Sárvár,Mosonmagyaróvár,Csorna,Kapuvár,Tét,Pannonhalma,Zirc,Ajka,Balatonfüred,Siófok,Keszthely,Lenti,Letenye,Zalaszentgrót,Tapolca,Sümeg,Balatonalmádi,Fonyód,Marcali,Barcs,Sellye,Siklós,Mohács,Bóly,Pécsvárad,Villány,Komló,Szigetvár,Szentlőrinc,Sásd,Hegyhátmarcal,Mecseknádasd,Nagyatád,Lengyeltóti,Pogány,Bogád,Füzesabony,Hatvan,Gyöngyös,Pásztó,Bátonyterenye,Rétság",
-    status: "WAITING"
+    b: "Győr,Székesfehérvár,Sopron,Veszprém,Dunaújváros,Tatabánya,Esztergom,Komárom,Pápa,Várpalota,Csorna,Kapuvár,Pannonhalma,Mosonmagyaróvár,Ajka,Zirc,Balatonfüred,Tapolca,Sümeg,Balatonalmádi,Magyargencs,Tapolcafő,Kapolcs,Kocs,Enying",
+    status: "COMPLETE"
   },
   {
     name: "Kárás",
@@ -2968,8 +2968,8 @@ export const europeNameBases: NameBase[] = [
     max: 16,
     d: "lnrt",
     m: 0,
-    b: "Budapest,Debrecen,Szeged,Miskolc,Pécs,Győr,Nyíregyháza,Kecskemét,Székesfehérvár,Szombathely,Eger,Sopron,Veszprém,Zalaegerszeg,Salgótarján,Kaposvár,Békéscsaba,Dunaújváros,Hódmezővásárhely,Szekszárd,Kiskunfélegyháza,Cegléd,Jászberény,Paks,Baja,Szolnok,Tatabánya,Nagykanizsa,Dunakeszi,Vác,Gödöllő,Szentendre,Esztergom,Komárom,Gyula,Orosháza,Kazincbarcika,Várpalota,Pápa,Kiskunhalas,Mezőkövesd,Szarvas,Békés,Kisvárda,Sárvár,Mosonmagyaróvár,Csorna,Kapuvár,Tét,Pannonhalma,Zirc,Ajka,Balatonfüred,Siófok,Keszthely,Lenti,Letenye,Zalaszentgrót,Tapolca,Sümeg,Balatonalmádi,Fonyód,Marcali,Barcs,Sellye,Siklós,Mohács,Bóly,Pécsvárad,Villány,Komló,Szigetvár,Szentlőrinc,Sásd,Hegyhátmarcal,Mecseknádasd,Nagyatád,Lengyeltóti,Pogány,Bogád,Füzesabony,Hatvan,Gyöngyös,Pásztó,Bátonyterenye,Rétság",
-    status: "WAITING"
+    b: "Szeged,Kecskemét,Békéscsaba,Hódmezővásárhely,Kiskunfélegyháza,Cegléd,Jászberény,Szolnok,Gyula,Orosháza,Kiskunhalas,Szarvas,Békés,Baja,Debrecen,Budapest,Makó,Szentes,Csongrád,Kistelek,Mórahalom,Kalocsa,Kiskőrös,Solt,Dunavecse,Tiszakécske,Balástya",
+    status: "COMPLETE"
   },
   {
     name: "Standard Finnish",
@@ -2998,8 +2998,8 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Tornio,Haparanda,Pajala,Muonio,Enontekiö,Kittilä,Kolari,Sodankylä,Inari,Utsjoki,Saariselkä,Lemmenjoki,Nellim,Angeli,Kaamanen,Ylläs,Pallas,Pyhä,Levi,Olos,Hetta,Karesuvanto,Kemijärvi,Pello,Ylitornio,Kiruna,Gällivare,Kalix,Kukkola,Kaivoskylä,Saarentaus,Keränen,Korpilompolo,Palkehala,Vuollerim",
-    status: "WAITING"
+    b: "Tornio,Haparanda,Pajala,Muonio,Enontekiö,Kittilä,Kolari,Sodankylä,Inari,Utsjoki,Karesuvanto,Pello,Ylitornio,Kiruna,Gällivare,Kalix,Övertorneå,Överkalix,Karesuando,Jukkasjärvi,Abisko,Riksgränsen,Vitsaniemi,Maunu,Junosuando,Tärendö",
+    status: "COMPLETE"
   },
   {
     name: "Tavastian",
@@ -3108,7 +3108,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "nic-GH",
     m: 0,
-    b: "Kabul,Kandahar,Herat,Jalalabad,Mazar-i-Sharif,Kunduz,Ghazni,Khost,Paktia,Farah,Bamyan,Kapisa,Gardez,Laghman,Logar,Wardak,Paktika,Badakhshan,Takhar,Baghlan",
+    b: "Kabul,Ghazni,Gardez,Logar,Wardak,Paktia,Paktika,Parwan",
     status: "WAITING"
   },
   {
@@ -3568,8 +3568,8 @@ export const europeNameBases: NameBase[] = [
     max: 13,
     d: "lnrt",
     m: 0,
-    b: "Izhevsk,Glazov,Sarapul,Votkinsk,Mozhga,Kambarka,Kiyasovo,Kizner,Malaya Purga,Syumsi,Tatyshly,Uva,Yakshur-Bodya,Yar,Kez,Debyosy,Karaidel,Balezino,Alnashi,Sharkan,Krasnogorskoye,Buranovo,Yukamenskoye",
-    status: "WAITING"
+    b: "Izhevsk,Glazov,Sarapul,Votkinsk,Mozhga,Kambarka,Kiyasovo,Kizner,Malaya Purga,Syumsi,Uva,Yakshur-Bodya,Yar,Kez,Debyosy,Balezino,Sharkan,Yukamenskoye,Vavozh,Igra,Selty,Karakulino,Zav'yalovo,Sigayevo,Kama",
+    status: "COMPLETE"
   },
   {
     name: "Meadow Mari",
@@ -3618,7 +3618,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "nic-GH",
     m: 0,
-    b: "Port Moresby,Lae,Madang",
+    b: "Seredela,Moruf,Mosomduba,Burupmakot,Murwedala,Yebor,Yahukimo,Sirac,Kurima",
     status: "WAITING"
   },
   {
@@ -4398,7 +4398,7 @@ export const europeNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Makhachkala,Derbent,Kaspiysk,Izberbash,Kizlyar,Buynaksk,Khasavyurt,Kurakh,Akhtyn,Khiv,Rutul,Lakskoye,Akhtynsky,Shovkra,Kushtil,Lutkun,Zhil-Kishlak,Khlyut,Khal,Khnov,Khurzhe-Kaya,Kalukhbakhi,Kakhab,Gagar,Novaya Maka,Cheder,Usukhchay,Khurik,Maka,Sirtich,Orta-Stal,Konakh-Kent,Yaragun,Khrabakhi,Khachmas,Fiy,Orak,Magar,Filya,Usug,Uchukh,Kurakhsky,Magaramkentsky,Derbentsky,Kasumkentsky,Suleyman-Stalsky,Akhsy,Khutkhul,Khaykadar,Tsukri-Kent,Khordak",
+    b: "Makhachkala,Derbent,Kaspiysk,Kurakh,Akhtyn,Khiv,Rutul,Lutkun,Usug,Khnov,Orta-Stal,Khachmas,Filya,Dzhaba,Gdym,Gdynk,Kaka,Kaluk,Khkem,Khryug,Midzhakh,Ukhul,Yalak,Zrykh,Ashar",
     status: "COMPLETE"
   },
   {
@@ -4588,8 +4588,8 @@ export const europeNameBases: NameBase[] = [
     max: 14,
     d: "lnrt",
     m: 0,
-    b: "Lisbon,Porto,Belmonte,Amsterdam,Rotterdam,Hamburg,Bordeaux,Bayonne,Curaçao,Suriname,Jamaica,Coimbra,Castelo de Vide,Tomar,Viana do Castelo,Ponte de Lima,Amarante,Braga,Évora,Faro,Sagres,Lagos,Tavira",
-    status: "WAITING"
+    b: "Lisbon,Porto,Belmonte,Amsterdam,Rotterdam,Hamburg,Bordeaux,Bayonne,Curaçao,Suriname,Jamaica,Tomar,Évora,Faro,London,Livorno,Venice,Recife,Kingston,Antwerp,Madrid,Trancoso,Viseu,Bragança,Vila Real,Ferrara",
+    status: "COMPLETE"
   },
   {
     name: "Judeo-Provençal",
@@ -4638,8 +4638,8 @@ export const europeNameBases: NameBase[] = [
     max: 23,
     d: "lnrt",
     m: 0,
-    b: "Barcelona,Girona,Lleida,Tarragona,Sabadell,Terrassa,Mataró,Manresa,Vic,Olot,Puigcerdà,La Seu d'Urgell,Solsona,Balaguer,Tàrrega,Cervera,Badalona,Sant Cugat del Vallès,Granollers,Rubí,Sant Andreu de la Barca,Mollet del Vallès,Pineda de Mar,Vilanova i la Geltrú,Sitges,L'Hospitalet,Santa Coloma de Gramenet,Cornellà,Esplugues,Gavà,Martorell,Parets,Sant Boi,Viladecans",
-    status: "WAITING"
+    b: "Barcelona,Girona,Tarragona,Sabadell,Terrassa,Mataró,Manresa,Vic,Olot,Puigcerdà,La Seu d'Urgell,Solsona,Balaguer,Tàrrega,Cervera,Badalona,Sant Cugat del Vallès,Granollers,Rubí,Sant Andreu de la Barca,Mollet del Vallès,Pineda de Mar,Vilanova i la Geltrú,Sitges,L'Hospitalet,Cornellà,Esplugues,Gavà,Martorell,Parets,Sant Boi,Viladecans",
+    status: "COMPLETE"
   },
   {
     name: "Andalusi Arabic",
@@ -4988,7 +4988,7 @@ export const europeNameBases: NameBase[] = [
     max: 16,
     d: "lnrt",
     m: 0,
-    b: "Mysy,Mazunina,Podgora,Pronina,Pyatino,Yakina,Leninsk,Kudymkar,Inva,Kosa,Kochevo,Zyuzdino,Afanasyevo,Yazva,Upper Lupya,Kama,Myski,Mysinskaya,Mysy selposelenie,Leninsky,Leninskoye,Kudymkarsky",
+    b: "Mysy,Kosa,Kochevo,Zyuzdino,Afanasyevo,Yazva,Upper Lupya,Kama,Lupya",
     status: "WAITING"
   },
   {
@@ -5278,7 +5278,7 @@ export const europeNameBases: NameBase[] = [
     max: 12,
     d: "lnrt",
     m: 0,
-    b: "Tuorpon,Gällivare,Malmberget,Koskullskulle,Hakkas,Ullatti,Tjautjas,Jokkmokk,Porjus,Vuollerim,Kiruna,Arvidsjaur,Luleå,Boden,Jiellovárre,Váhčir,Dundret,Aitik,Nikkaluokta,Ritsem,Laponia",
+    b: "Tuorpon,Jokkmokk,Gällivare,Luleå,Laponia,Sirges,Slakka,Udja,Sjokksjokk,Sirkas,Kaitum,Baste,Luokta-Mávas,Unna Tjerusj,Jåhkågaska,Serri,Sörkaitum,Norrkaitum,Lule",
     status: "WAITING"
   },
   {
@@ -6048,8 +6048,8 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Berezovo,Igrim,Nyaksyolovskoye,Svetly,Saranpaul,Lombovozh,Van-Yugan,Sovetsky,Khanty-Mansiysk,Ushma,Ivdel,Priobye,Oktyabrskoye,Kondinskoye,Surgut,Nizhnevartovsk",
-    status: "WAITING"
+    b: "Berezovo,Igrim,Svetly,Saranpaul,Lombovozh,Sovetsky,Priobye,Kondinskoye,Surgut,Yugorsk,Nyagan,Kogalym,Raduzhny,Langepas,Megion,Uray,Pokachi,Pyt-Yakh,Beloyarsky,Lyantor,Vysoky,Talinka,Andra,Pionersky,Agirish,Malinovsky",
+    status: "COMPLETE"
   },
   {
     name: "Päijänne Tavastia",
@@ -6148,8 +6148,8 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Tartu,Võru,Valga,Põlva,Räpina,Otepää,Antsla,Kanepi,Rõuge,Mõniste,Sõmerpalu,Tsirguliina,Urvaste,Karula,Taheva,Nõo,Elva,Tõrva,Helme,Sangaste",
-    status: "WAITING"
+    b: "Tartu,Võru,Valga,Põlva,Räpina,Otepää,Antsla,Kanepi,Rõuge,Elva,Tõrva,Helme,Sangaste,Mõniste,Sõmerpalu,Urvaste,Karula,Tsirguliina,Luunja,Alatskivi,Kõrveküla,Korneti,Hopa,Alūksne,Mõisaküla",
+    status: "COMPLETE"
   },
   {
     name: "South Vagilsk",
@@ -6188,8 +6188,8 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Tavda,Nizhny Tagil,Verkhnyaya Tura,Chusovaya,Tyumen,Turinsk,Sloboda-Tavda,Baykalovo,Pokrovskoye,Berezovsky,Tagil,Tura",
-    status: "WAITING"
+    b: "Tavda,Chusovaya,Tyumen,Turinsk,Baykalovo,Pokrovskoye,Berezovsky,Tagil,Tura,Ivdel,Serov,Karpinsk,Volchansk,Alapaevsk,Artyomovsky,Rezh,Asbest,Degtyarsk,Mikhailovsk,Pervouralsk,Sysert,Revda,Sosva,Pelim,Kachkanar,Kushva,Lesnoy,Novouralsk,Talitsa,Tugulym",
+    status: "COMPLETE"
   },
   {
     name: "Southern Tavastian",
@@ -6348,8 +6348,8 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Krasnovishersk,Cherdyn,Nyrob,Verkh-Yazva,Parshakova,Antipinskaya,Bychinskaya,Severny Kolchim,Krasny Bereg,Tsepel",
-    status: "WAITING"
+    b: "Cherdyn,Nyrob,Verkh-Yazva,Parshakova,Bychinskaya,Tsepel,Talavol,Ust-Yazva,Vankova,Vaya,Vels,Volynka,Yaborova,Yegorova,Zagovorukha,Zolotanka,Simanova,Sypuchi,Sysoyeva,Rategova,Romanikha,Oralovo,Antipina,Ipatova,Mironova",
+    status: "COMPLETE"
   },
   {
     name: "Ylä-Satakunta",
@@ -6548,8 +6548,8 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Metz,Thionville,Luxembourg,Étain,Longwy,Briey,Audun-le-Tiche,Audun-le-Roman,Sierck-les-Bains,Boulay,Bouzonville,Saint-Avold,Forbach,Sarreguemines,Bitche,Sarrebourg,Lunéville,Nancy,Pont-à-Mousson,Villerupt,Aumetz,Rosport",
-    status: "WAITING"
+    b: "Metz,Thionville,Luxembourg,Étain,Longwy,Briey,Boulay,Bouzonville,Saint-Avold,Forbach,Bitche,Sarrebourg,Lunéville,Nancy,Villerupt,Aumetz,Rosport,Longuich,Riol,Hatzenport,Longkamp,Karden,Kröv,Maring,Noviand,Osann",
+    status: "COMPLETE"
   },
   {
     name: "Paḷḷuezu",
@@ -6758,8 +6758,8 @@ export const europeNameBases: NameBase[] = [
     max: 13,
     d: "",
     m: 0,
-    b: "Barga,Castelnuovo di Garfagnana,Piazza al Serchio,Castiglione di Garfagnana,Pieve Fosciana,Sillano Giuncugnano,Camporgiano,Careggine,Coreglia Antelminelli,Fabbriche di Vergemoli,Fosciandora,Gallicano,Minucciano,Molazzana,San Romano in Garfagnana,Vagli Sotto,Villa Collemandina",
-    status: "WAITING"
+    b: "Barga,Camporgiano,Careggine,Fosciandora,Gallicano,Minucciano,Molazzana,Vagli Sotto,Castelnuovo,Vergemoli,Giuncugnano,Sillano,Fabbriche,Serchio,Garfagnana,Bagni,Borgo,Pescaglia,Coreglia,Castiglione,Apuan,Appennino,Prado,Turrite,Radici",
+    status: "COMPLETE"
   },
   {
     name: "Casalasco",
@@ -6768,8 +6768,8 @@ export const europeNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Casalmaggiore,Casalmorano,Bozzolo,Gussola,Scandolara Ravara,Torricella del Pizzo,Paderno Ponchielli,Voltido,Solarolo Rainerio,Pizzighettone",
-    status: "WAITING"
+    b: "Gussola,Voltido,Rivarolo,Martignana,Spineda,San Giovanni,Cingia,San Martino,Casteldidone,Motta,Solarolo,Torricella,Calvatone,Commessaggio,Marcaria,Piadena,Pomponesco,Sabbioneta,Viadana,Dosolo,Gazzuolo,Tornata,Bozzolo,Scandolara,Drizzona",
+    status: "COMPLETE"
   },
   {
     name: "Puter",

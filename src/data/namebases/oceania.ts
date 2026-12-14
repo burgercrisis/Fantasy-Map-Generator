@@ -258,7 +258,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 10,
     d: "",
     m: 0,
-    b: "Okapa,Goroka,Kainantu,Lufa,Henganofi,Daulo,Asaro,Unggai-Bena,Obura-Wonenara,Kimi,Bamawaga,Polioki,Purosa,E'sira,Kanaviara,Ontenu,Akuna,Gimi,Tupa,Karo,Wanevinti,Yagu,Kamano",
+    b: "Okapa,Purosa,Wanevinti,Lamari,Yani,Kratke,Kamira,Wanitabe,Moke",
     status: "WAITING"
   },
   {
@@ -868,8 +868,8 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Port Moresby,Lae,Madang",
-    status: "WAITING"
+    b: "Nairobi,Mombasa,Moshi,Mbagathi,Korogwe,Morogoro,Tanga,Kilwa,Handeni,Kahe,Tsavo,Makindu,Tabora,Kilossa,Iringa,Lindi,Mingoyo,Bombo,Kisumu,Nakura,Nanyuki,Zanzibar,Colito,Salaam,Kilindoni",
+    status: "COMPLETE"
   },
   {
     name: "Mekeo pidgins",
@@ -898,7 +898,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Port Moresby,Lae,Madang",
+    b: "Moresby,Samarai,Daru,Kiwai,Manumanu,Hanuabada,Tatana,Porebada,Delena,Maiva,Iokea,Kalo,Laloki",
     status: "WAITING"
   },
   {
@@ -1528,7 +1528,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Goroka,Gahuku,Gamiga Village,Kefamo,Masi Village,Asaro,Bena,Uheto,Seigu,Gamusi,Famu",
+    b: "Goroka,Gahuku,Gamiga,Asaro,Seigu,Yaukave,Kami-Seigu,Kama,Fimito,Kotuni,Gehamo,Hogimiyau,Alekano,Mimanalo",
     status: "WAITING"
   },
   {
@@ -1848,8 +1848,8 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Hobart,Launceston,Devonport,Burnie,Ulverstone,Somerset,Wynyard,Smithton,George Town,Scottsdale,Perth,Longford,Deloraine,Sheffield,Latrobe,Queenstown,Strahan,Swansea,Bicheno,St Helens",
-    status: "WAITING"
+    b: "Hobart,Launceston,Devonport,Burnie,Ulverstone,Somerset,Wynyard,Smithton,Scottsdale,Perth,Longford,Deloraine,Sheffield,Latrobe,Queenstown,Strahan,Swansea,Bicheno,St Helens,George,Franklin,Bridport,Campbell,Exeter,Evandale",
+    status: "COMPLETE"
   },
   {
     name: "panyjima",
@@ -1998,7 +1998,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Port Moresby,Lae,Madang",
+    b: "Kudjip,Aviamp,Kiam,Tuman,Wahgi",
     status: "WAITING"
   },
   {

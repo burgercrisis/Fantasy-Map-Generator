@@ -598,7 +598,7 @@ export const southAmericaNameBases: NameBase[] = [
     max: 12,
     d: "lnrt",
     m: 0,
-    b: "Paraguay,Chaco,Boquerón,Filadelfia,Loma Plata,Mariscal Estigarribia,Pozo Colorado,General Eugenio A. Garay,Bañado Santiago,Nueva Asunción",
+    b: "Paraguay,Chaco,Boquerón,Filadelfia,Loma Plata,Asunción,Pesempo'o,Yalve Sanga,Caacupé,Campo Bello,Kanavsa,Efeso,Nazareth,Tarso,Naok Amyep,Campo Largo,Amarillo,Palmeras",
     status: "WAITING"
   },
   {
@@ -738,8 +738,8 @@ export const southAmericaNameBases: NameBase[] = [
     max: 12,
     d: "lnrt",
     m: 0,
-    b: "San José del Guaviare,Guaviare,Meta,Ariari,Guayabero,La Macarena,Vista Hermosa,Granada,Fuente de Oro,San Martín,Castilla la Nueva,San José",
-    status: "WAITING"
+    b: "Guaviare,Meta,Ariari,Guayabero,La Macarena,Granada,San Martín,San José,Hermosa,Castilla,Barrancon,La Fuga,Ceiba,Colorado,Salado,Mocuare,Puerto Rico,Mapiripán,Calamar,Retorno,Miraflores,Lleras,Concordia,Uribe,Mesetas,Acacías",
+    status: "COMPLETE"
   },
   {
     name: "Guajá",
@@ -1098,7 +1098,7 @@ export const southAmericaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Pilbara,Western Australia,Karratha,Roebourne,Port Hedland,Newman,Marble Bar,Nullagine,Yandeyarra,Wickham,Dampier",
+    b: "Pilbara,Karratha,Roebourne,Newman,Marble Bar,Nullagine,Wickham,Dampier,Hedland,Nickol,Cossack,Maitland,Sherlock,Depuch,Balla Balla,Walcott,Harding",
     status: "WAITING"
   },
   {
