@@ -28,8 +28,8 @@ export const africaNameBases: NameBase[] = [
     max: 13,
     d: "lnrt",
     m: 0,
-    b: "Cunene,Kwando-Kubango,Cuando Cubango,Opuwo,Rundu,Katima Mulilo,Ndiyona,Andara,Bagani,Nkurenkuru,Divundu,Shakawe,Mohembo,Seronga,Ghanzi,Maun,Tsumkwe,Omaheke,Gobabis",
-    status: "WAITING"
+    b: "Tsumkwe,Eenhana,Tsintsabis,Okongo,Ovambo,Mpunguvlei,Mangetti,Omtaku,Schmidtsdrif,Platfontein,Rundu,Grootfontein,Maligo,Ookung,Akhwe,Gaub,Neitsas,Leeunes,Omatako,Kameeldoring,Epukiro,Dikundu,KxauEin,Menongue,Cuito,Cuchi,Cuvango,Cuangar,Dirico,Luchares,Cunene,Cubango,Cuando,Caprivi",
+    status: "COMPLETE"
   },
   {
     name: "Ju/'hoan Click",
@@ -48,8 +48,8 @@ export const africaNameBases: NameBase[] = [
     max: 12,
     d: "lnrt",
     m: 0,
-    b: "Kondoa,Manyoni,Babati,Dodoma,Singida,Tabora,Shinyanga,Mwanza,Arusha,Moshi,Kilimanjaro,Dar es Salaam,Morogoro,Iringa,Mbeya,Songwe,Ruvuma,Mtwara,Lindi,Pwani",
-    status: "WAITING"
+    b: "Farkwa,Porobanguma,Kwamtoro,Magambua,Ovada,Gungi,Moto,Gumbu,Sanzawa,Kurio,Msera,Ndoroboni,Bubutole,Mombose,Donse,Bugenika,Gonga,Tumbakose,Khubunko,Makorongo,Maziwa,Chase,Babayu,Kinyamshindo,Mengu,Baaba,Jogolo,Tarkwa,Dinae,Manantu,Wairo,Ilasee,Kondoa",
+    status: "COMPLETE"
   },
   {
     name: "Bemba",
@@ -68,8 +68,8 @@ export const africaNameBases: NameBase[] = [
     max: 13,
     d: "lnrt",
     m: 0,
-    b: "Keren,Asmara,Halhal,Habero,Hagaz,Sela,Asmat,Kerkebet,Elabered,Adi Tekelezan,Geleb,Hamikrang,Afabet,Sabder,Anseba,Fisho,Adulis,Massawa,Ghinda,Foro,Karura,Nakfa",
-    status: "WAITING"
+    b: "Keren,Halhal,Habero,Hagaz,Sela,Asmat,Kerkebet,Elabered,Adi Tekelezan,Geleb,Hamelmalo,Yigiar,Uasentet,Uara,Tognuf,Surto,Selaba Sheib,Saatta,Muscia,Abre,Adi Agos,Adi Hidrum,Debresina,Derkano,Ela Beridi,Hashela,Khasen,Konnu,Matare",
+    status: "COMPLETE"
   },
   {
     name: "Nubian",
@@ -88,8 +88,8 @@ export const africaNameBases: NameBase[] = [
     max: 13,
     d: "lnrt",
     m: 0,
-    b: "Zambezi,Kalabo,Lukulu,Chavuma,Mwinilunga,Kabompo,Solwezi,Luena,Luau,Lumbala,Moxico,Luchazes,Cameia,Luacano,Leua,Camanongue,Cazombo,Luso",
-    status: "WAITING"
+    b: "Zambezi,Chavuma,Kabompo,Mwinilunga,Lukulu,Kalabo,Chinyingi,Mufumbwe,Manyinga,Mushindamo,Ikelenge,Mize,Kasempa,Kaoma,Lukanga,Solwezi,Chitokoloki,Ngambo,Ntambu,Sakalunda,Muyumbo,Chizela,Kangombe,Lusaka,Chilombo",
+    status: "COMPLETE"
   },
   {
     name: "Lugbara",
@@ -108,8 +108,8 @@ export const africaNameBases: NameBase[] = [
     max: 13,
     d: "lnrt",
     m: 0,
-    b: "Asosa,Bambasi,Kurmuk,Homosha,Menge,Sherkole,Dibate,Bulen,Mankush,Meti,Koncho,Tongo,Yaso",
-    status: "WAITING"
+    b: "Asosa,Bambasi,Kurmuk,Homosha,Menge,Sherkole,Dibate,Bulen,Mankush,Meti,Koncho,Tongo,Yaso,AdisAlem,Alimu,Bamibasi,Bilidigilu,DebireZeyit,FelegeSelam,GelgelBeles,GeneteMariam,HoreAzahab,Kamishi,Manibuk,Soge,Maiyu,Fadashi,Undulu,BelejeGonfoye,Wabosh,Metehara,Gambella,NifroGebeya,InziShederia",
+    status: "COMPLETE"
   },
   {
     name: "Lunda",
@@ -118,8 +118,8 @@ export const africaNameBases: NameBase[] = [
     max: 13,
     d: "lnrt",
     m: 0,
-    b: "Mwinilunga,Kolwezi,Lubumbashi,Dundo,Saurimo,Lucapa,Muconda,Cacolo,Kambove,Likasi,Mwene-Ditu,Zambezi,Kabompo,Solwezi,Dilolo,Chitato,Cuango,Cuilo,Lubalo",
-    status: "WAITING"
+    b: "Mwinilunga,Dundo,Saurimo,Lucapa,Muconda,Cacolo,Zambezi,Kabompo,Solwezi,Dilolo,Chitato,Cuango,Cuilo,Chavuma,Ikelenge,Musumba,Lualaba,Kahemba,Kazembe,Luapula,Moxico,Kanongesha,Ishindi,Kasai,Katanga",
+    status: "COMPLETE"
   },
   {
     name: "Wobe",
@@ -128,8 +128,8 @@ export const africaNameBases: NameBase[] = [
     max: 13,
     d: "lnrt",
     m: 0,
-    b: "Man,Danane,Guiglo,Facobly,Kouibly,Biankouma",
-    status: "WAITING"
+    b: "Man,Danane,Guiglo,Facobly,Kouibly,Biankouma,Bangolo,Duekoue,Blolequin,Tai,Toulepleu,ZouanHounien,Sipilou,Logouale,Kahade,Keibly,Nizahon,Sakre,Zro,Siebly,Sedazo,Tobly,Batieble,Nidrou,Totrodrou,Poumbly,Bahibly,Koulayere,Souebly",
+    status: "COMPLETE"
   },
   {
     name: "Buwal",
@@ -138,8 +138,8 @@ export const africaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Mokolo,Mora,Koza,Meri,Bourrha,Kalfou,Limani,Kolofata,Tokombere,Kerawa,Ziver,Hitawa,Buwal,Gadala,Bourha,Maroua,Gazawa,Fotokol",
-    status: "WAITING"
+    b: "Gadala,Bariki,Magaway,Majam,Yoldeo,Hodango,Zived,Zamay,GawarWinde,Mokolo,Maroua,Mora,Koza,Meri,Bourrha,Kalfou,Limani,Kolofata,Tokombere,Kerawa,Ziver,Hitawa,Bourha,Gazawa,Fotokol",
+    status: "COMPLETE"
   },
   {
     name: "Bulu",
@@ -148,8 +148,8 @@ export const africaNameBases: NameBase[] = [
     max: 12,
     d: "lnrt",
     m: 0,
-    b: "Ebolowa,Mvengole,Sangmélima,Djoum,Mintom,Meyomessala,Biwanga,Nko'ovet,Mvengue,Abong-Mbang,Dimako,Moloundou,Yokadouma,Nguelemendouka,Bebeng,Nkolnganga,Nzengue,Nkoulou,Nkongsamba",
-    status: "WAITING"
+    b: "Ebolowa,Mvengole,Sangmélima,Djoum,Mintom,Meyomessala,Biwanga,Nko'ovet,Mvengue,Abong-Mbang,Dimako,Moloundou,Yokadouma,Bebeng,Nkolnganga,Nzengue,Nkoulou,Nkongsamba,Bengmbis,AkomII,Nyamfende,Lolodorf,Meyo,Kribi,Campo",
+    status: "COMPLETE"
   },
   {
     name: "Bushong",
@@ -158,8 +158,8 @@ export const africaNameBases: NameBase[] = [
     max: 13,
     d: "lnrt",
     m: 0,
-    b: "Mweka,Kananga,Mbuji-Mayi,Lusambo,Ilebo,Tshikapa,Dekese,Demba,Dibaya,Ndesha,Mushitu,Maluk,Bokila,Ngombe",
-    status: "WAITING"
+    b: "Mweka,Kananga,Mbuji-Mayi,Lusambo,Ilebo,Tshikapa,Dekese,Demba,Ndesha,Mushitu,Maluk,Bokila,Ngombe,Luebo,Luiza,Kazumba,Dimbelenge,Kamonia,Bakuba,Mushenge,Bakwa,Bena,Mutoto,Lubanga,Lukonga,Ndekesha,Mikalayi,Katende,Kakenenge,Tshikula,Bulape,Katoka",
+    status: "COMPLETE"
   },
   {
     name: "Bwela",
@@ -168,8 +168,8 @@ export const africaNameBases: NameBase[] = [
     max: 13,
     d: "lnrt",
     m: 0,
-    b: "Lisala,Bumba,Bwamanda,Boso,Mobeka",
-    status: "WAITING"
+    b: "Lisala,Bobila,Bosamboda,Bosangu,Ngbaka,Epesa,Lingobo,Mbelo,Sambo,Bubende,Bodumbala,Ebongo,Mika,Likomou,Mbonzo,Bagenza,Kalagba,Mondingili,Ndeke,Bongombo,Popolo,Kuluki,Wanga,Gbete,Matindoa,Sanoa,Koba,Lima,Libondo,Kwala,Mbwana,Bianza,Nzwana,Bongbaka",
+    status: "COMPLETE"
   },
   {
     name: "Buyu",
@@ -178,8 +178,8 @@ export const africaNameBases: NameBase[] = [
     max: 13,
     d: "lnrt",
     m: 0,
-    b: "Kabambare,Kasongo,Kalemie,Moba,Baraka,Fizi,Kigoma",
-    status: "WAITING"
+    b: "Kabambare,Kasongo,Kalemie,Moba,Baraka,Fizi,Kindu,Bukavu,Uvira,Punia,Kailo,Shabunda,Nyunzu,Kongolo,Kalima,Kampene,Kibombo,Lubutu,Walungu,Kamituga,Idjwi,Kabalo,Manono,Pangi,Namoya",
+    status: "COMPLETE"
   },
   {
     name: "Cameroonian Pidgin",
@@ -188,8 +188,8 @@ export const africaNameBases: NameBase[] = [
     max: 13,
     d: "lnrt",
     m: 0,
-    b: "Bamenda,Douala,Yaounde,Limbe,Buea,Kumba,Nkongsamba,Bafoussam,Mamfe",
-    status: "WAITING"
+    b: "Bamenda,Douala,Yaounde,Limbe,Buea,Kumba,Nkongsamba,Bafoussam,Mamfe,Garoua,Maroua,Bertoua,Ebolowa,Kribi,Kumbo,Loum,Foumban,Tiko,Wum,Mbalmayo,Dschang,Sangmélima,Yabassi,Bafia,Edéa",
+    status: "COMPLETE"
   },
   {
     name: "Basaa",
@@ -208,8 +208,8 @@ export const africaNameBases: NameBase[] = [
     max: 13,
     d: "lnrt",
     m: 0,
-    b: "Billiri,Kaltungo,Akko,Shongom,Kalmai,Banganje,Tanglang,Tal,Todi,Tudu Kwaya,Bare,Ayaba,Baganje,Kulkul,Lamugu,Landongor,Sikirit,Shela,Sansani,Pandinkude",
-    status: "WAITING"
+    b: "Billiri,Kaltungo,Akko,Shongom,Kalmai,Banganje,Tanglang,Tal,Todi,Tudu Kwaya,Bare,Ayaba,Baganje,Kulkul,Lamugu,Landongor,Sikirit,Shela,Sansani,Pandinkude,Labepit,Lakalkal,Pokuli,Popandi,Pokwangli,Pandi kamio,Lanshi daji,Sabon layi",
+    status: "COMPLETE"
   },
   {
     name: "Dangaleat",
@@ -218,8 +218,8 @@ export const africaNameBases: NameBase[] = [
     max: 12,
     d: "lnrt",
     m: 0,
-    b: "Mongo,Migami,Melfi,Bitkine,Lere,Mangalme,Absoun",
-    status: "WAITING"
+    b: "Mongo,Migami,Melfi,Bitkine,Lere,Mangalme,Absoun,BangBang,Korbo,Barlo,Adougoul,Korlongo,Bartha,Chinguil,Eref,Bitchotchi,KoukaMargni,Mawa,Goguimi,AliDinar,Mokofi,Amkourouma,Baro,Niergui,Delep,Katalok,Daguil,Zane,Malakondjo,BaraSorki",
+    status: "COMPLETE"
   },
   {
     name: "Adeni Arabic",
@@ -278,8 +278,8 @@ export const africaNameBases: NameBase[] = [
     max: 18,
     d: "lnrt",
     m: 0,
-    b: "San Antonio de Palé,Mabana,Aual,Anganchi",
-    status: "WAITING"
+    b: "SanAntonio,Palé,Mabana,Aual,Anganchi,Toto,Quioveo,Pot,Tortuga,Santarém,Pagalú,SanJuan,SanPedro,Santacruz,Matubana,Annobón,Francos,Mazafin,Anganyi,Malabo,Bata,StAntony,SaoAntonio,Apenanaix,Quepuchin,Mol",
+    status: "COMPLETE"
   },
   {
     name: "Forro Creole",
@@ -298,8 +298,8 @@ export const africaNameBases: NameBase[] = [
     max: 15,
     d: "lnrt",
     m: 0,
-    b: "Santo António,Sundy,Porto Real,Bela Vista,Ilhéu Bom Bom",
-    status: "WAITING"
+    b: "Santo António,Sundy,Real,Bela Vista,BomBom,Aeroporto,Belo Monte,Bom Viver,Hospital Velho,Nova Estrela,Picão,Portinho,Praia Inhame,Santa Rita,São Joaquim,Terreiro Velho,Bombom,Futuro,Neves Ferreira,Paciencia,Ponta Fonte,Ribeira Ize,Ureca,Rosa,Caroço,Tinhosa Grande,Tinhosa Pequena",
+    status: "COMPLETE"
   },
   {
     name: "Bassa",
@@ -328,8 +328,8 @@ export const africaNameBases: NameBase[] = [
     max: 10,
     d: "lnrt",
     m: 0.1,
-    b: "Kenyi,Gindu,Fei,Hogyeng,Gyeng,Taha,Fogyang,Kongo,Gidam,Gidum Dutse,Fohyoroh,Ghigemsoh",
-    status: "WAITING"
+    b: "Kenyi,Gindu,Fei,Hogyeng,Gyeng,Taha,Fogyang,Kongo,Gidam,Gidum,Fohyoroh,Ghigemsoh,Gigemso,Fohkiang,Foyoro,Gigemsa,Fai,Fukoi,Fungo,Jenye,Genye,Kurata,Kabara,Kutaho,Kukyer",
+    status: "COMPLETE"
   },
   {
     name: "Zhoa",
@@ -338,8 +338,8 @@ export const africaNameBases: NameBase[] = [
     max: 12,
     d: "lnrt",
     m: 0,
-    b: "Zhoa,Weh,Esu,Fungom,Abar,Mekaf,Kumfutu,Munka,Ngun,Imo,Ipalim,Cha,A,Koshin,Ise,Kung,Buu,Marshi,Misong,Biyah,Gayama,Nyos,Isong,Munkep,Munkeng,Yemngeh,Akang,Kuk",
-    status: "WAITING"
+    b: "Zhoa,Weh,Esu,Fungom,Abar,Mekaf,Kumfutu,Munka,Ngun,Imo,Ipalim,Cha,Koshin,Ise,Kung,Buu,Marshi,Misong,Biyah,Gayama,Nyos,Isong,Munkep,Munkeng,Yemngeh,Akang,Kuk",
+    status: "COMPLETE"
   },
   {
     name: "Nara",
@@ -348,8 +348,8 @@ export const africaNameBases: NameBase[] = [
     max: 7,
     d: "lnrt",
     m: 0.1,
-    b: "Barentu,Tauda,Dedda,Cona,Mogolo,Haykota,Bisha,Alegada,Augana,Daghilo,Kofa Arenku,Arada Tarkina,Lemesa,Tokombia,Shambuqo,Tessenei,Haikota,Agordat,Akurdet",
-    status: "WAITING"
+    b: "Barentu,Tauda,Dedda,Mogolo,Haykota,Bisha,Alegada,Augana,Daghilo,Lemesa,Haikota,Agordat,Akurdet,Badme,Forto,Gogne,Mensura,Omhajer,Molki,Aredda,Aderde,Augaro,Bibinna,Ghirme,Jurna,MayLam,Qarya,Golij,Guluy,Teseney",
+    status: "COMPLETE"
   },
   {
     name: "Sucite",
@@ -378,8 +378,8 @@ export const africaNameBases: NameBase[] = [
     max: 13,
     d: "lnrt",
     m: 0,
-    b: "Gathuk,Gandok,Garong,Saraf Aj-Jaamous,Talodi,Garme,Asheron,Aceron,Achurun,Um Sirdiba,Kologoi,Angulo,Tullushi,Kadugli,Dilling,Tagoi,Tegali,Katcha,Heiban,Eliri,Lafofa,Tumtum,Delami,Teisei,Abu Jubeiha,Bamako,Ségou,Mopti,Djenné,Timbuktu,Gao,Kayes,Koulikoro,Sikasso,Kidal,Ménaka,Taoudenit",
-    status: "WAITING"
+    b: "Kadugli,Dilling,Talodi,Heiban,Tagoi,Tegali,Katcha,Eliri,Lafofa,Tumtum,Delami,Teisei,AbuJubeiha,Lagawa,Buram,UmDulu,Seraf,Tangal,Nagorban,Tura,Limon,Kauda,Julud,Karko,Tullishi,Moro,Gathuk,Gandok,Garong,Tocho,Lumun,Ngile,Tasomi,Tuwal",
+    status: "COMPLETE"
   },
   {
     name: "Adara",
@@ -418,8 +418,8 @@ export const africaNameBases: NameBase[] = [
     max: 17,
     d: "lnrt",
     m: 0,
-    b: "Biltine,Am Zoer,Iriba,Wadi Fira,Goz Beida,Abeche,Abdi,Bir Kedde,Magrane,Mata,Koundoul,Gurda,Woda'a,Fafa,Abu Daza,Magrur,Bara",
-    status: "WAITING"
+    b: "Biltine,Am Zoer,Iriba,Wadi Fira,Mata,Abdi,Guéréda,Matadjana,Arada,Kolonga,Sirim Birke,Ourba,Tiné Djagaraba,Mangalme,Bahai,Kalaït,Tiné,Ziziep,Zouma,Tamsigin,Meni,Kelki,Oum Chalouba,Teriba,Andoulbin",
+    status: "COMPLETE"
   },
   {
     name: "Doghose",
@@ -448,8 +448,8 @@ export const africaNameBases: NameBase[] = [
     max: 12,
     d: "lnrt",
     m: 0,
-    b: "Afade,Bodo,Fotokol,Makari,Kousseri,Maroua,Ngala",
-    status: "WAITING"
+    b: "Makari,LogoneBirni,Kousseri,Fotokol,Bodo,Biamo,Goura,Waza,Zina,Blangoua,Darak,Goulfey,HileAlifa,Maltam,Woulki,Mazera,Ngame,Madiako,Hinale,KalaKafra,ElBirke,Lahai,Ngodeni,Ngala,Kerawa,Gamboru,Bama,Dikwa,Monguno",
+    status: "COMPLETE"
   },
   {
     name: "Afar",
@@ -458,8 +458,8 @@ export const africaNameBases: NameBase[] = [
     max: 13,
     d: "lnrt",
     m: 0,
-    b: "Djibouti,Assab,Semera,Asaita,Dubti,Awash,Gewane,Chifra,Mile,Eli Dar,Dupti,Ali Sabieh,Tadjourah,Obock,Dikhil,Massawa",
-    status: "WAITING"
+    b: "Semera,Asaita,Dubti,Awash,Gewane,Chifra,Mile,Elidar,Berahile,Afdera,Alele Sulula,Alelo,Logiya,Melka Werer,Sabure,Bure,Dobi,Dichoto,Dalifagi,Telalak,Erebti,Kunoba,Megale,Koneba,Bidu,Amibara,Awash Fentale,Dulecha,Argoba,Abida,Golina,Ewa,Teru,Yalo,Awra,Hadele Ele,Sumu Robi,Dawe",
+    status: "COMPLETE"
   },
   {
     name: "Bura",
@@ -468,8 +468,8 @@ export const africaNameBases: NameBase[] = [
     max: 12,
     d: "lnrt",
     m: 0,
-    b: "Biu,Askira,Uba,Shani,Kogu,Maiduguri,Damboa,Chibok,Gwoza,Monguno,Dikwa,Bama,Konduga,Mafa,Magumeri,Gubio,Kukawa,Mallam Fatori,Abadam,Mobbar,Ngala",
-    status: "WAITING"
+    b: "Biu,Askira,Uba,Shani,Kogu,Buratai,Miringa,Garubula,Kenken,Dugja,Yawi,Gur,Waka,Tabra,Palma,Zira,Dadin Kowa,Sakwa,Kwajjafa,Kwaya Bura,Azare,Marama,Kwaya Kusar,Lassa,Dille,Ngulde",
+    status: "COMPLETE"
   },
   {
     name: "Cakfem-Mushere",
@@ -568,18 +568,18 @@ export const africaNameBases: NameBase[] = [
     max: 13,
     d: "lnrt",
     m: 0,
-    b: "Monrovia,Buchanan,Harper,Greenville,Cape Palmas,Grand Cess,Sinoe",
-    status: "WAITING"
+    b: "Monrovia,Buchanan,Harper,Greenville,GrandCess,Sinoe,Barclayville,Sasstown,Garraway,Bleebo,Bolloh,Buah,Dorbor,Dweh,Fenetoe,Forpoh,Gee,Kpi,LowerJloh,Nrokwia,Trenbo,UpperJloh,Webado,Wlogba,Pleebo,Karluway,Gwelekpoken,Nyorken,Whojah,FishTown,Robertsport",
+    status: "COMPLETE"
   },
   {
     name: "Liberian Pidgin English",
     i: 667,
-    min: 25,
-    max: 50,
+    min: 3,
+    max: 13,
     d: "lnrt",
     m: 0.1,
-    b: "Monrovia,Buchanan,Harper,Greenville,Gbarnga,Kakata,Voinjama,Zwedru,Robertsport",
-    status: "WAITING"
+    b: "Monrovia,Buchanan,Harper,Greenville,Gbarnga,Kakata,Voinjama,Zwedru,Robertsport,Barclayville,Sasstown,Garraway,Pleebo,Karluway,FishTown,Ganta,Sanniquellie,Tubmanburg,Zorzor,Foya,Kolahun,Bensonville,Harbel,Careysburg,ClayAshland,Edina,Marshall,Palala,Paynesville,RiverCess,Sacleipea,Tuzon,Virginia,Yekepa,Bopolu,Firestone",
+    status: "COMPLETE"
   },
   {
     name: "Fur",
@@ -638,8 +638,8 @@ export const africaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Damongo,Bowena,Yazori,Langantere,Murugu",
-    status: "WAITING"
+    b: "Damongo,Bowena,Yazori,Langantere,Murugu,Busunu,Larabanga,Mognori,Baso,Bidima,Frago,Grupe,Kabanpe,Kananto,Kbolebi,Kebiesu,Kpiri,Mepeasam,Nabori,Puil,Siyayire,Supuni,Yipala,Achubunyur,Bonyanto,Jonokoponto,Kanato,Kapambe,Lankatere,Soalepe,Sumpini,Gbroto,Janfaru,Kojope,Kukunde",
+    status: "COMPLETE"
   },
   {
     name: "Saari",
@@ -668,8 +668,8 @@ export const africaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Heiban,Kadugli,Otoro,Umm Heitan,Shwai,Katcha,Dilling",
-    status: "WAITING"
+    b: "UmmHeitan,Kadugli,Kauda,Dilling,Heiban,Talodi,Delami,Abri,Lagawa,Laggori,Shatt,Temein,Keiga,Jirru,Tese,Tulishi,Miri,Kanga,Tumma,Krongo,Tumtum,Katla,Tima,Julud,Tegali,Tagom,Turjok,Eliri,Masakin,Dagig,Tocho,Lumun,Tekeim",
+    status: "COMPLETE"
   },
   {
     name: "Sighu",
@@ -684,12 +684,12 @@ export const africaNameBases: NameBase[] = [
   {
     name: "Siwu",
     i: 710,
-    min: 25,
-    max: 26,
+    min: 3,
+    max: 12,
     d: "lnrt",
     m: 0,
-    b: "Todzi,Odomi,Mempeasem,Sokpoo,Adokor,Kumasi,Ashiambi,Huyeasem,Hohoe",
-    status: "WAITING"
+    b: "Todzi,Odomi,Mempeasem,Sokpoo,Adokor,Kumasi,Ashiambi,Huyeasem,Hunyasem,Awubeame,Tsito,Atebubu,Kube,Ogagen,Dayi,Kawu,Akpafu,Lolobi,Santrokofi,Nkonya,Likpe,Bowiri,Buem,Jasikan,Kunja",
+    status: "COMPLETE"
   },
   {
     name: "Southeast Ijo",
@@ -728,8 +728,8 @@ export const africaNameBases: NameBase[] = [
     max: 13,
     d: "lnrt",
     m: 0,
-    b: "Oum Jeniba,Tahla,Zrarda,Talsint,Sidi Ali,Guigou,Boulemane,El Mers,Skoura-Mdaz,Serghina,Midelt",
-    status: "WAITING"
+    b: "Tahla,Talsint,Sidi Ali,Guigou,Boulemane,El Mers,Skoura-Mdaz,Serghina,Midelt,Missour,Outat El Haj,Taza,Sefrou,Imouzzer,Figuig,Errachidia,Rich,Bouarfa,Gourrama,Tichoukt,Azrou,Ifrane,Tazrout,Tamezzart,Ain Nokra",
+    status: "COMPLETE"
   },
   {
     name: "Aizi",
@@ -748,8 +748,8 @@ export const africaNameBases: NameBase[] = [
     max: 13,
     d: "lnrt",
     m: 0,
-    b: "Yimlawo,Gusa,Shonke,Berehet,Khayr Amba,Melka Jilo,Aliyu Amba,Metehara,Shewa Robit,Abdelager,Akiager,Goze,Hudad,Kilegirma,Meriye,Teyo,Tolaha,Ankober",
-    status: "WAITING"
+    b: "Shonke,Tolaha,Aliyu Amba,Ankober,Berehet,Khayr Amba,Shewa Robit,Metehara,Yimlawo,Gusa,Melka Jilo,Abdelager,Akiager,Goze,Hudad,Kilegirma,Meriye,Teyo,Takwar,Tsakolu,Zehonka,Kimbibit,Lenchuager,Afre,Abbule Arada,Gacheni,Channo,Warkamba,Robit Goze,Metekleya,Mafud",
+    status: "COMPLETE"
   },
   {
     name: "Bube",
@@ -938,8 +938,8 @@ export const africaNameBases: NameBase[] = [
     max: 12,
     d: "lnrt",
     m: 0,
-    b: "Dongola,Wadi Halfa,Kom Ombo,Korosko,Sukkot,Abu Simbel,Aswan,Kerma,New Halfa",
-    status: "WAITING"
+    b: "Wadi Halfa,Kom Ombo,Korosko,Sukkot,Abu Simbel,Kerma,New Halfa,Burgeg,Absambal,Qasr Ibrim,Aniba,Dakka,Debod,Mirgissa,Serra,Tumas,Faras,Qustul,Sayala,Meinarti,Sesebi,Soleb,Azzaza,Tabo,Abu Fatma",
+    status: "COMPLETE"
   },
   {
     name: "Bila",
@@ -948,8 +948,8 @@ export const africaNameBases: NameBase[] = [
     max: 13,
     d: "lnrt",
     m: 0,
-    b: "Mambasa,Nia-Nia,Epulu,Biakato,Bunia,Komanda,Marabo,Bogoro",
-    status: "WAITING"
+    b: "Mambasa,Nia Nia,Epulu,Biakato,Bunia,Komanda,Marabo,Bogoro,Lolwa,Wamba,Bafwasende,Irumu,Banalia,Buta,Mandima,Banana,Bandisende,Nduye,Molokay,Badengaido,Salate,Bapere,Walese Dese,Walese Karo,Bombo,Bakwanza,Bandaka,Babila",
+    status: "COMPLETE"
   },
   {
     name: "Bena",
@@ -968,8 +968,8 @@ export const africaNameBases: NameBase[] = [
     max: 13,
     d: "lnrt",
     m: 0,
-    b: "Kongola,Sibbinda,Lizauli,Singalamwe,Imusho,Mutomena",
-    status: "WAITING"
+    b: "Kongola,Sibbinda,Lizauli,Singalamwe,Imusho,Mutomena,Katima,Sesheke,Makanga,Sinjembela,Bukalo,Chinchimane,Ibbu,Kabbe,Lisikili,Luhonono,Nakabolelwa,Ngoma,Sangwali,Linyanti,Judea,Lyaboloma,Zambezi,Caprivi,Kwando",
+    status: "COMPLETE"
   },
   {
     name: "Sinyar",
@@ -988,8 +988,8 @@ export const africaNameBases: NameBase[] = [
     max: 13,
     d: "lnrt",
     m: 0,
-    b: "Gorouol,Tera,Anzourou,Say,Niamey,Tillaberi",
-    status: "WAITING"
+    b: "Gorouol,Tera,Anzourou,Say,Niamey,Tillaberi,NamariGoungou,Diagourou,Kokorou,Mehana,Bibiyergou,Dessa,Kourteye,Sakoira,Sinder,OuroGueladjo,Tamou,Makalondi,Torodi,Dingazi,Ouallam,Simiri,Tondikiwindi,Tagazar,Banibangou,Bankilare,Ayerou,Inates,Abala,Sanam,Filingue,Imanan,Kourfeye,Tondikandia,Dargol,Gotheye,Bitinkodji,Dantchandou,Hamdallaye,Karma,Kirtachi,Kollo",
+    status: "COMPLETE"
   },
   {
     name: "Surbakhal",
@@ -1008,8 +1008,8 @@ export const africaNameBases: NameBase[] = [
     max: 17,
     d: "lnrt",
     m: 0,
-    b: "Bardaï,Zouar,Faya-Largeau,Murzuq,Sabha,Ghat,Ubari,Aouzou,Zoumri,Yebbibou,Gouro,Tin-Tarak,Tchoumeri,Archei",
-    status: "WAITING"
+    b: "Bardaï,Zouar,Faya-Largeau,Murzuq,Sabha,Ubari,Aouzou,Zoumri,Yebbibou,Gouro,Archei,Yebissoma,Goubonne,Zouarké,Maro-Ogui,Wour,Taou,Madigué,Kouribougoudi,Oumou,Guizendo,Miski,Goumour,Acheda,Aderke",
+    status: "COMPLETE"
   },
   {
     name: "Tondi Songway Kiini",
@@ -1028,8 +1028,8 @@ export const africaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0.1,
-    b: "Sukur,Sakun,Sakwun,Damai Kasa,Damai Sama,Giwa Higgi,Gubla,Jelang,Kurang,Mafer,Magar,Mildo Shalmi,Mildo Vapura,Muduvu,Ndalmi,Rugudum,Wakara,Wula Mango,Silir,Madagali,Gwoza,Michika,Mubi",
-    status: "WAITING"
+    b: "Sukur,Damai Kasa,Damai Sama,Giwa Higgi,Gubla,Jelang,Mafer,Magar,Muduvu,Ndalmi,Rugudum,Wakara,Wula Mango,Silir,Gwoza,Michika,Mubi,Humzu,Tuksu,Tokya,Kwashinahu,Taula,Dungom,Dalak,Midala,Gwassa,Dzuvok,Gwafak,Daza",
+    status: "COMPLETE"
   },
   {
     name: "Bacama",
@@ -1088,8 +1088,8 @@ export const africaNameBases: NameBase[] = [
     max: 12,
     d: "lnrt",
     m: 0,
-    b: "Lilongwe,Blantyre,Zomba,Mangochi,Machinga,Balaka,Nkhotakota,Salima,Ntchisi,Dedza,Thyolo,Mulanje,Chiradzulu,Nsanje,Phalombe",
-    status: "WAITING"
+    b: "Lilongwe,Blantyre,Nkhotakota,Salima,Ntchisi,Dedza,Chiradzulu,Kasungu,Mchinji,Dowa,Ntcheu,Katete,Chadiza,Chipata,Kasenengwa,Chipangali,Vubwi,Sinda,Chasefu,Tete,Lichinga,Moatize,Angónia,Tsangano,Macanga",
+    status: "COMPLETE"
   },
   {
     name: "Tetela",
@@ -1118,8 +1118,8 @@ export const africaNameBases: NameBase[] = [
     max: 13,
     d: "lnrt",
     m: 0,
-    b: "Menaka,Inekar,Talataye,Ansongo,Gao,Kidal,Timbuktu",
-    status: "WAITING"
+    b: "Menaka,Inekar,Talataye,Ansongo,Gao,Kidal,Timbuktu,Bourem,Taboye,Tarkint,Bamba,Gossi,Ber,Lafia,Tessit,Tin Hama,Ouattagouna,Bara,Bourra,Tin-Essako,Tessalit,Abeibara,Boghassa,Tidermene,Alata",
+    status: "COMPLETE"
   },
   {
     name: "Tonga Malawi",
@@ -1128,7 +1128,7 @@ export const africaNameBases: NameBase[] = [
     max: 13,
     d: "lnrt",
     m: 0,
-    b: "Nkhata,Karonga,Chintheche,Mzimba,Tukombo,Kande,Bandawe,Usisya,Rumphi,Luweya,Viphya,Dwambazi,Zilakoma,Malengamzoma,Fukamapiri,Mazembe,Mbamba",
+    b: "Nkhata,Chintheche,Tukombo,Bandawe,Usisya,Dwambazi,Mbamba",
     status: "WAITING"
   },
   {
@@ -1138,7 +1138,7 @@ export const africaNameBases: NameBase[] = [
     max: 13,
     d: "lnrt",
     m: 0,
-    b: "Nakwenda,Kwemba,Likemwa,Samisisi,Malabwe,Sesheke,Kazungula,Makusi,Kachansi,Imukusi,Katima Mulilo,Lubuta,Kachikau,Parakarungu,Satau,Kavimba,Livingstone,Victoria Falls,Rundu,Grootfontein,Mongu,Senanga,Kaoma,Lusaka,Choma,Mpulungu,Kawambwa,Mporokoso,Chinsali,Kasama,Mpika,Nakonde",
+    b: "Sesheke,Kazungula,Katima Mulilo,Nakwenda,Kwemba,Likemwa,Nawinda,Samisisi,Malabwe,Makusi,Sikubi,Itenge,China Chilao,China Luhani,Zambezi,Linyanti,Chobe,Kwando,Mulobezi,Bulozi",
     status: "WAITING"
   },
   {
@@ -1148,8 +1148,8 @@ export const africaNameBases: NameBase[] = [
     max: 12,
     d: "lnrt",
     m: 0,
-    b: "Voinjama,Zorzor,Tubmanburg,Robertsport,Brewerville,Monrovia,Foya,Kolahun,Salayea",
-    status: "WAITING"
+    b: "Voinjama,Zorzor,Foya,Kolahun,Salayea,Vahun,Quardu,Lukameh,Wahasa,Waum,Tengia,Roberts,Bopolu,Gbarma,Gounwolaila,Koninga,Belleh,Bokomu,Dowein,Klay,Senjeh,Suehn,Mecca,Garwula,Golakonneh,Porkpa,Tewor,Commonwealth",
+    status: "COMPLETE"
   },
   {
     name: "Soninke",
@@ -1188,8 +1188,8 @@ export const africaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Parakou,Kandi,Bembereke,Natitingou,Djougou,Bassila,Tchaourou,Nikki,Malanville,Karimama",
-    status: "WAITING"
+    b: "Parakou,Kandi,Bembereke,Natitingou,Djougou,Bassila,Tchaourou,Nikki,Malanville,Karimama,Gaya,Banikoara,Segbana,Gogounou,Kalalé,Pèrèrè,N'Dali,Sinendé,Kouandé,Cobly,Boukombé,Materi,Kérou,Argungu,Yauri,Gwandu",
+    status: "COMPLETE"
   },
   {
     name: "Jerba Berber",
@@ -1198,8 +1198,8 @@ export const africaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Ajim,Houmt Souk,Midoun,Guellala,El May,Mezraya,Sedouikech",
-    status: "WAITING"
+    b: "Ajim,Houmt Souk,Midoun,Guellala,El May,Mezraya,Sedouikech,Cedriane,Mahboubine,Srandi,Khenansa,Aghir,Taguermess,Temlel,Ouallagh,Tghala,Erriadh,Hara Sghira,Sidi Mahrez,Ghizen,Tezdaine,Wersighen,Fatou,Mellita,Robbana",
+    status: "COMPLETE"
   },
   {
     name: "South Oran-Figuig Berber",
@@ -1208,8 +1208,8 @@ export const africaNameBases: NameBase[] = [
     max: 14,
     d: "lnrt",
     m: 0,
-    b: "Figuig,Beni Ounif,Béchar,Aïn Sefra,Mecheria,Naama",
-    status: "WAITING"
+    b: "Figuig,Beni Ounif,Béchar,Mecheria,Taghit,Igli,Beni Abbès,Ouakda,Lahmar,Boukais,Moghrar,Chellala,Asla,Sfissifa,Tiout,Mazzer,Boussemghoun,Ain Sfisifa,Fendi,Barrbi,Mougheul,Iznayen,Ait Amar,Ait Addi,Ait Lamiz",
+    status: "COMPLETE"
   },
   {
     name: "Tawellemmet",
@@ -1218,7 +1218,7 @@ export const africaNameBases: NameBase[] = [
     max: 13,
     d: "lnrt",
     m: 0,
-    b: "Abalak,Tanout,Tahoua,Agadez,Menaka,Ansongo,Gao,Ingal,Maradi,Tillaberi,Niamey",
+    b: "Abalak,Tanout,Tahoua,Agadez,Ingal,Dogondoutchi,Arlit,Aderbissinat,Dabaga,Tchirozérine",
     status: "WAITING"
   },
   {
@@ -1238,8 +1238,8 @@ export const africaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Divo,Lakota,Guitry,Yocoboué,Lauzoua,Zikisso",
-    status: "WAITING"
+    b: "Divo,Lakota,Guitry,Yocoboue,Lauzoua,Zikisso,Hire,Fresco,Sassandra,Gueyo,Vavoua,Gagnoa,Grand Lahou,Jacqueville,Niambézaria,Goudouko,Gagore,Djidji,Dairo,Didizo,Tagbo,Celiboua,Gagoue,Kpadagnoa,Gbassepe,Chiepo,Labodougou,Kokolilie,Kazereberi,Gbelie,Dacouritro",
+    status: "COMPLETE"
   },
   {
     name: "Doko",
@@ -1288,8 +1288,8 @@ export const africaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Rumbek,Yirol,Gogrial,Aweil,Bor,Twic,Bentiu",
-    status: "WAITING"
+    b: "Rumbek,Yirol,Gogrial,Aweil,Bor,Twic,Bentiu,Tonj,Renk,Abyei,Pariang,Rubkona,Cueibet,Wulu,Kuajok,Turalei,Wunlit,Duk,Mangalla,Abiemnhom,Malualkon,Akuem,Thiet,Wanyjok,Akon",
+    status: "COMPLETE"
   },
   {
     name: "Eastern Middle Atlas Berber",
@@ -1328,8 +1328,8 @@ export const africaNameBases: NameBase[] = [
     max: 13,
     d: "lnrt",
     m: 0,
-    b: "Libreville,Oyem,Bitam,Ebebiyin,Medouneu,Kango,Lambaréné,Ndjolé,Makokou,Minvoul,Momo,Bikondome,Lolodorf,Kribi,Mvangan",
-    status: "WAITING"
+    b: "Libreville,Oyem,Bitam,Ebebiyin,Medouneu,Kango,Lambaréné,Ndjolé,Makokou,Minvoul,Momo,Bikondome,Lolodorf,Kribi,Mvangan,Booué,Cocobeach,Mitzic,Bata,Mongomo,Sangmélima,Djoum,Ambam,Niefang,Akonibe,Kogo",
+    status: "COMPLETE"
   },
   {
     name: "Tetuani",
@@ -1398,8 +1398,8 @@ export const africaNameBases: NameBase[] = [
     max: 13,
     d: "lnrt",
     m: 0,
-    b: "Makari,Kousseri,Maltam,Saho,Goulfey,Afade,Dougoumsilio,Maladi,Woulki,Ngouma,Biamo,Bodo,Belguede,Blangape,Fotokol,Logone-Birni,Waza,Mani",
-    status: "WAITING"
+    b: "Makari,Kousseri,Maltam,Saho,Goulfey,Afade,Dougoumsilio,Maladi,Woulki,Ngouma,Biamo,Bodo,Belguede,Blangape,Fotokol,LogoneBirni,Waza,Mani,Kabe,Zgague,Zgue,Djilbe,Tilde,Midigue,Tago,Gawi,Amkoundjo,Messo,Houlouf,Zoulbou,Maroua,Garoua,Ngaoundere,Yaounde,Douala,Gambarou,Woumbi,Maiduguri,Ndjamena",
+    status: "COMPLETE"
   },
   {
     name: "Kuo",
@@ -1408,8 +1408,8 @@ export const africaNameBases: NameBase[] = [
     max: 8,
     d: "lnrt",
     m: 0,
-    b: "Ngaoundere,Mbe,Meiganga,Garoua-Boulai,Betare-Oya,Baibokoum,Pao,Bouroum,Ngaoundal,Tibati",
-    status: "WAITING"
+    b: "Meiganga,Djalingo,Djouzami,Yafounou,Begoubou,Ngassiri,Shabanon,Danboura,Diarofio,Ebembara,Gandinan,Gouhigon,Marouaré,Nanamoya,Kongaora,Binguele,Nagounda,Bobagala,Doubilim,Gboguera,Mararaba,Gbanbiri,Mbangbel,Gabakede,Oudoulaï",
+    status: "COMPLETE"
   },
   {
     name: "Kusasi",
@@ -1438,8 +1438,8 @@ export const africaNameBases: NameBase[] = [
     max: 14,
     d: "lnrt",
     m: 0,
-    b: "In Salah,Aoulef,Akabli,In Ghar,Ouamanat,Takaraft,Djedid,Reggane,Igostene,Hainoune,El Barka,Timokten,Habbadat,Gasbet Bellal,Roukina,Ahrat,Akhamous,Zaouiet-Chorfa,Tidikelt",
-    status: "WAITING"
+    b: "In Salah,Aoulef,Akabli,In Ghar,Ouamanat,Takaraft,Djedid,Reggane,Igostene,Hainoune,El Barka,Timokten,Habbadat,Gasbet Bellal,Roukina,Akhamous,Zaouiet-Chorfa,Tidikelt,Tamekten,In-R'ar,Iniz,Tiourfine,Ouled-el-Hadj,Gasbet Maïkhaf,Aoulef-el-Arab",
+    status: "COMPLETE"
   },
   {
     name: "Abon",
@@ -1518,8 +1518,8 @@ export const africaNameBases: NameBase[] = [
     max: 19,
     d: "lnrt",
     m: 0,
-    b: "Sikasso,Kadiolo,Lobougoula,Niena,Zanférébougou,Blendio,Kolonzo,Loulouni,Nkoura,Kafouziéla,Gongasso,Kignan,Finkolo,Finkolo Ganadougou,Sankarani,Tiémala-Banimonotié,Kouoro,Danderesso,Koumankou,M'Pessoba,Koungoba,Tomoni,N'Golonianasso,Kapolondougou,Sanzana,Bondoukou,Bouna,Boundiali,Korhogo,Ferkessédougou,Odienné,Ségou,Bamako,Ouagadougou,Bobo-Dioulasso,Banfora",
-    status: "WAITING"
+    b: "Bondoukou,Ferkessédougou,Dabakala,Niéméné,Boniérédougou,Foumbolo,Bassawa,Satama-Sokoro,Satama-Sokoura,Sokala-Sobara,Yaossédougou,Goli,Soko,Guimini,Songori,Momirasso,Lafokpokaha,Attissa,Bogodougou,Kawolo-Sanakoro,Tindikan Sofona,Sitiolo,Ponon,Kohouara,Bokala Noumousso",
+    status: "COMPLETE"
   },
   {
     name: "Dogoso",
@@ -1548,7 +1548,7 @@ export const africaNameBases: NameBase[] = [
     max: 14,
     d: "lnrt",
     m: 0.1,
-    b: "Goz Beida,Dar Fongoro,Abéché,Adré,Biltine",
+    b: "Goz Beïda,Dar Fongoro,Tissi,Mogororo,Kerfi,Moudeina,Haouich,Magrane,Dar Sila,Abgadam,Armawaha",
     status: "WAITING"
   },
   {
@@ -1618,8 +1618,8 @@ export const africaNameBases: NameBase[] = [
     max: 17,
     d: "lnrt",
     m: 0.1,
-    b: "Tamentit,Tittaf,Timimoun,Bouda,Fnoughil,Zaouiet Kenta,Inzjmeir,Sali,Reqan,Adrar,Fenoughil,Zaouiet Kounta,Reggane,Zaniet-Kunta,In Salah,Aoulef,Akabil,In Ghar",
-    status: "WAITING"
+    b: "Tamentit,Tittaf,Bouda,Fnoughil,In Zghmir,Sali,Adrar,Fenoughil,Zaouiet Kounta,Reggane,Tamest,Charouine,Ouled Aissa,Talmine,Ouled Ahmed Tammi,Bouffaddi,Timleha,Beni Tamer,Bahmer,Oulad Antar,Tahmat,Ikkas,El Ahmar,Toukki,Tezdaïa,Tililane,Oulad Brahim",
+    status: "COMPLETE"
   },
   {
     name: "Vengo",
@@ -1638,8 +1638,8 @@ export const africaNameBases: NameBase[] = [
     max: 14,
     d: "lnrt",
     m: 0,
-    b: "Klesso,Dérégouan,Dan",
-    status: "WAITING"
+    b: "Klesso,Dérégouan,Dan,Déguélé,Diosso,Gnaoué,Kimi,Kouérédougou,Kourémaganfaso,Larama,Mandiasso,Ouéré,Piéré,Pinguina,Poya,Poya-Obaga,Seyé,Signoghin,Somanguima,Soumousso,Tiébadialofaso,Yéguéré,Orodara,Diébougou,Banfora",
+    status: "COMPLETE"
   },
   {
     name: "Viti",
@@ -1648,8 +1648,8 @@ export const africaNameBases: NameBase[] = [
     max: 13,
     d: "lnrt",
     m: 0,
-    b: "Antere,Nde-Gbite,Biti,Vötö,Bötö,Jalingo,Wukari,Takum,Donga,Ibi,Bali,Gashaka,Gassol,Karim Lamido,Yorro,Zing,Mutum-Biyu,Ardo-Kola,Kurmi,Lau,Bitte,Mutum Day,Sabon Pegi,Kona,Gembu,Bamako,Ségou,Mopti,Djenné,Timbuktu,Gao,Kayes,Koulikoro,Sikasso,Kidal,Ménaka,Taoudenit",
-    status: "WAITING"
+    b: "Antere,Jalingo,Wukari,Takum,Donga,Ibi,Bali,Gashaka,Gassol,Karim Lamido,Yorro,Zing,Mutum-Biyu,Ardo-Kola,Kurmi,Lau,Gembu,Kona,Sunkani,Serti,Baissa,Lissam,Pantisawa,Wuryo,Sendirde",
+    status: "COMPLETE"
   },
   {
     name: "Wali",
@@ -1708,7 +1708,7 @@ export const africaNameBases: NameBase[] = [
     max: 13,
     d: "lnrt",
     m: 0,
-    b: "Saminaka,Kauru,Lere,Zaria,Kaduna",
+    b: "Saminaka,Kauru,Lere",
     status: "WAITING"
   },
   {
@@ -1958,8 +1958,8 @@ export const africaNameBases: NameBase[] = [
     max: 17,
     d: "lnrt",
     m: 0.1,
-    b: "Abak,Ikot Ekpene,Essien Udim,Ukanafun,Etim Ekpo,Ika,Obot Akara,Oruk Anam,Uyo,Itu,Uruan,Etinan,Nsit Ibom,Nsit Atai,Nsit Ubium,Ibesikpo Asutan,Ikono,Ini,Ikot Abasi,Mkpat Enin,Ibiono Ibom,Onna,Eket,Esit Eket",
-    status: "WAITING"
+    b: "Abak,Ikot Ekpene,Essien Udim,Ukanafun,Etim Ekpo,Ika,Obot Akara,Oruk Anam,Afaha Obong,Ediene,Midim,Otoro,Afaha Ikot Ebak,Mbiabet,Ikpe Ekoi,Ikot Idem Udo,Nto Okpo,Ikot Ibritam,Urua Anwa,Ikot Akpan Essien,Ekparakwa,Urua Inyang,Ikot Osukpong,Abiakana,Nto Ukara",
+    status: "COMPLETE"
   },
   {
     name: "Aringa",
@@ -2148,8 +2148,8 @@ export const africaNameBases: NameBase[] = [
     max: 12,
     d: "lnrt",
     m: 0.1,
-    b: "Ilebo,Tshikapa,Kananga,Luebo,Dekese,Demba,Dibaya,Dimbelenge,Kazumba,Luiza",
-    status: "WAITING"
+    b: "Ilebo,Tshikapa,Idiofa,Kikwit,Bandundu,Luebo,Dekese,Mweka,Kamonia,Bagata,Bulungu,Gungu,Mangai,Basongo,Mapangu,Bakuba,Bampende,Shambuanda,Muangamba,Kasadisadi,BakwaNyambi,NdjokoPunda,Kamwesha,Loange,Kanzala,Dibumba",
+    status: "COMPLETE"
   },
   {
     name: "Tonga Zambia",
@@ -2168,7 +2168,7 @@ export const africaNameBases: NameBase[] = [
     max: 9,
     d: "lnrt",
     m: 0,
-    b: "Awjila,Jalu,Jikharra,Marada,Mazouz,Blad,Swani",
+    b: "Awjila,Jalu,Jikharra,Marada,Mazouz,Blad,Swani,Ajdabiya,Labba,Sultan,Brega,Zuwetina,Al Hiri,Mawahi,Shurraf,Masliwa,Rashida",
     status: "WAITING"
   },
   {
@@ -2178,8 +2178,8 @@ export const africaNameBases: NameBase[] = [
     max: 12,
     d: "lnrt",
     m: 0.1,
-    b: "Fadan Ayu,Ungwar Nungu,Agamati,Amantu,Ambel,Anka,Arau,Digel,Gwade,Ikwa,Kongon,Tayu,Alan,Chambwa,Gbaku,Gbuzhi,Jege,Kanjan,Kimba,Kpaji,Kpoto,Marinjo,Ninyu,Takpe,Unzahu,Ayaba,Challa,Dariya,Mantur,Nungu Bokana,Sansani,Bokana,Mayir,Agas,Ankub,Awgon,Balawes,Gokwi,Iden,Sankwai,Yabme,Boyi,Fatu,Timis,Tela",
-    status: "WAITING"
+    b: "Fadan Ayu,Ungwar Nungu,Agamati,Amantu,Ambel,Anka,Arau,Digel,Gwade,Ikwa,Kongon,Tayu,Alan,Chambwa,Gbaku,Gbuzhi,Jege,Kanjan,Kimba,Kpaji,Kpoto,Marinjo,Ninyu,Takpe,Unzahu,Ayaba,Challa,Dariya,Mantur,Sansani,Bokana,Agas,Ankub,Awgon,Balawes,Gokwi,Iden,Sankwai,Yabme",
+    status: "COMPLETE"
   },
   {
     name: "Ba-Ari",
@@ -2738,7 +2738,7 @@ export const africaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Serengeti,Mwiba,Makao,Ngorongoro,Maswa,Bukoba,Mwanza,Musoma,Shinyanga,Tabora,Arusha,Dodoma,Manyara,Simanjiro,Kiteto,Babati,Hanang,Handeni,Kilindi,Korogwe,Lushoto,Mkinga,Monduli,Njombe,Rungwe,Mubi,Hong,Numan,Yola,Ganye,Jimeta,Gombi,Maiha,Michika,Madagali,Biu,Askira,Damboa,Chibok",
+    b: "Serengeti,Mwiba,Makao,Ngorongoro,Maswa",
     status: "WAITING"
   },
   {
@@ -2788,8 +2788,8 @@ export const africaNameBases: NameBase[] = [
     max: 14,
     d: "lnrt",
     m: 0,
-    b: "Mederdra,Nouakchott,Rosso,Kaédi,Aleg,Kiffa,Atar",
-    status: "WAITING"
+    b: "Mederdra,Rosso,Trarza,Tiguent,Taguilalet,El Khat,Bei Taouress,Ouad Naga,Aouleigatt,El Ariye,R'Kiz,Bareina,Boutalhaye,Lexeiba 2,Tékane,Keur Macene,M'Balel,Ndiago,Ajouir,Elb Adress,El Moyesser,Nebaghiya,N'Teichet,Tenghadi,Chemame,Teichetayatt",
+    status: "COMPLETE"
   },
   {
     name: "Tuareg Berber",
@@ -3028,8 +3028,8 @@ export const africaNameBases: NameBase[] = [
     max: 12,
     d: "lnrt",
     m: 0,
-    b: "Monrovia,Buchanan,Harper,Greenville,Gbarnga,Kakata,Voinjama,Zwedru,Robertsport,Ganta",
-    status: "WAITING"
+    b: "Monrovia,Buchanan,Harper,Greenville,Gbarnga,Kakata,Voinjama,Zwedru,Ganta,Roberts,Barclayville,Bensonville,Bopolu,Buutuo,Caldwell,Careysburg,Edina,Harbel,Kongo,Marshall,Palala,Paynesville,Pleebo,Sacleipea,Sagleipie,Sanniquellie,Sembe,Tubmanburg,Tuzon,Virginia,Yekepa,Zorzor,Foya,Bomi",
+    status: "COMPLETE"
   },
   {
     name: "Libyan Arabic",
@@ -3148,7 +3148,7 @@ export const africaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Al Kurumik,Penishuba,Yabeldigis,Asosa,Tugubele,Korbum,Darsoma,Yeshkab,Yamasala,Mubi,Hong,Numan,Yola,Ganye,Jimeta,Gombi,Maiha,Michika,Madagali,Biu,Askira,Damboa,Chibok,Bunia,Beni,Butembo,Bukavu,Goma,Uvira,Kisangani,Kinshasa,Mbandaka,Gemena,Gbadolite,Lisala,Mahagi,Aru,Dungu,Faradje,Watsa,Bondo,Ango,Pokoto",
+    b: "Al Kurumik,Penishuba,Yabeldigis,Asosa,Menge,Sherkole,Bambasi,Bilidigilu,Homosha,Kurmuk,Damazin,Roseires,Geisan,Hore Azahab",
     status: "WAITING"
   },
   {
@@ -3278,8 +3278,8 @@ export const africaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Bujumbura,Gitega,Ngozi,Muyinga,Makamba,Cibitoke,Rutana,Ruyigi,Bururi,Bubanza,Karuzi,Cankuzo,Kirundo,Muramvya,Mwaro,Rumonge,Kayanza,Nyanza-Lac",
-    status: "WAITING"
+    b: "Bujumbura,Gitega,Ngozi,Muyinga,Makamba,Cibitoke,Rutana,Ruyigi,Bururi,Bubanza,Karuzi,Cankuzo,Kirundo,Muramvya,Mwaro,Rumonge,Kayanza,Nyanza,Kanyosha,Gatumba,Isale,Mugongomanga,Matana,Mugina,Musongati,Gisuru",
+    status: "COMPLETE"
   },
   {
     name: "Nubi",
@@ -3978,7 +3978,7 @@ export const africaNameBases: NameBase[] = [
     max: 15,
     d: "lnrt",
     m: 0,
-    b: "Wolane Jimma,Mahal Amba,Kokir,Zabbidar,Hadiya,Harar,Addis Ababa,Däga,Qabena,Kebena,Muher,Wolane Ezha,Ezhana Wolene,Endegagn,Enemorina Eanor,Inor,Gedeb,Ezha,Sede,Soddo,Silt'e,Zigem,Haro,Garo,Sodo,Wolqite,Butajira,Kokir Gedebano,Seden Sodo,Wolaita Sodo,Hosaena,Jinka,Arba Minch,Dilla,Yirgalem,Hawassa,Bedessa,Gesuba,Gununo,Areka,Boditi,Dimtu,Tebela,Bale Hawassa,Gara Godo,Shanto,Bombe,Buge,Gacheno,Kercheche,Leera,Edo,Zaro,Hobicha Bada,Lasho,Hanaze,Fango",
+    b: "Wolane Jimma,Mahal Amba,Kokir,Zabbidar,Wolane Ezha,Butajira,Addis Ababa,Zanabanar,Guttazar,Aqebal,Wingi",
     status: "WAITING"
   },
   {
@@ -4018,7 +4018,7 @@ export const africaNameBases: NameBase[] = [
     max: 13,
     d: "lnrt",
     m: 0,
-    b: "Endegagn,Enemorina Eaner,Welkite,Gyeto,Ezha,Chaha,Gumer,Gura,Muher,Sebat Bet,Wolkite,Addis Ababa,Cheha,Abeshge,Geta,Enseno,East Meskane,Meskane,Soddo,Bahir Dar,Gondar,Mekelle,Hawassa,Dire Dawa,Shashemene,Gunchire,Arekit,Dinkula,Mike,Mehal Amba,Hawariyat,Agenna,Quante,Emdibir",
+    b: "Endegagn,Gyeto,Addis Ababa,Gunchire,Dinkula,Mike,Quante,Enor",
     status: "WAITING"
   },
   {
@@ -4028,7 +4028,7 @@ export const africaNameBases: NameBase[] = [
     max: 13,
     d: "lnrt",
     m: 0,
-    b: "Cheha,Emdeber,Wolkite,Ezha,Enemorina Ener,Abeshge,Gumer,Welkite,Joka,Tug Megheccia,Haram Shet,Wink E Shet,Attat,Azer,Gotam,Megecha,Wabe,Metrakat,Addis Ababa,Bahir Dar,Gondar,Mekelle,Hawassa,Dire Dawa,Shashemene,Emdibir,Arekit,Dinkula,Gunchire,Mike,Mehal Amba,Hawariyat,Agenna,Quante,Endegagn,Inor,Gura",
+    b: "Cheha,Emdeber,Wolkite,Ezha,Abeshge,Gumer,Joka,Tug Megheccia,Haram Shet,Wink E Shet,Attat,Azer,Gotam,Megecha,Wabe,Metrakat,Addis Ababa,Emdibir,Arekit,Dinkula,Gunchire,Mike,Mehal Amba,Hawariyat,Agenna,Quante,Endegagn,Inor,Gura",
     status: "WAITING"
   },
   {
@@ -4038,8 +4038,8 @@ export const africaNameBases: NameBase[] = [
     max: 13,
     d: "lnrt",
     m: 0,
-    b: "Kimbi,Bum,Mbuk,Bebe,Kemezung,Naki,Saari,Noni,Ncane,Mungong,Fio,Bikya,Koshin,Mundabli,Buu,Mungbam,Missong,Ajumbu,Lung,Bamenda,Kumbo,Wum,Fundong,Belo,Nkambé,N’Djamena,Moundou,Sarh,Abéché,Am Timan,Bongor,Koumou,Pala,Ati,Massakory,Doba,Kyabé",
-    status: "WAITING"
+    b: "Kimbi,Bum,Mbuk,Saari,Mungong,Fio,Koshin,Mundabli,Buu,Missong,Ajumbu,Kemezung,Naki,Bamenda,Kumbo,Wum,Fundong,Belo,Nkambé,Fonfuka,Njinikom,Misaje,Ndu,Benakuma,Ndop",
+    status: "COMPLETE"
   },
   {
     name: "Dciriku",
@@ -4048,8 +4048,8 @@ export const africaNameBases: NameBase[] = [
     max: 13,
     d: "lnrt",
     m: 0,
-    b: "Rundu,Ndiyona,Andara,Mamono,Rutco,Shambyu,Mashi,Mbukushu,Kwangali,Fwe,Subiya,Totela,Nkurenkuru,Divundu,Mukwe,Bagani,Tondoro,Ncuncuni,Mupini,Ncamagoro,Shamaturu,Diyogha,Shitemo,Katima Mulilo,Grootfontein,Mohembo,Kasane,Shakawe,Nyangana,Kahenge,Mburo,Muduva Nyangana,Mohembo West",
-    status: "WAITING"
+    b: "Rundu,Ndiyona,Andara,Mamono,Rutco,Mashi,Divundu,Mukwe,Bagani,Diyogha,Shitemo,Nyangana,Shamaturu,Mohembo,Shakawe,Mohembo West,Kangongo,Mayara,Ndonga Linena,Shamangorwa,Mbapuka,Kakekete,Rucara,Shikoro,Dumushi,Katenture,Shinyungwe,Kaisosi",
+    status: "COMPLETE"
   },
   {
     name: "Mao",
@@ -4098,8 +4098,8 @@ export const africaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Cineni",
-    status: "WAITING"
+    b: "Cineni,Gwoza,Guduf,Gazal,Limankara,Pulka,Izge,Diba,Bitta,Duma,Dubire,Givwa,Hudugum,Jaje,Jimini,Kiva,Koshari,Kumumza,Kwatara,Maiduguri,Bama,Chibok,Damboa,Konduga,Monguno,Ngala,Shani",
+    status: "COMPLETE"
   },
   {
     name: "Ciwogai",
@@ -4448,8 +4448,8 @@ export const africaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Praia,Mindelo,Santa Maria,Assomada,Tarrafal,Cidade Velha,Sal Rei,São Filipe,Mosteiros,Porto Novo,Vila do Maio,Nova Sintra,Espargos",
-    status: "WAITING"
+    b: "Praia,Mindelo,Santa Maria,Assomada,Tarrafal,Velha,Sal Rei,São Filipe,Mosteiros,Novo,Maio,Nova Sintra,Espargos,Pedra Badejo,Ponta do Sol,Pombas,Janela,Coculi,Fajã,Monte Trigo,João Teves,Principal,Rui Vaz,Calheta,Picos,São Domingos,Praia Branca,Cabeçalinho,Cachaço,Furna,Mato,Tantum,Cova Rodela,São Miguel,Paul,Cova Paul,Rabil,São Lourenço,Catarina,Brava,Bofarreira,Palmeira,Cova,Juncalinho",
+    status: "COMPLETE"
   },
   {
     name: "Guinea Bissau Creole",
@@ -4468,8 +4468,8 @@ export const africaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Bafoussam,Dschang,Bandjoun,Mbouda,Bafang,Baham,Bansoa,Galim,Magba,Batcham,Foumban,Foumbot,Nkamsi,Bangangte,Tonga,Kekem,Koutaba,Penka-Michel,Nkong-Zem,Njimom,Santchou,Fongo-Tongo,Massangam,Malentouen,Kouoptamo,Babadjou,Fokoue,Bangou,Bamendjou,Bana,Bandja,Bandoumka,Banka,Banwa,Bassamba,Bati,Batie,Bazou,Bayangam,Baleng,Bamougoum,Bafoussam I,Bafoussam II,Bafoussam III,Bandenkop,Bandounga,Baworo,Mboum,Bandrefam,Banti,Batoufam,Mega,Mbengwi,Bambalang,Balikumbat,Bagam,Balessing,Bamendjing,Bamessingue,Bapi",
-    status: "WAITING"
+    b: "Bafoussam,Dschang,Bandjoun,Mbouda,Bafang,Baham,Bansoa,Galim,Bangangte,Kekem,Batie,Bazou,Bana,Bamendjou,Bayangam,Baleng,Bamougoum,Bagam,Bamendjing,Batoufam,Bafounda,Bameka,Bahouan,Bapa,Badenkop,Foto,Bakou",
+    status: "COMPLETE"
   },
   {
     name: "Ewondo",
@@ -4548,7 +4548,7 @@ export const africaNameBases: NameBase[] = [
     max: 7,
     d: "",
     m: 0,
-    b: "Langung",
+    b: "Langung,Shendam,Nigeria,Dunglim",
     status: "WAITING"
   },
   {
@@ -4624,12 +4624,12 @@ export const africaNameBases: NameBase[] = [
   {
     name: "Chakato",
     i: 200017,
-    min: 1,
-    max: 1,
+    min: 3,
+    max: 12,
     d: "",
     m: 0,
-    b: "Dokan Tofa",
-    status: "WAITING"
+    b: "Dokan Tofa,Doemwai,Dumwai,Garram,Dangmet,Maiduguri,Shendam,Pankshin,Mikang,Jos,Abuja,Kaduna,Kano,Lagos,Dokan Kasuwa,Katai,Kirgagan,Met,Nanes,Ngaj,Tak Doka,Tengnadung,Panyam,Wase,Langtang",
+    status: "COMPLETE"
   },
   {
     name: "Dangaléat",
@@ -4818,8 +4818,8 @@ export const africaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Abdourta, Alilé, Alo, Amkachawaye, Amtalata, Amtchakena, Amtchilili, Ardebé, Bara, Binédir, Chamir, Choukhara, Dabkaraye, Dirété, Djoukha, Gaddoum, Gana, Goufo, Haouich, Makakou, Matabgué, Nabgaye, Sangafout, Taffé, Wiziné,N’Djamena,Moundou,Sarh,Abéché,Am Timan,Bongor,Koumou,Pala,Ati,Massakory,Doba,Kyabé",
-    status: "WAITING"
+    b: "Abdourta,Abzohana,Alili,Alo,Amtalaté,Amtchakéna,Baro,Binédir,Bouram,Choukhara,Diréït,Djoukha,Gano,Goufo,Haouich,Labit,Miréré,Ouiziné,Sangafout,Tafé,Atoma,Guisséssa,Amdiguémat,Miélé,Alfula",
+    status: "COMPLETE"
   },
   {
     name: "Kamwe",
@@ -4878,7 +4878,7 @@ export const africaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Kode Dutse,Kode Menung,Kode Saliya,Shendam,Pankshin,Mangu,Barkin Ladi,Jos,Langtang,Bokkos",
+    b: "Kode Dutse,Kode Menung,Kode Saliya,Jawro Sajo",
     status: "WAITING"
   },
   {
@@ -4918,8 +4918,8 @@ export const africaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Shendam,Panyam,Mangu,Langtang,Bokkos,Barkin Ladi,Riyom,Wase,Kanke,Kanam,Mikang,Pankshin,Bassa,Dengi,Mabudi,Bukuru,Angware,Kabwir,Baap,Tunkus",
-    status: "WAITING"
+    b: "Shendam,Panyam,Mikang,Pankshin,Tunkus,Lifidi,Nwoop,Koezam,Koemu,Kumshimak,Gullung,Kopmoeben,Zamder,Ntoeng,Tingkiyen,Pangsot,Zomo,Lun-Niyu,Kongya,Kongbozuk,Tingzam,Shemanker,Piapung,Garkawa,Montol",
+    status: "COMPLETE"
   },
   {
     name: "Kubi",
@@ -4928,7 +4928,7 @@ export const africaNameBases: NameBase[] = [
     max: 4,
     d: "",
     m: 0,
-    b: "Kubi,Darazo,Ganjuwa,Bauchi,Zalanga,Jubo,Damanguza,Zuwan Denawa,Kuna,Kufo,Shila,Botto,Katele,Yurlu,Duma,Yala",
+    b: "Kubi,Jubo,Kuna,Kufo,Duma,Yala,Yaga,Zamo",
     status: "WAITING"
   },
   {
@@ -4948,7 +4948,7 @@ export const africaNameBases: NameBase[] = [
     max: 7,
     d: "",
     m: 0,
-    b: "Balasa,Bambur,Kirim,Gada Mayo,Karim Lamido,Wukari,Jalingo,Gassol,Ibi,Donga,Takum,Serti,Gembu",
+    b: "Balasa,Bambur,Kirim,Darofai,Worom,Bangai,Banyam",
     status: "WAITING"
   },
   {
@@ -5068,7 +5068,7 @@ export const africaNameBases: NameBase[] = [
     max: 7,
     d: "",
     m: 0,
-    b: "Majéra,Logone-Birni,Zina",
+    b: "Majéra,Dogwea",
     status: "WAITING"
   },
   {
@@ -5108,7 +5108,7 @@ export const africaNameBases: NameBase[] = [
     max: 8,
     d: "",
     m: 0,
-    b: "Makari,Kousseri,Goulfey,Dougoumsilio,Maladi,Woulki,Ngouma,Biamo,Bodo,Belguede,Blangape,Fotokol,Ngala,Mani,Maroua",
+    b: "Maɗana,Bauchi",
     status: "WAITING"
   },
   {
@@ -5218,7 +5218,7 @@ export const africaNameBases: NameBase[] = [
     max: 7,
     d: "",
     m: 0,
-    b: "Mahoua,Bitkine,Mukulu,Abéché,Melfi,Mongo",
+    b: "Mahoua,Bitkine",
     status: "WAITING"
   },
   {
@@ -5238,7 +5238,7 @@ export const africaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Guelengdeng,Massenya,Bousso,Koumra,Melfi,Bitkine,Abéché,Mongo",
+    b: "Guelengdeng",
     status: "WAITING"
   },
   {
@@ -5448,7 +5448,7 @@ export const africaNameBases: NameBase[] = [
     max: 5,
     d: "",
     m: 0,
-    b: "Butie,Tuluwe,Mpaha,Debre",
+    b: "Butie,Debre",
     status: "WAITING"
   },
   {
@@ -5528,8 +5528,8 @@ export const africaNameBases: NameBase[] = [
     max: 14,
     d: "",
     m: 0.1,
-    b: "Nalut,Jadu,Yafran,Kabaw,Zintan,Gharyan,Qotros,Al-Qawalish,Wazzin,Kikla,Tarmisa,Al-Galaa,Rahibat,Rujban,Ayn al Ghazaya,Asabaa,Zuwara,Forsatta,Qasr al-Hajj,Tighrinna,Temezda,Ulad Mahamud,Tamzin,Zarizera,Amzir,Sinawin,Badr,Gharifa,Fassato,Jemmari,Tiji,Tripoli,Ben Walid,Mizdah",
-    status: "WAITING"
+    b: "Nalut,Jadu,Yafran,Kabaw,Zintan,Gharyan,Qotros,Al-Qawalish,Wazzin,Kikla,Tarmisa,Al-Galaa,Rahibat,Rujban,Asabaa,Forsatta,Qasr al-Hajj,Temezda,Ulad Mahamud,Tamzin,Zarizera,Sinawin,Jemmari,Tiji,Mizdah,Fassato,Qala'a,Takut",
+    status: "COMPLETE"
   },
   {
     name: "Nancere",
@@ -5628,7 +5628,7 @@ export const africaNameBases: NameBase[] = [
     max: 5,
     d: "",
     m: 0,
-    b: "Gombi,Hong,Fachi,Gudumiya,Yola,Mubi,Michika,Ganye,Song,Maiha",
+    b: "Gombi,Hong,Fachi",
     status: "WAITING"
   },
   {
@@ -5808,8 +5808,8 @@ export const africaNameBases: NameBase[] = [
     max: 14,
     d: "",
     m: 0,
-    b: "Damboa,Ajigin,Azir,Garjan,Gumsuri,Kafa,Korede,Manjeri,Multe,Nzuda,Shettima Abowu,Talala,Wawah,Wovi,Biyanga,Burum,Chiralya,Girjan,Munvi,Kwamdi,Shawa,Tusuwa,Galmasu,Guragobe,Biu,Maiduguri,Borno,Konduga,Mafa,Dikwa,Bama,Gwoza,Monguno,Kukawa,Mallam Fatori,Abadam,Mobbar",
-    status: "WAITING"
+    b: "Damboa,Ajigin,Azir,Garjan,Gumsuri,Kafa,Korede,Multe,Nzuda,Wovi,Biyanga,Burum,Shawa,Tusuwa,Konduga,Mafa,Shettima Abogu,Wawa,Chiralia,Gorgube,Jamyeri,Abulam,Adika,Bego,Golgi,Kaya,Kuboa,Njaba,Yazza,Yerwa,Auma,Gorgore,Malumti",
+    status: "COMPLETE"
   },
   {
     name: "Pyapun",
@@ -5838,8 +5838,8 @@ export const africaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0.1,
-    b: "Goboro,Goboro-Bara,Sala,Ohi,Mak,Gone,Elou,Danga,Matara,Bougounou,Godi,Badda,Koutouma,Karfisso,Tcheken,Margai,Magnam,Kongot,Mongo,Bitkine,Melfi,Baro,Mangalmé,Bang Bang,Niergui,Mokolo,Tokombéré,Koza,Mogodé,Hina,Rhumsiki,Tourou,Bourrha,Souledé-Roua,Mozogo,Mora,Kolofata",
-    status: "WAITING"
+    b: "Goboro,Goboro-Bara,Sala,Ohi,Mak,Gone,Elou,Danga,Matara,Bougounou,Godi,Badda,Koutouma,Karfisso,Tcheken,Margai,Magnam,Kongot,Yarwa,Foss,Sorki,Bodom,Bandaro,Djagi,Girintie,Doutouma,Bara",
+    status: "COMPLETE"
   },
   {
     name: "Saho–Afar",
@@ -5848,8 +5848,8 @@ export const africaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Assab,Massawa,Keren,Asmara,Senafe,Zalambessa,Adigrat,Adwa,Axum,Shire,Humera",
-    status: "WAITING"
+    b: "Assab,Massawa,Senafe,Zalambessa,Asaita,Awash,Dubti,Elidar,Gewane,Chifra,Mille,Semera,Afambo,Kori,Berhale,Amibara,Afdera,Bidu,Dallol,Megale,Teru,Yalo,Telalak,Dalifage,Dewe,Foro,Segheneiti,Gindae,Tio",
+    status: "COMPLETE"
   },
   {
     name: "Sar",
@@ -6218,7 +6218,7 @@ export const africaNameBases: NameBase[] = [
     max: 6,
     d: "",
     m: 0,
-    b: "Koumra,Béboto,Bitkine,Abéché,Bousso,Moundou,Goundi",
+    b: "Koumra,Goundi,Béboro,Bédaya",
     status: "WAITING"
   },
   {
@@ -6288,7 +6288,7 @@ export const africaNameBases: NameBase[] = [
     max: 3,
     d: "",
     m: 0,
-    b: "Weh,Wum,Fungom,Menchum,Bafmen,Babanki,Kom,Bum,Oku,Mmen,Kuk,Kung,Aghem,Isu,Zhoa,Laimbue",
+    b: "Weh",
     status: "WAITING"
   },
   {
@@ -6298,8 +6298,8 @@ export const africaNameBases: NameBase[] = [
     max: 8,
     d: "",
     m: 0,
-    b: "Bakala,Raga,Wau,Mboro,Bamingui,Ndele,Birao,Bossangoa,Markounda,Paoua,Batangafo",
-    status: "WAITING"
+    b: "Bamingui,Balouba,Bangoran,Bingou,Boufoura,Boumbala,Dangavo,Maikaba,Bangbali,Botedjo,Gounda,Idongo,Kilibiti,Koundi,Kouyara,Kpakpale,Krakoma,Lemena,Miamere,Mindou,Takara,Bourou,Dekoul,Gaskay,Godovo",
+    status: "COMPLETE"
   },
   {
     name: "Western Somali",
@@ -6388,8 +6388,8 @@ export const africaNameBases: NameBase[] = [
     max: 6,
     d: "",
     m: 0,
-    b: "Zari,Zakshi,Boto,Kopti,Kwapm,Kazaure,Dutse,Kano,Katsina,Hadejia,Nguru,Gumel,Ringim,Jahun,Kaura,Kafin Hausa,Gwaram",
-    status: "WAITING"
+    b: "Zari,Zakshi,Boto,Toro,Loro,Balo,Geji,Yolan,Biciki,Zull,Lame,Ruhu,Shau,Gakka,Fakuru,Jonge,Mara,Sutumi,Palama,Buga,Gandi,Margi,Lauki,Ribina,Zigau,Gayawa,Matari,Rishi,Zukku,Wundi,Nahuta,Tama,Tulu,Jira,Shibi,Shim,Burku,Bula,Bodi,Durum,Mbor,Jabdan,Pakman,Lere,Bulli,Gongo,Gori,Jigi,Kufai,Kundum,Mingil",
+    status: "COMPLETE"
   },
   {
     name: "Zeem",
@@ -6408,8 +6408,8 @@ export const africaNameBases: NameBase[] = [
     max: 6,
     d: "",
     m: 0,
-    b: "Opuwo,Ombuumbu,Etunda,Otjovanatje,Okanguati,Omuhonga,Otjomuru,Ovinjange,Ruacana,Otjitungathitu,Omindamba,Eundo,Olwaziva,Omakuva,Omaenene",
-    status: "WAITING"
+    b: "Opuwo,Etunda,Eundo,Ontoko,Ozombu,Etoto,Okamwe,Ehomba,Epembe,Etanga,Onjuva,Ekambu,Osana,Etara,Okauwa,Osiya,Ombazu,Otjeme,Ombaka,Oheuva,Ondova,Orute,Oruseu,Ongete,Ondoto",
+    status: "COMPLETE"
   },
   {
     name: "Zirenkel",
@@ -6448,7 +6448,7 @@ export const africaNameBases: NameBase[] = [
     max: 6,
     d: "",
     m: 0,
-    b: "Jimbim,Darazo,Bauchi,Misau,Ningi,Alkaleri,Shira,Giade,Katagum,Zaki,Kariya,Pa'a,Warji,Mburku,Miya",
+    b: "Jimbim,Darazo,Bauchi",
     status: "WAITING"
   },
   {
@@ -6508,8 +6508,8 @@ export const africaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Cairns,Townsville,Mackay,Bundaberg,Mourilyan,Innisfail,Rockhampton,Hervey,Maryborough,Nambour,Brisbane,Logan",
-    status: "WAITING"
+    b: "Cairns,Mackay,Bundaberg,Mourilyan,Innisfail,Rockhampton,Hervey,Maryborough,Nambour,Brisbane,Logan,Bowen,Ingham,Proserpine,Yeppoon,Kolan,Childers,Isis,Maroochy,Beenleigh,Ipswich,Marburg,Lismore,Maclean,Cook,Mossman,Mareeba,Atherton,Babinda,Tully,Herbert,Haughton,Sarina,Joskeleigh",
+    status: "COMPLETE"
   },
   {
     name: "Ghadames",
@@ -6658,8 +6658,8 @@ export const africaNameBases: NameBase[] = [
     max: 15,
     d: "lnrt",
     m: 0,
-    b: "Zuwara,Tripoli,Misrata,Khoms,Sabta,Benghazi,Derna,Tobruk,Ajdabiya,Sirte,Gharyan,Zintan,Nalut,Ghadames,Ghat,Ubari,Sabha,Murzuq,Bani Walid,Tarhuna,Msallata,Zliten,Buerat,Abu Grein",
-    status: "WAITING"
+    b: "Zuwara,Tripoli,Misrata,Khoms,Sabta,Benghazi,Derna,Tobruk,Ajdabiya,Sirte,Gharyan,Zintan,Nalut,Ghadames,Ghat,Ubari,Sabha,Murzuq,BaniWalid,Tarhuna,Msallata,Zliten,Buerat,AbuGrein,AbuKamash",
+    status: "COMPLETE"
   },
   {
     name: "Santiago Creole",
@@ -7048,8 +7048,8 @@ export const africaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Kamdesh,Mangul,Sasku,Gabalgrom,Kombrom,Aguru,Urmur,Agaci,Merorm,Kamu,Saret,Pitigal,Bazgal,Ushtrout,Kun,Pashangar,Ganur,Chunnuk,Shangir,Shalikut",
-    status: "WAITING"
+    b: "Kombrom,Aguru,Urmur,Agaci,Merorm,Kamu,Saret,Pitigal,Bazgal,Ushtrout,Pashangar,Ganur,Chunnuk,Shangir,Shalikut,Maciamon,Lambarot,Mangul,Sasku,Gabalgrom,Urmul,Mirdesh,Langorbat,Badrugal,Urtsun",
+    status: "COMPLETE"
   },
   {
     name: "Khetrani",
@@ -7338,8 +7338,8 @@ export const africaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Kaolack,Rijau,Bolgatanga,Louga,Giwa,Bouaké,Ambam,Kumasi,Wa,Kissidougou,Buchanan,Awka,Abéché,Gwoza,Aksum,Makeni,Yamoussoukro,Buea,Hadejia,Sesheke,Gabú,Timbuktu,Ngaoundéré,Okigwe,Tiko,Brikama,Banjul,Bissau,Accra,Cotonou,Bamako,Freetown,Kankan,Kaduna,Nouakchott,Nzérékoré,Daloa,Monrovia,Man,Lafia,Koudougou,Maiduguri,Assomada,Jalingo,Sunyani,Ouagadougou,Ségou,Kumba,Mindelo,Parakou,Thiès,Tambacounda,Koidu",
-    status: "WAITING"
+    b: "Erdenebüren,Bayangol,Khar Us,Khongio,Namarjin,Shurag,Ölziit,Baishir,Bodont,Khushuut,Yamaat,Ögiinuur,Doit,Orkhon,Toglokh,Ugii,Zegstei,Khotont,Burgaltai,Khuuvur,Undur Sant,Bayantal,Aguit,Imin,Bilüüt,Yakeshi",
+    status: "COMPLETE"
   },
   {
     name: "Oi",
@@ -7598,7 +7598,7 @@ export const africaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Yuzhno-Sakhalinsk,Kholmsk,Korsakov",
+    b: "Kholmsk,Korsakov",
     status: "WAITING"
   },
   {
@@ -7698,8 +7698,8 @@ export const africaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Dumka,Godda,Pakur,Bhagalpur,Malda,Deoghar,Jamtara,Sahibganj,Rajmahal,Barhait,Borio,Udhwa,Taljhari,Mahagama,Pathargama,Boarijore,Poraiyahat,Littipara,Hiranpur,Amrapara,Maheshpur,Pakuria",
-    status: "WAITING"
+    b: "Dumka,Godda,Pakur,Bhagalpur,Malda,Deoghar,Jamtara,Sahibganj,Rajmahal,Barhait,Borio,Udhwa,Taljhari,Mahagama,Pathargama,Boarijore,Poraiyahat,Littipara,Hiranpur,Amrapara,Maheshpur,Pakuria,Barharwa,Mandro,Meherma",
+    status: "COMPLETE"
   },
   {
     name: "Shan macro entry",
@@ -7708,8 +7708,8 @@ export const africaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Palenque,Kawésqar,Teopanzolco,Xalapa,Quiotepec,Quiahuiztlan,Sacsayhuamán,Chan Chan,Jacana,Loja,Tibes,Utatlán,Ihuatzio,Piedras Negras,Mapuche,Xochicalco,Casas Grandes,Texcoco,Coyoacán,Chapultepec,Tlatelolco,Malinalco,Tlaxcala,Cholula,Teotihuacán,Tula,Lang Son,Shantou,Chiang Rai,Kunming,Da Nang,Bago,Nha Trang,Rach Gia,Sam Neua,Nanning,Quy Nhon,Yangon,My Tho,Fangchenggang,Sihanoukville,Thakhek,Taunggyi,Haikou,Udon Thani,Pursat,Surat Thani,Guiyang,Kampong Cham,Beihai,Takeo,Savannakhet,Chiềng Mai,Phuket",
-    status: "WAITING"
+    b: "Taunggyi,Aungban,Ayetharyar,Hopang,Hopong,Hseni,Hsipaw,Kalaw,Kengtung,Kholam,Kunhing,Kunlong,Kutkai,Kyaukme,Kyethi,Langkho,Lashio,Laukkaing,Lawksawk,Loilen,Mabein,Mantong,Mawkmai,Mongko,Mongmit,Mongyai,Muse,Nansang",
+    status: "COMPLETE"
   },
   {
     name: "Shilingol / Xilingol Khalkha",
@@ -7868,8 +7868,8 @@ export const africaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Kathmandu,Pokhara,Biratnagar,Dhulikhel,Charikot,Hetauda,Nuwakot,Rasuwa,Dhading,Chautara,Diktel,Salleri,Myanglung,Khandbari,Taplejung,Phidim,Ilam,Bhadrapur,Inaruwa,Gaighat",
-    status: "WAITING"
+    b: "Kathmandu,Dhulikhel,Charikot,Hetauda,Nuwakot,Rasuwa,Dhading,Chautara,Bidur,Dhunche,Panauti,Bahrabise,Melamchi,Banepa,Panchkhal,Manahari,Kirtipur,Sankhu,Thankot,Tokha,Lele,Chapagaun,Godawari,Mulpani,Bungmati",
+    status: "COMPLETE"
   },
   {
     name: "Tampuan",
@@ -7938,8 +7938,8 @@ export const africaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Kohima,Dimapur,Wokha,Peren,Phek,Zunheboto,Mokokchung,Tuensang,Kiphire,Longleng,Pfutsero,Chozuba,Viswema,Jakhama,Khonoma,Kigwema,Mima,Phesama,Peducha",
-    status: "WAITING"
+    b: "Kohima,Dimapur,Viswema,Jakhama,Khonoma,Kigwema,Mima,Phesama,Peducha,Chedema,Jotsoma,Mezoma,Kiruphema,Mengujuma,Dzüleke,Khuzama,Kidima,Mitelephe,Pfuchama,Kezoma,Tsabozou,Sakhabama,Sechü Zubza,Rusoma,Tsiesema",
+    status: "COMPLETE"
   },
   {
     name: "Thachanadan",
@@ -7968,8 +7968,8 @@ export const africaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Dolakha,Charikot,Ramechhap,Manthali,Bhimeshwar,Namdu,Jiri,Bigu,Suri,Tamakoshi,Melung,Baiteshwor,Kalinchok,Sailung,Khare,Boch,Lapilang,Suspa,Chhetrapa,Mirge,Orang,Laduk,Bulung",
-    status: "WAITING"
+    b: "Dolakha,Charikot,Ramechhap,Manthali,Bhimeshwar,Namdu,Jiri,Bigu,Suri,Tamakoshi,Melung,Kalinchok,Sailung,Khare,Lapilang,Suspa,Bulung,Alampu,Sundrawati,Khopachagu,Dumkot,Surkhe,Chokati,Dhuskun,Piskar",
+    status: "COMPLETE"
   },
   {
     name: "Thmon",
@@ -8088,8 +8088,8 @@ export const africaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Nanning,Guilin,Liuzhou,Hechi,Baise,Laibin,Chongzuo,Qinzhou,Beihai,Yulin,Wuzhou,Hezhou,Binyang,Hengxian,Tiandeng,Debao,Jingxi,Tianyang,Tiandong,Pingguo,Longlin,Xilin,Leye,Tianlin",
-    status: "WAITING"
+    b: "Nanning,Guilin,Liuzhou,Hechi,Baise,Laibin,Chongzuo,Qinzhou,Beihai,Yulin,Wuzhou,Hezhou,Binyang,Hengxian,Tiandeng,Debao,Jingxi,Tianyang,Tiandong,Pingguo,Longlin,Xilin,Leye,Tianlin,Wuming",
+    status: "COMPLETE"
   },
   {
     name: "Yoy",
@@ -8148,7 +8148,7 @@ export const africaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Halls Creek,Kununurra,Warmun,Billiluna,Mulan,Ringer Soak,Yagga Yagga,Kururrungku,Yakanarra,Djugerari,Mindibungu,Yulmbu",
+    b: "Kununurra,Billiluna,Mulan,Balgo,Yaruman,Birrindudu,Kirkimbie,Jungulu,Wimirri,Burraluba,Lugangarna,Purungga,Pinbunu,Moolaburla,Lingiruwa",
     status: "WAITING"
   },
   {
@@ -8228,7 +8228,7 @@ export const africaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Papunya,Ikuntji,Kintore,Areyonga,Liebig,Jay Creek,Apatula,Watarrka",
+    b: "Papunya,Ikuntji,Kintore,Areyonga,Liebig,Apatula,Watarrka,Oodnadatta,Maryvale,Imanpa,Mutitjulu,Yayayi,Inyilingi,New Bore,Irantji,Putati,Impimpi",
     status: "WAITING"
   },
   {
@@ -8288,8 +8288,8 @@ export const africaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Atitjere,Ti Tree,Laramba,Napperby,Amoonguna,Engawala,Ntaria,Mulga Bore,Nturiya,Wilora,Alyuen,Petyale,Woods Camp,Six Mile,Harts Range",
-    status: "WAITING"
+    b: "Atitjere,Amoonguna,Engawala,Ntaria,Mparntwe,Bonya,Alcoota,Antulye,Irlpme,Titjikala,Aputula,Ipolera,Kulpitarra,Undarana,Ilmanta,Urlatherrke,Anthwerrke,Wurre,Mpwelarre,Manpwele,Utju,Ilparpa,Araluen,Braitling,Sadadeen",
+    status: "COMPLETE"
   },
   {
     name: "Wagiman",
@@ -8298,7 +8298,7 @@ export const africaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Pine Creek,Katherine,Daly,Hayes Creek,Douglas,Oolloo,Guwardagun,Kybrook,Claravale,Dorisvale,Jindare,Jinduckin,Hayward,Bamboo",
+    b: "Katherine,Daly,Douglas,Oolloo,Guwardagun,Kybrook,Claravale,Dorisvale,Jindare,Jinduckin,Hayward,Bamboo,Tjuwaliyn,Darwin",
     status: "WAITING"
   },
   {
@@ -8358,8 +8358,8 @@ export const africaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "San Andres,Providencia,North End,San Luis,La Loma,El Cove,Lazy Hill",
-    status: "WAITING"
+    b: "San Andres,Providencia,North End,San Luis,La Loma,El Cove,Bailey,Camp,Rocky Point,San Felipe,Manzanillo,Rocky Cay,Fresh Water,Lupton,Maracaibo,Comesee,Punta Sur,Big Point,South West,Boxon,Barrack,Jones Point,Aguamansa,Casa Baja,South End",
+    status: "COMPLETE"
   },
   {
     name: "Kaitag",
@@ -8398,8 +8398,8 @@ export const africaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Dongguan,Kanggye,Arvaikheer,Kimchaek,Rason,Hsinchu,Kawasaki,Matsuyama,Kaifeng,Sariwon,Macau,Yamagata,Niigata,Jeju,Pohang,Khovd,Guangzhou,Goyang,Kōbe,Nagoya,Takamatsu,Guilin,Chiayi,Daejeon,Kanazawa,Changchun,Mörön,Can Tho,Vientiane,Pathein,Nha Trang,Quy Nhon,Hai Phong,Phan Thiet,Sihanoukville,Sam Neua,Khon Kaen,Phnom Penh,My Tho,Chiềng Mai,Ho Chi Minh City,Thakhek,Kampot,Mandalay,Battambang,Phuket,Điện Biên Phủ,Hat Yai,Nanning,Hà Giang,Takeo,Pattaya,Mawlamyine,Xieng Khouang",
-    status: "WAITING"
+    b: "Vientiane,Sam Neua,Hà Giang,Nanning,Guilin,Chiềng Mai,Kunming,Wenshan,Mengzi,Kaiyuan,Jinping,Guiyang,Anshun,Kaili,Taijiang,Xuyong,Xingwen,Longlin,Napo,Phongsali,Oudomxay,Bokeo,Lao Cai,Cao Bang,Son La,Lai Chau,Chiang Rai,Phetchabun",
+    status: "COMPLETE"
   },
   {
     name: "Kiong Nai",
@@ -8518,8 +8518,8 @@ export const africaNameBases: NameBase[] = [
     max: 21,
     d: "lnrt",
     m: 0,
-    b: "Cape Coast,Saltpond,Elmina,Sekondi-Takoradi,Agona Swedru,Mankessim,Winneba,Shama,Apam,Komenda,Kasoa,Anomabo,Assin Foso,Abura-Dunkwa,Jomoro,Esiama,Aiyinase,Dixcove,Busua,Axim,Half Assini,Tema,Twifo Praso,Nsaba,Breman Asikuma,Abakrampa,Edumfa,Gomoa Ojobi,Fetteh,Nyakrom,Abodom,Moree,Egya,Tantumkweri,Mouri,Edina,Oguaa,Simpa,Abora,Ekumfi,Nkusukum",
-    status: "WAITING"
+    b: "Saltpond,Elmina,Sekondi-Takoradi,Agona Swedru,Mankessim,Winneba,Shama,Apam,Komenda,Kasoa,Anomabo,Abura-Dunkwa,Nsaba,Breman Asikuma,Abakrampa,Edumfa,Gomoa Ojobi,Fetteh,Nyakrom,Abodom,Moree,Oguaa,Abora,Ekumfi,Nkusukum,Tema,Eguafo,Kwamankese,Asebu",
+    status: "COMPLETE"
   },
   {
     name: "Bangala",
@@ -8608,8 +8608,8 @@ export const africaNameBases: NameBase[] = [
     max: 12,
     d: "lnrt",
     m: 0.1,
-    b: "Fadan Ayu,Ungwar Nungu,Agamati,Amantu,Ambel,Anka,Arau,Digel,Gwade,Ikwa,Kongon,Tayu,Alan,Chambwa,Gbaku,Gbuzhi,Jege,Kanjan,Kimba,Kpaji,Kpoto,Marinjo,Ninyu,Takpe,Unzahu,Ayaba,Challa,Dariya,Mantur,Nungu Bokana,Sansani,Bokana,Mayir,Agas,Ankub,Awgon,Balawes,Gokwi,Iden,Sankwai,Yabme,Boyi,Fatu,Timis,Tela",
-    status: "WAITING"
+    b: "Fadan Ayu,Ungwar Nungu,Agamati,Amantu,Ambel,Anka,Arau,Digel,Gwade,Ikwa,Kongon,Tayu,Alan,Chambwa,Gbaku,Gbuzhi,Jege,Kanjan,Kimba,Kpaji,Kpoto,Marinjo,Ninyu,Takpe,Unzahu,Ayaba,Challa,Dariya,Mantur,Sansani,Bokana,Mayir,Fatu",
+    status: "COMPLETE"
   },
   {
     name: "Nigerian Pidgin",
@@ -8658,8 +8658,8 @@ export const africaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Mopti,Djenné,Ségou,Bamako,Diafarabé,Pondori,Kotya,Korondugu,Debo,Ténenkou,Niafunké,Nara,Nioro du Sahel,Sokolo,Bafoulabé,Dévaré,Dogon,Kolokani,Tombouctou,Goundam,Koutiala,Sikasso,Fana,Bougouni,Kati,Konna,Youwarou,Togoro,Namagué,Kargué,Bounou,Bara,Bla,San,Markala,Dia",
-    status: "WAITING"
+    b: "Mopti,Djenné,Ségou,Diafarabé,Ténenkou,Konna,Youwarou,Namagué,Kargué,Kotya,Korondugu,Debo,Sévaré,Niasso,Diondiori,Penga,Koubi,Sanga,Dakawel,Taga,Djoiti,Kéra,Koumara,Touala,Koungourou,Kourou,Tiali,Diakouri",
+    status: "COMPLETE"
   },
   {
     name: "Defaka",
@@ -8678,7 +8678,7 @@ export const africaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0.1,
-    b: "Siri Nasara,Sirin Baushe,Sirin Gabars,Sirin Kudu,Sirin Ka Cha,Siri Babbah,Ningi,Miya,Darazo,Bauchi",
+    b: "Siri Nasara,Sirin Baushe,Sirin Gabars,Sirin Kudu,Sirin Ka Cha,Siri Babbah",
     status: "WAITING"
   },
   {

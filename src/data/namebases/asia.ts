@@ -8,8 +8,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "kstp",
     m: 0,
-    b: "Qiongzhong,Baoting,Wuzhishan",
-    status: "WAITING"
+    b: "Sapporo,Hakodate,Otaru,Asahikawa,Sendai,Akita,Yamagata,Fukushima,Niigata,Toyama,Kanazawa,Fukui,Kofu,Nagano,Gifu,Shizuoka,Nagoya,Yokkaichi,Matsusaka,Suzuka,Kyoto,Osaka,Kobe,Himeji,Hiroshima,Fukuoka,Kitakyushu,Nagasaki,Kumamoto,Kagoshima,Naha",
+    status: "COMPLETE"
   },
   {
     name: "Arabic",
@@ -168,8 +168,8 @@ export const asiaNameBases: NameBase[] = [
     max: 14,
     d: "",
     m: 0,
-    b: "Kuala Koh,Kuala Sat,Kuala Tahan,Merapoh,Semetong,Sungai Cheka,Dedari,Kuala Kemiang",
-    status: "WAITING"
+    b: "Koh,Sat,Tahan,Kemiang,Cheka,Merapoh,Semetong,Dedari,Linggi,Aring,Berua,Sayap,Benchah,Kelubi,Lebir,Machang,Tersek,Tabung,Cangkung,Bengoi,Yong,Cangkong,Atok,Tembeling,Kenyir",
+    status: "COMPLETE"
   },
   {
     name: "Mah Meri",
@@ -178,8 +178,8 @@ export const asiaNameBases: NameBase[] = [
     max: 18,
     d: "",
     m: 0,
-    b: "Sungai Bumbun,Sungai Rambai,Kepau Laut,Sungai Kurau,Sungai Judah,Bukit Bangkong,Sungei Jugra,Carey,Selangor,Sungai Pelek,Tanjung Sepat,Klang,Langat,Banting",
-    status: "WAITING"
+    b: "Bumbun,Rambai,Kepau,Kurau,Judah,Bangkong,Jugra,Carey,Pelek,Sepat,Klang,Langat,Banting,Ketam,Indah,Lalang,Buah,Hailam,Tongkah,Belankan,Jengkok,Chucoh,Gunyek,Gunjeng,Gobow,Mangkok,Morib",
+    status: "COMPLETE"
   },
   {
     name: "Semai",
@@ -268,8 +268,8 @@ export const asiaNameBases: NameBase[] = [
     max: 14,
     d: "",
     m: 0,
-    b: "Campbell,Great Nicobar,Little Nicobar,Kondul,Pulo Milo,Menchal,Treis,Trak,Meroe,Kabra,Pigeon,Megapod,Indira,Galathea,Alexandra,Dagmar,Thullier,Sambelong,Lo'ong",
-    status: "WAITING"
+    b: "Campbell,Great Nicobar,Little Nicobar,Kondul,Pulo Milo,Menchal,Treis,Trak,Meroe,Kabra,Pigeon,Megapod,Indira,Galathea,Alexandra,Dagmar,Thullier,Sambelong,Lo'ong,Batadiya,Chinge,Ehengloy,Kakaiyu,Kashindon,Kopenhaiyen,Koye,Tenlet,Hingloi,Rekoret,Renhong,Re maun",
+    status: "COMPLETE"
   },
   {
     name: "Katchal Nicobarese",
@@ -278,8 +278,8 @@ export const asiaNameBases: NameBase[] = [
     max: 14,
     d: "",
     m: 0,
-    b: "Katchal,Trinket",
-    status: "WAITING"
+    b: "Katchal,Trinket,Kamorta,Nancowry,Chowra,Teressa,Bompoka,Kakana,Kalasi,Mildera,Kuitasuk,Luxi,Malacca,Payuha,Pilpilow,Raihion,Ramzoo,Tahaila,Tapong,Minyuk,Munak,Jhoola,Kanahinot,Chonghipoh,Atkuna",
+    status: "COMPLETE"
   },
   {
     name: "Kenaboi",
@@ -288,8 +288,8 @@ export const asiaNameBases: NameBase[] = [
     max: 15,
     d: "",
     m: 0,
-    b: "Alor Gajah,Jelebu,Rembau,Gunung Dato",
-    status: "WAITING"
+    b: "Gajah,Jelebu,Rembau,Dato,Kenaboi,Teriang,Klawang,Pertang,Triang,Bahau,Gemas,Pedas,Chembong,Kota,Linggi,Tampin,Sebang,Pilah,Menanti,Mantin,Nilai,Serting,Jempol,Kepis,Kenyir",
+    status: "COMPLETE"
   },
   {
     name: "Minangkabau",
@@ -328,8 +328,8 @@ export const asiaNameBases: NameBase[] = [
     max: 16,
     d: "klmnprstbdgjwhcfy",
     m: 0,
-    b: "Kuala Lumpur,Ipoh,Penang",
-    status: "WAITING"
+    b: "Kuala Lumpur,Ipoh,Penang,Johor Bahru,Malacca,Kuching,Kota Kinabalu,Seremban,Kuantan,Sandakan,Tawau,Sibu,Miri,Batu Pahat,Muar,Kampar,Taiping,Teluk Intan,Klang,Sungai Petani,Kulai,Bentong,Raub,Serian,Kuala Terengganu,Shah Alam,Butterworth,Balik Pulau,Kepala Batas,Segamat,Tampin",
+    status: "COMPLETE"
   },
   {
     name: "Singaporean Mandarin",
@@ -368,8 +368,8 @@ export const asiaNameBases: NameBase[] = [
     max: 14,
     d: "",
     m: 0,
-    b: "Ternate,Tidore,Sofifi",
-    status: "WAITING"
+    b: "Ternate,Tidore,Sofifi,Jailolo,Tobelo,Galela,Weda,Maba,Patani,Gane,Bacan,Obi,Makian,Kayoa,Gebe,Morotai,Labuha,Daruba,Bobong,Sanana,Sidangoli,Kao,Ibu,Laiwui,Sahu,Loloda,Halmahera",
+    status: "COMPLETE"
   },
   {
     name: "Barlavento Creoles",
@@ -548,8 +548,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Tokunoshima,Amagi,Isen,Kametsu,Inokawa,Kanami,Hetono,Kametoku,Boma,Kaminomine,Kedoku,Shimokushi,Shirai,Shoda,Tete,Todoroki,Tokuwase,Itokina,Matsubara",
-    status: "WAITING"
+    b: "Tokunoshima,Amagi,Isen,Kametsu,Inokawa,Kanami,Hetono,Kametoku,Boma,Kaminomine,Kedoku,Shimokushi,Shirai,Shoda,Tete,Todoroki,Tokuwase,Itokina,Matsubara,Higashihama,Kenbuku,Uemonawa,Yonama,Hetonno,Kaneku",
+    status: "COMPLETE"
   },
   {
     name: "Amami",
@@ -1178,7 +1178,7 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "Chantyal is a Magaric language spoken in western Nepal with ~10,000 speakers.",
     m: 0,
-    b: "Myagdi,Bagh,Rolpa,Rukum,Pyuthan,Dang,Surkhet,Dailekh,Jajarkot,Dolpa,Jumla,Mugu,Humla,Kalikot,Darchula,Baitadi,Dadeldhura,Doti,Achham,Bajhang,Bajura",
+    b: "Myagdi,Baglung,Beni,Pokhara,Kathmandu,Dwari,Kuine Khani,Thara Khani,Malamphar,Malkabang",
     status: "WAITING"
   },
   {
@@ -1188,8 +1188,8 @@ export const asiaNameBases: NameBase[] = [
     max: 12,
     d: "Kaike (Magar Kaike) is a Magaric language spoken in Dolpa District, Nepal with ~1,000 speakers.",
     m: 0,
-    b: "Shahartara,Samteling,Tupatara,Tarakot,Namdel,Belawa,Dunai,Sahartara,Lingdu,Dunai Bazaar",
-    status: "WAITING"
+    b: "Sahartara,Tupatara,Tarakot,Belawa,Lingdu,Samteling,Namdel,Dunai,Gumbatara,Baijibara,Banthada,Khani,Chilpara,Lawan,Tachin,Rukha,Dharapani,Byasi,Khanigumba,Sariba,Nakko,Chhoredada,Byasigad,Dolpa,Karnali",
+    status: "COMPLETE"
   },
   {
     name: "Manang (Manange)",
@@ -1198,8 +1198,8 @@ export const asiaNameBases: NameBase[] = [
     max: 12,
     d: "Manang (Manange) is a Tamangic language spoken in Manang District, Nepal with ~5,000 speakers.",
     m: 0,
-    b: "Manang,Chame,Pisang,Ngawal,Braga,Ghyaru,Dharapani,Timang,Tal,Koto,Bagarchhap,Danaque,Latamarsang,Khansar,Bigo,Nythuphi,Humde,Chorki,Thakur Khola,Marsyangdi",
-    status: "WAITING"
+    b: "Manang,Chame,Pisang,Ngawal,Braga,Ghyaru,Dharapani,Timang,Tal,Koto,Bagarchhap,Humde,Marsyangdi,Danakyu,Khangsar,Tenki,Thonche,Thanchok,Otargaun,Gyerang,Praka,Ongde,Gunsang,Nar,Letdar",
+    status: "COMPLETE"
   },
   {
     name: "Sui Lang",
@@ -1428,7 +1428,7 @@ export const asiaNameBases: NameBase[] = [
     max: 12,
     d: "Hu (also Kongge / Kun'ge / Kon Keu) is a language of the Angkuic branch of Austroasiatic (Palaungic), spoken in Yunnan (China) and adjacent northern Myanmar (Shan State).",
     m: 0,
-    b: "Na Huipa,Na Ban,Man Bang Tang",
+    b: "Na Huipa,Kongge,Jinghong,Mengyang",
     status: "WAITING"
   },
   {
@@ -1518,8 +1518,8 @@ export const asiaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Sanya,Baoting,Lingshui,Tunchang,Qiongzhong,Dongfang,Danzhou,Ledong,Baisha,Changjiang,Lingao,Chengmai,Tongshi,Yinggehai,Jianfang,Qionghai,Wanning,Hebao,Mutang,Yazhou,Wuzhishan,Dingan,Dartsedo,Kangding,Danba,Luding,Yajiang,Ganzi,Daofu,Luhuo,Jiulong,Muli,Rongzhag,Tagong,Bamei,Xinduqiao,Zheduoshan,Yala,Genyen,Chola,Shaluli,Nyainrong",
-    status: "WAITING"
+    b: "Sanya,Baoting,Lingshui,Tunchang,Qiongzhong,Dongfang,Danzhou,Ledong,Baisha,Changjiang,Lingao,Chengmai,Tongshi,Yinggehai,Qionghai,Wanning,Mutang,Yazhou,Wuzhishan,Dingan,Haikou,Wenchang,Sansha,Qiongshan,Meilan",
+    status: "COMPLETE"
   },
   {
     name: "Telue",
@@ -2128,8 +2128,8 @@ export const asiaNameBases: NameBase[] = [
     max: 14,
     d: "",
     m: 0,
-    b: "Lanping,Jinding,Tongdian,Hexi,Zhongpai,Shideng,Tue,Lajing,Yingpan,Cuiyu,Yongning,Labo,Xinyingpan,Lanniqing,Ninglang,Weixi,Muli,Wachang,Chabulang,Shuiluo,Yanyuan,Lijiang,Yongsheng",
-    status: "WAITING"
+    b: "Lanping,Cuiyu,Yongning,Xinyingpan,Ninglang,Weixi,Muli,Shuiluo,Yanyuan,Lijiang,Yongsheng,Qinghua,Dayang,Ludian,Labai,Wadu,Niuwozi,Taoba,Zuosuo,Mianya,Gaizu,Sanyanlong,Dabao,Hongqiao,Xichuan",
+    status: "COMPLETE"
   },
   {
     name: "Mang",
@@ -2388,8 +2388,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Kannur,Kozhikode,Thalassery",
-    status: "WAITING"
+    b: "Kannur,Kozhikode,Thalassery,Kochi,Kollam,Thrissur,Kottayam,Alappuzha,Palakkad,Malappuram,Kasaragod,Trivandrum,Idukki,Wayanad,Munnar,Varkala,Bekal,Guruvayur,Kodungallur,Nileshwaram,Payyanur,Thodupuzha,Ettumanoor,Vaikom,Chalakudy",
+    status: "COMPLETE"
   },
   {
     name: "Chakma",
@@ -2408,7 +2408,7 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "nic-GH",
     m: 0,
-    b: "Fuzhou,Nanping,Sanming,Ningde,Putian,Yong'an,Shaowu,Jianyang,Pucheng,Gutian,Minhou,Changle,Fuqing,Pingnan,Shunchang,Taining,Jianning,Guangze,Songxi,Zhenghe,Youxi,Datian,Minqing,Yongtai",
+    b: "Yong'an,Sanming,Shaxian",
     status: "WAITING"
   },
   {
@@ -2458,7 +2458,7 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Genukh,Tsunta,Novomonastyrskoye",
+    b: "Genukh,Monastirski,Shamkhal,Makhachkala",
     status: "WAITING"
   },
   {
@@ -2648,8 +2648,8 @@ export const asiaNameBases: NameBase[] = [
     max: 16,
     d: "",
     m: 0,
-    b: "Chanthaburi,Trat,Khao Khitchakut,Pong Nam Ron,Bo Rai,Khlong Phlu,Takhian Thong,Nam Khun,Cham Khlioh,Phang Kalaeng,Thung Ta-In,Krathing,Thung Saphan,Wang Kraphrae,Dan Chumphon,Klong Sai,Wang Kaphre,Pursat,Battambang,Kampong Thom,Sihanoukville,Prey Nob,Kampong Som",
-    status: "WAITING"
+    b: "Chanthaburi,Trat,Khao Khitchakut,Pong Nam Ron,Bo Rai,Khlong Phlu,Takhian Thong,Nam Khun,Cham Khlioh,Phang Kalaeng,Thung Ta-In,Krathing,Thung Saphan,Wang Kraphrae,Dan Chumphon,Wang Kaphre,Chanthakhlem,Lam Phang,Phluang,Chak Thai,Makham,Nong Khiew,Thung Kabin,Khlong Saeng,Padaw",
+    status: "COMPLETE"
   },
   {
     name: "Chrau Bahnaric",
@@ -2699,7 +2699,7 @@ export const asiaNameBases: NameBase[] = [
     d: "",
     m: 0,
     b: "Daejeon,Cheongju,Chungju,Sejong,Cheonan,Asan,Gongju,Hongseong,Yesan,Nonsan,Gyeryong,Seosan,Taean,Dangjin,Boryeong,Buyeo,Goesan,Okcheon,Seocheon,Geumsan,Yeongdong,Daedeok,Yuseong,Seogu,Jochiwon",
-    status: "WAITING"
+    status: "COMPLETE"
   },
   {
     name: "Cilician Arabic",
@@ -2748,7 +2748,7 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Gujjar Banda,Dasu,Jalkot,Mahirin,Koli,Palas,Kolai",
+    b: "Dasu,Jalkot,Mahirin,Kolai",
     status: "WAITING"
   },
   {
@@ -2818,7 +2818,7 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Nadou,Yue,Fuma",
+    b: "Nadou,Fuma",
     status: "WAITING"
   },
   {
@@ -2888,8 +2888,8 @@ export const asiaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Zöölön,Tögöl,Gurvansaikhan,Altraga,Turt",
-    status: "WAITING"
+    b: "Bayanzürkh,Ulaan-Uul,Tsagaannuur,Altraga,Zöölön,Tögöl,Agar,Beltes,Khais,Toom,Dalain Zakh,Khodon,Khundii,Yolt,Kharmai,Mungarag,Shivleg,Soyoo,Shishged,Delgermörön,Khövsgöl,Ulaan Taiga,Dood Tsagaan,Soyon,Khankh",
+    status: "COMPLETE"
   },
   {
     name: "Holiya",
@@ -2968,8 +2968,8 @@ export const asiaNameBases: NameBase[] = [
     max: 18,
     d: "",
     m: 0,
-    b: "Chonampara,Podiyam,Mukkothivayal,Erumbiyad,Pothod,Plath,Eyakode,Iyakode,Kallane,Chennallimoodu,Muthippara,Amboori,Thodumala,Kunnathumala,Puravimala,Chakkapara,Thachamalai,Pechiparai,Kadayal,Arukani,Pathukani,Pechipparai,Servalar",
-    status: "WAITING"
+    b: "Chonampara,Podiyam,Mukkothivayal,Erumbiyad,Pothod,Plath,Puravimala,Anakal,Aamala,Chathancode,Kanithadam,Pattampara,Kunnatheri,Cherumankal,Podiyakkala,Thenmala,Kamalakam,Kaithode,Kombidi,Plavila,Mulamoodu,Pangavu,Pongumkuzhi,Kumbidi,Warila",
+    status: "COMPLETE"
   },
   {
     name: "Khirwar",
@@ -3088,8 +3088,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Sanamxai",
-    status: "WAITING"
+    b: "Sanamxai,Tamoyot,Donephay,Donesoung,Thae,Donemouang,Chanto,Cheng-Gnai,Cheuk-Mai,Don,Donbok,Donmouang,Houayko,Inthi,Tha,Tonglek,Touat,Touay,Hinlat-Tai,Sanxay,Phouvong,Xaysetha,Samakkixay,Attapeu,Xanxay",
+    status: "COMPLETE"
   },
   {
     name: "Duruwa",
@@ -3298,8 +3298,8 @@ export const asiaNameBases: NameBase[] = [
     max: 47,
     d: "",
     m: 0,
-    b: "Fengxiang,Fengtang,Chongxin,Chongren,Chongxing,Huangpiao,Matang Gejia Village,Longchang,Ganba,Longshan,Bibo,Wanshui,Liubao Village",
-    status: "WAITING"
+    b: "Matang,Fengxiang,Wangba,Tangdu,Chongan,Chongxin,Chongren,Longchang,Ganba,Longshan,Bibo,Fengtang,Pingzhai,Huangping,Kaili,Guanling,Qiandongnan,LongchangTown,Wanshui,ChonganRiver,MatangGejia,LongchengTown,ChongrenTown,LongshanTown,BiboTown",
+    status: "COMPLETE"
   },
   {
     name: "Guiyang",
@@ -3428,8 +3428,8 @@ export const asiaNameBases: NameBase[] = [
     max: 14,
     d: "",
     m: 0,
-    b: "Tuguegarao,Solana,Abulug,Camalaniugan,Lal-lo,Buguey,Aparri,Pamplona,Santa Maria,Ilagan,Cabagan,Tumauini,San Pablo,Santo Tomas,Cauayan",
-    status: "WAITING"
+    b: "Tuguegarao,Solana,Abulug,Camalaniugan,Lal-lo,Buguey,Aparri,Pamplona,Ilagan,Cabagan,Tumauini,Cauayan,Peñablanca,Amulung,Tuao,Gamu,Quirino,Naguilian,Angadanan,Santiago,Roxas,Burgos,Aurora,Luna,Mallig",
+    status: "COMPLETE"
   },
   {
     name: "Goaria",
@@ -3718,8 +3718,8 @@ export const asiaNameBases: NameBase[] = [
     max: 17,
     d: "",
     m: 0,
-    b: "Thrizino,Jamiri,Buragaon,Gohainthan,Karangonia,Dijungonia,Bhalukpong,Gijiri,Kimi,Seppa,Pisang village",
-    status: "WAITING"
+    b: "Jamiri,Gohainthan,Buragaon,Raindogonia,Khuppi,Bhalukpong,Pisang,Ramdagania,Palizi,Saljipam,Diripam,Baliphoo,Sube,Tania,Tuluhi,Dizangania,Husago,Sakrin,Pharizin,Giziri,Kararamu,Palatari,Karangania,Yayung,Thessa,Kamsiri,Thrizino",
+    status: "COMPLETE"
   },
   {
     name: "Ilocano",
@@ -3898,7 +3898,7 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "Nadou is a Hlai language spoken by ~4,000 people in two villages (Nàdòu in Xīnlóng Town, Yuè in Bāsuǒ Town) in Dongfang, Hainan, China.",
     m: 0,
-    b: "Nadou,Yue,Xinlong,Basuoxiang",
+    b: "Nadou,Xinlong,Basuo",
     status: "WAITING"
   },
   {
@@ -3958,8 +3958,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Kensiu,Kintaq,Jahai,Minriq,Batek,Cheq Wong,Lanoh,Temiar,Semai,Jah Hut,Mah Meri,Semaq Beri,Semelai,Temoq",
-    status: "WAITING"
+    b: "Baling,Kuala Krau,Jerantut,Temerloh,Pulau Carey,Sg Pelek,Krau Res,Royal Belum,Temenggor,Banun,Sg Tiang,Sg Rual,Jeli,Gua Musang,Tapah,Bidor,Tasik Bera,Tasik Chini,Batu Pahat,Benut,Rengit,Johor Bahru,Mawai,Kota Tinggi,Sepang,Hulu Langat,Sg Bera,Paya Besar,Paya Badak,Sg Serting,Sg Lui,Ulu Muar",
+    status: "COMPLETE"
   },
   {
     name: "Khowar",
@@ -3968,8 +3968,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Chitral,Mastuj,Torkhow,Yarkhun,Gupis,Yasin,Ghizer,Swat,Kalash,Bumburet,Rumbur,Birir,Karachi,Lahore,Peshawar,Rawalpindi,Islamabad",
-    status: "WAITING"
+    b: "Chitral,Mastuj,Torkhow,Yarkhun,Gupis,Yasin,Ghizer,Drosh,Ayun,Madaklasht,Booni,Parwak,Shahrisham,Singoor,Arandu,Karimabad,Lotkoh,Charun,Laspur,Kosht,Mulkoh,Ovir,Terich,Shagram,Phandar,Ishkoman",
+    status: "COMPLETE"
   },
   {
     name: "Khwarshi",
@@ -4048,8 +4048,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Minusinsk,Sagay,Kacha,Koybal,Beltir,Kyzyl,Krasnoyarsk,Tomsk,Kemerovo,Novosibirsk,Irkutsk,Tuva,Abakan",
-    status: "WAITING"
+    b: "Abakan,Abaza,Sayanogorsk,Sorsk,Chernogorsk,Askiz,Biskamzha,Mayna,Prigorsk,Krasnopolye,Altai,Beya,Bograd,Kopievo,Shira,Tashtyp,Beltirskoye,Birikchul,Saragash,Iyus,Sarala,Matur,Imek,Tuim,Raikov",
+    status: "COMPLETE"
   },
   {
     name: "Khams Tibetan",
@@ -4228,8 +4228,8 @@ export const asiaNameBases: NameBase[] = [
     max: 16,
     d: "",
     m: 0,
-    b: "Vizianagaram,Srikakulam,East Godavari,Koraput,Parvathipuram,Paderu,Visakhapatnam,Agency Area,Sileru,Pottangi,Salur,Bobbili,Seethampet,Gajapathinagaram,Bhadrachalam,Kunavaram",
-    status: "WAITING"
+    b: "Salur,Pachipenta,Makkuva,Parvathipuram,Komarada,Kurupam,Seethampeta,Veeraghattam,Saluru,Balijipeta,Nandapuram,Somalingapuram,Sivini,Panasapeddikona,Viswanadhapuram,Bobbilivalasa,Kondakaraka,Kodukarakavalasa,Bayyada,Gandra,Balesu,Maripalle,Rastakuntubai,Chandanakota,Gadidapai,Killada,Mekava,Gummalakshmi",
+    status: "COMPLETE"
   },
   {
     name: "Konkani",
@@ -5238,8 +5238,8 @@ export const asiaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Bantwal,Puttur,Sullia,Beltangady,Manjeshwar,Uppala,Kasaragod,Moodbidri,Karkala,Vittal,Ujire,Dharmasthala,Kunjar,Mulki,Padubidri,Hebri,Nitte,Shirva,Katapadi",
-    status: "WAITING"
+    b: "Bantwal,Puttur,Sullia,Beltangady,Manjeshwar,Uppala,Kasaragod,Moodbidri,Karkala,Vittal,Ujire,Dharmasthala,Kunjar,Mulki,Padubidri,Hebri,Nitte,Shirva,Katapadi,Mangalore,Udupi,Kundapura,Ullal,Surathkal,Kinnigoli",
+    status: "COMPLETE"
   },
   {
     name: "Sri Lankan Malay",
@@ -5438,8 +5438,8 @@ export const asiaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Jakarta,Surabaya,Bandung,Bekasi,Depok,Tangerang,Semarang,Malang,Bogor,Tasikmalaya,Surakarta,Cimahi,Yogyakarta,Sukabumi,Cirebon,Pekalongan,Kediri,Tegal,Probolinggo,Batu,Pasuruan,Banjar,Madiun,Salatiga,Blitar,Mojokerto,Magelang,Cilegon,Pacitan,Ponorogo,Trenggalek,Tulungagung,Kanigoro,Lumajang,Jember,Banyuwangi,Bondowoso,Situbondo,Kraksaan,Gresik,Lamongan,Sidoarjo,Bojonegoro,Jombang,Nganjuk,Ngawi,Tuban,Magetan,Pamekasan,Cilacap,Banyumas,Banjarnegara,Batang,Blora,Boyolali,Brebes,Demak,Grobogan,Jepara,Karanganyar,Kebumen,Kendal,Klaten,Kudus,Pati,Pemalang,Purbalingga,Purworejo,Rembang,Sragen,Sukoharjo,Temanggung,Wonogiri,Wonosobo,Ambarawa,Ungaran,Muntilan,Wates,Bantul,Sleman,Wonosari,Prambanan,Kasihan,Sewon,Banguntapan",
-    status: "WAITING"
+    b: "Surabaya,Semarang,Malang,Surakarta,Yogyakarta,Kediri,Tegal,Probolinggo,Pasuruan,Madiun,Salatiga,Blitar,Mojokerto,Magelang,Cirebon,Pekalongan,Cilegon,Pacitan,Ponorogo,Trenggalek,Tulungagung,Lumajang,Jember,Banyuwangi,Bondowoso,Situbondo,Kraksaan,Gresik,Lamongan,Sidoarjo,Bojonegoro,Jombang,Nganjuk,Ngawi,Tuban,Magetan,Cilacap,Banyumas,Banjarnegara,Batang,Blora,Boyolali,Brebes,Demak,Grobogan,Jepara,Karanganyar,Kebumen,Kendal,Klaten,Kudus,Pati,Pemalang,Purbalingga,Purworejo,Rembang,Sragen,Sukoharjo,Temanggung,Wonogiri,Wonosobo,Ambarawa,Ungaran,Muntilan,Wates,Bantul,Sleman,Wonosari,Prambanan,Kasihan,Sewon,Banguntapan,Batu",
+    status: "COMPLETE"
   },
   {
     name: "Malay",
@@ -5968,8 +5968,8 @@ export const asiaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Baghdad,Basra,Mosul",
-    status: "WAITING"
+    b: "Baghdad,Basra,Mosul,Erbil,Kirkuk,Najaf,Karbala,Sulaymaniyah,Nasiriyah,Hillah,Ramadi,Amarah,Diwaniyah,Tikrit,Baqubah,Samarra,Duhok,Zakho,Fallujah,Az Zubayr,Samawah,Qaim,Haditha,Rutbah,Musayyib",
+    status: "COMPLETE"
   },
   {
     name: "Jin Chinese",
@@ -6308,8 +6308,8 @@ export const asiaNameBases: NameBase[] = [
     max: 14,
     d: "lnrt",
     m: 0,
-    b: "Jodhpur",
-    status: "WAITING"
+    b: "Jodhpur,Karachi,Hyderabad,Sukkur,Larkana,Mirpur Khas,Jacobabad,Shikarpur,Khairpur,Dadu,Badin,Umerkot,Ghotki,Tando Allahyar,Kandhkot,Rohri,Pano Aqil,Sehwan Sharif,Kashmore,Gambat,Khipro,Mithi,Thatta,Sakrand,Hala,Matli,Qambar,Shahdadkot,Nagaur,Barmer,Jaisalmer,Bikaner,Phalodi,Bilara,Sojat,Makrana,Didwana,Pokaran",
+    status: "COMPLETE"
   },
   {
     name: "Jeh",
@@ -6428,8 +6428,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "Kewarat is a dialect of Malayalam spoken in Kerala, India.",
     m: 0,
-    b: "Kasaragod,Kanhangad,Nileshwar,Thrikaripur,Payyanur,Taliparamba,Iritty,Mattannur,Kuthuparamba",
-    status: "WAITING"
+    b: "Govindapur,Dainiya,Amardaha,Sijuwa,Rangeli,Hasandaha,Mahadewa,Baradanga,Takuwa,Biratnagar,Belbari,Letang,Urlabari,Sunwarshi,Ratuwamai,Katahari,Jahada,Gramthan,Kerabari,Miklajung,Budhiganga,Gauriganj,Damak,Bhadrapur,Birtamod,Dharan,Itahari,Inaruwa",
+    status: "COMPLETE"
   },
   {
     name: "Kharchin / Khorchin Mongol",
@@ -6828,8 +6828,8 @@ export const asiaNameBases: NameBase[] = [
     max: 12,
     d: "lnrt",
     m: 0,
-    b: "Zakho,Duhok,Erbil,Mosul,Kirkuk,Sulaymaniyah,Halabja,Ranya,Chamchamal,Koya,Akre,Amadiya,Barwari,Tkhuma,Tur Abdin,Mardin,Nusaybin,Qamishli,Al-Hasakah,Urmia",
-    status: "WAITING"
+    b: "Zakho,Duhok,Amadiya,Akre,Barwari,Sumail,Aqrah,Batifa,Sarsang,Shekhan,Semel,Khanke,Bardarash,Zawita,Mangish,Dinarte,Darkar,Bijil,Qasruk,Atrish,Zilakn,Baadre,Darato,Rovia,Denartah",
+    status: "COMPLETE"
   },
   {
     name: "Zay",
@@ -6848,8 +6848,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Klego,Pekalongan,Sugihwaras,Noyontaan,Kauman,Poncol,Dekoro,Gamer,Landungsari,Sokorejo,Baros,Karangmalang",
-    status: "WAITING"
+    b: "Klego,Pekalongan,Kauman,Poncol,Gamer,Setono,Kalibaros,Medono,Podosugih,Tirto,Pringrejo,Krapyak,Degayu,Bandengan,Banyurip,Jenggot,Sokoduwet,Bener,Gumawang,Kepatihan,Mayangan,Pekuncen,Bligo,Sapugarut,Pekajangan",
+    status: "COMPLETE"
   },
   {
     name: "Bolze",
@@ -6858,7 +6858,7 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Fribourg",
+    b: "Fribourg,Basse-Ville,Auge,Haute-Ville,Neuveville,Sarine,Sense,Tafers,Giffers,Plaffeien,Plasselb,Tentlingen,Rechthalten,Heitenried,Schmitten,Ueberstorf,Düdingen,Bösingen,Brünisried",
     status: "WAITING"
   },
   {
@@ -6868,8 +6868,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Macau,Taipa,Coloane,HongKong,MacaneseCommunity,Patuá,Maquista",
-    status: "WAITING"
+    b: "Macau,Taipa,Coloane,Hong Kong,São Lázaro,Ilha Verde,Toi San,Hipódromo,Areia Preta,Mong Ha,Fai Chi Kei,Iao Hon,Barca,Patane,São Paulo,Guia,Barra,Manduco,Penha,Pac On,Cotai,San Kio,Tap Seac,Hac Sa,Ka Ho,Cheoc Van,Lai Chi Vun",
+    status: "COMPLETE"
   },
   {
     name: "Nagamese",
@@ -6898,7 +6898,7 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Windhoek,Swakopmund,Walvis Bay",
+    b: "Windhoek,Swakopmund,Walvis,Bethanie,Berseba,Gibeon",
     status: "WAITING"
   },
   {
@@ -6958,7 +6958,7 @@ export const asiaNameBases: NameBase[] = [
     max: 12,
     d: "lnrt",
     m: 0,
-    b: "Balungada,Baulang,AirPanas,AlorArchipelago",
+    b: "Balungada,Baulang,Air Panas,Pantar",
     status: "WAITING"
   },
   {
@@ -7238,8 +7238,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Shaoguan,Lechang,Renhua,Qujiang,Nanxiong,Lianxian,Liannan,Ruyuan,Jianghua,Jiangyong,Daoxian,Lianzhou,Hepu,Beihai,Yongzhou,Chenzhou,Guangdong,Hunan,Guangxi",
-    status: "WAITING"
+    b: "Shaoguan,Lechang,Renhua,Qujiang,Nanxiong,Liannan,Ruyuan,Lianzhou,Xinshao,Leyuan,Shiliting,Xilian,Xihe,Chongyang,Maba,Datang,Chengkou,Wujing,Pingtian,Shuikou,Beixiang,Pingshi,Taiping,Mashi,Rucheng",
+    status: "COMPLETE"
   },
   {
     name: "Southern Qiang",
@@ -7598,8 +7598,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Coron,El Nido,Puerto Princesa",
-    status: "WAITING"
+    b: "Coron,Busuanga,Culion,Linapacan,Baras,Dipalengged,Bogtong,Buluang,Cheey,Concepcion,Panlaitan,Quezon,Sagrada,Salvacion,San Isidro,San Rafael,Santo Niño,Bintuan,Borac,Buenavista,Bulalacao,Cabugao,Decabobo,Decalachao,Guadalupe,Lajala,Malawig,Marcilla",
+    status: "COMPLETE"
   },
   {
     name: "Madurese macro entry",
@@ -7658,7 +7658,7 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Mount Brown,Moni",
+    b: "Brown,Moni,Eri-obi",
     status: "WAITING"
   },
   {
@@ -7678,7 +7678,7 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Highland Papua,Awimbom village",
+    b: "Awimbom,Burunggop,Tarkop,Kawor,Muturkip,Digul",
     status: "WAITING"
   },
   {
@@ -7798,7 +7798,7 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Arkhangelsk,Solombala,Severodvinsk",
+    b: "Arkhangelsk,Solombala",
     status: "WAITING"
   },
   {
@@ -7978,8 +7978,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Mang Buk,Kon Tum",
-    status: "WAITING"
+    b: "Mang Buk,Kon Tum,Dak Glei,Dak Ha,Dak To,Kon Plong,Kon Ray,Ngoc Hoi,Sa Thay,Tu Mo Rong,Mang Den,Plei Kan,Tan Lap,Dak Rve,Dak Mar,Dak La,Dak Nhoong,Dak Man,Dak Kroong,Dak Choong,Dak Pek,Dak Long,Muong Hoong,Ngoc Linh,Dak Hring",
+    status: "COMPLETE"
   },
   {
     name: "Khalkha Mongolian",
@@ -8058,8 +8058,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Dhulikhel,Banepa,Panauti,Panchkhal,Ramechhap,Manthali,Charikot,Bhimeshwar,Okhaldhunga,Diktel,Sindhuli,Khurkot,Kamalamai,Chautara,Melamchi,Dhadingbesi,Bharatpur,Hetauda,Gaighat,Dharan,Inaruwa,Damak,Birtamod",
-    status: "WAITING"
+    b: "Dhulikhel,Banepa,Panauti,Panchkhal,Ramechhap,Manthali,Charikot,Bhimeshwar,Okhaldhunga,Diktel,Sindhuli,Khurkot,Kamalamai,Chautara,Melamchi,Dhadingbesi,Hetauda,Gaighat,Dharan,Inaruwa,Damak,Birtamod,Chisapani,Bhatauli,Pakarbas",
+    status: "COMPLETE"
   },
   {
     name: "Mak Kam Sui",
@@ -8178,8 +8178,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Paramaribo,Albina,Nieuw Nickerie",
-    status: "WAITING"
+    b: "Paramaribo,Albina,Lelydorp,Moengo,Groningen,Brownsweg,Wageningen,Mariënburg,Abenaston,Alfonsdorp,Alliance,Anapaike,Apetina,Apoera,Aurora,Batavia,Benzdorp,Berlijn,Bitagron,Boskamp,Boslanti,Botopasi,Brokopondo,Totness,Paranam,Onverwacht,Zanderij",
+    status: "COMPLETE"
   },
   {
     name: "Northern Thai",
@@ -8198,8 +8198,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Nakhon Ratchasima,Phetchabun,Lopburi",
-    status: "WAITING"
+    b: "Chaiyaphum,Phetchabun,Thep Sathit,Khon Buri,Phang Hoei,Wang Ai Pho,Nam Lat,Tha Pong,Kok Sa-at,Saphan Hin,Saphan Yang,Klang,Phra Bueng,Takhop,Mab Krat,Taling Chan,Sai Noi,Nam Lao,Huai Khrai,Tha Duang,Huai Yae,Wang Mai,Wang Takhe,Bung Wian,Suk Prasert,Bun Chuan,Nong Bua,Nong Yai",
+    status: "COMPLETE"
   },
   {
     name: "Nyaheun",
@@ -8278,8 +8278,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Kaolack,Rijau,Bolgatanga,Louga,Giwa,Bouaké,Ambam,Kumasi,Wa,Kissidougou,Buchanan,Awka,Abéché,Gwoza,Aksum,Makeni,Yamoussoukro,Buea,Hadejia,Sesheke,Gabú,Timbuktu,Ngaoundéré,Okigwe,Tiko,Brikama,Banjul,Accra,Kankan,Freetown,Conakry,Koidu,Bamako,Sokodé,Katsina,Bobo-Dioulasso,Korhogo,Lomé,Kara,Daloa,Koudougou,Maiduguri,Saint-Louis,Monrovia,Dakar,Kaduna,Ouahigouya,Ziguinchor,Mopti,Niamey,Parakou",
-    status: "WAITING"
+    b: "Yongshi,Yuanchuan,Jincheng,Xicheng,Dujianshan,Tanjiao,Fuhan,Dinglian,Nanan,Longxi,Gaoping,Guyuan,Ningxia,Jingyuan,Lanzhou,Yuzhong,Baiyin,Linxia,Tianshui,Shanggui,MountDujian,Xiayuan,Hetao,Longxian,Yinchuan",
+    status: "COMPLETE"
   },
   {
     name: "Ra'ong",
@@ -8358,8 +8358,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Yuzhno-Sakhalinsk,Kholmsk,Korsakov",
-    status: "WAITING"
+    b: "Honto,Tarantomari,Mawka,Tomari-oro,Kus-un-nay,Rayciska,Usoro,Esturi,Odasu,Kusunkotan,Tunayci,Ocohpoka,Takoye,Otasam,Siraroko,Naayro,Siisuka,Otasu,Tarayka,Hunup,Toyohara,Aniva,Dolinsk,Makarov,Chekhovo,Tunaycha",
+    status: "COMPLETE"
   },
   {
     name: "Samre",
@@ -8368,7 +8368,7 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Nonsi,Bo Rai,Trat,Chanthaburi,Phnom Kravanh,Samlot,Pursat,Battambang,Phnom Rey,Dan Chumpon,Cardamom",
+    b: "Nonsi,Bo Rai,Trat,Chanthaburi,Samlot,Pursat,Battambang,Phnom Rey,Dan Chumpon,Cardamom",
     status: "WAITING"
   },
   {
@@ -8458,8 +8458,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Aba,Parakou,Tsévié,Fada N'Gourma,Gashua,Louga,Koulamoutou,Mekelle,Zaria,Tahoua,Wa,Kumasi,Luba,Cotonou,Faranah,Nzérékoré,Kaolack,Nkongsamba,Sekondi,Moundou,Yendi,Korhogo,Ife,Tema,Oyo,Kurfi,Kakata,Bamako,Freetown,Bissau,Conakry,Daloa,Ebebiyín,Tenkodogo,Koidu,Gbarnga,Bamenda,Nouakchott,Accra,Garoua,Banjul,Monrovia,Kaduna,Bauchi,Lomé,Sokodé,Tamale,Kumba,Jalingo,Lafia",
-    status: "WAITING"
+    b: "Gaxian,Shiwei,Erguna,Hulunbuir,Hailar,Mogaidu,Chuo,Fuzhenwu,Menggu,Wuluohu,Nenjiang,Zeya,Amur,Hulun,Buir,Xilinhot,Ulanhot,Arxan,Manzhouli,Hinggan,Genhe,Yakeshi,Zhalantun,Ergune,Morin,Oroqen,Ewenki,Daur,Khitan,Xianbei,Tuoba",
+    status: "COMPLETE"
   },
   {
     name: "Sonha",
@@ -8708,8 +8708,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Bangkok,Chiang Mai,Nakhon Ratchasima",
-    status: "WAITING"
+    b: "Bangkok,Chiang Mai,Nonthaburi,Phetchabun,Phichit,Phitsanulok,Sukhothai,Uthai Thani,Ang Thong,Ayutthaya,Chainat,Lopburi,Saraburi,Sing Buri,Suphanburi,Chonburi,Rayong,Trat,Sa Kaeo,Chanthaburi,Prachinburi,Ratchaburi,Phetchaburi,Hatyai,Bandon,Buriram",
+    status: "COMPLETE"
   },
   {
     name: "Thar",
@@ -8778,8 +8778,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Vientiane,Luang Prabang,Udon Thani",
-    status: "WAITING"
+    b: "Lai Châu,Mường Tè,Sìn Hồ,Nậm Nhùn,Tam Đường,Phong Thổ,Than Uyên,Tân Uyên,Thèn Sin,Sùng Phài,Tả Lèng,Giang Ma,Hồ Thầu,Bình Lư,Sơn Bình,Nùng Nàng,Bản Giang,Bản Hon,Bản Bo,Nà Tăm,Khun Há,Thu Lũm,Ka Lăng,Tá Bạ,Pa Ủ,Mù Cả,Bun Tở,Nậm Khao,Tà Tổng",
+    status: "COMPLETE"
   },
   {
     name: "Turung",
@@ -8848,8 +8848,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Hue,Da Nang,Quang Tri",
-    status: "WAITING"
+    b: "Quang Tri,Nghe An,Ha Tinh,Quang Binh,Vinh,Cua Lo,Thai Hoa,Hoang Mai,Anh Son,Dien Chau,Do Luong,Hung Nguyen,Nam Dan,Nghi Loc,Yen Thanh,Ky Son,Hong Linh,Ky Anh,Cam Xuyen,Can Loc,Duc Tho,Huong Khe,Dong Hoi,Ba Don,Bo Trach,Le Thuy,Minh Hoa,Tuyen Hoa,Dong Ha,Cam Lo,Gio Linh,Hai Lang,Vinh Linh",
+    status: "COMPLETE"
   },
   {
     name: "Vietnamese Hue",
@@ -8858,8 +8858,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Hue,Da Nang,Quang Tri",
-    status: "WAITING"
+    b: "Quang Tri,Huong Thuy,Huong Tra,Phong Dien,Phu Vang,Phu Loc,Nam Dong,A Luoi,Phu Bai,Kim Long,Dong Ba,Dong Ha,Ai Tu,Lao Bao,Khe Sanh,Cam Lo,Gio Linh,Hai Lang,Vinh Linh,Ben Hai,Cua Tung,Dong Hoi,Ba Don,Phong Nha,Hoan Lao,Dong Le,Minh Hoa,Le Thuy",
+    status: "COMPLETE"
   },
   {
     name: "Vietnamese Northern",
@@ -8918,8 +8918,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Ramechhap,Dolakha,Manthali,Bhimeshwar,Charikot,Namdu,Jiri,Bigu,Suri,Tamakoshi,Melung,Baiteshwor,Kalinchok,Sailung,Khare,Boch,Lapilang,Suspa,Chhetrapa,Mirge,Orang,Laduk,Bulung",
-    status: "WAITING"
+    b: "Ripdwam,Fokul,Darbu,Simkaku,Ghrimdi,Muchhipum,Shikhai,Daddyal,Kolpum,Khatridyal,Katualdyal,Tarkom,Rinuwal,Dhypti,Sodo,Khachapu,Kurbwamlung,Hukku,Peku,Kakdhyamphu,Gairigau,Pipale,Bhadare,Hilepani,Thakle",
+    status: "COMPLETE"
   },
   {
     name: "Wayanad Chetti",
@@ -8928,8 +8928,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Kalpetta",
-    status: "WAITING"
+    b: "Kalpetta,Nenmeni,Ambalavayal,Kidanganad,Noolpuzha,Kuppadi,Cheeral,Purakkadi,Poothadi,Pulppally,Padichira,Irulam,Krishnagiri,Nadavayal,Achooranam,Thariode,Kottathara,Chundel,Vengappally,Pozhuthana,Kottappadi,Muppainadu,Vellarmala,Anjukunnu,Porunnannur,Nallurnadu,Thirunelly,Thrissilery,Payyambally,Panamaram,Periya,Thondernadu,Vellamunda,Thavinjal,Edavaka,Valad,Kanhirangad",
+    status: "COMPLETE"
   },
   {
     name: "Waziri",
@@ -8958,8 +8958,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Garam Chashma,Drosh,Chitral,Lutkuh",
-    status: "WAITING"
+    b: "Royee,Khughik,Gufti,Gohik,Ughuti,Birzeen,Ghushrak,Mushain,Irjiak,Burbanu,Zitur,Parabek,Gistini,Gologh,Waht,Drushp,Chirwal,Murden,Imirdin,Lutkuh,Munjan,Yumghan,Ispokht,Oshiyak,Ghusiayak,Koch,Postaki,Lohok",
+    status: "COMPLETE"
   },
   {
     name: "Yakut",
@@ -9078,8 +9078,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Longhui,Dongkou,Chenxi,Xupu,Tongdao,Chengbu,Xinning,Suining,Huxingshan,Xiaoshajiang,Motang,Dashuitian,Chuansu,Linkou,Shangdong,Xiadong",
-    status: "WAITING"
+    b: "Longhui,Dongkou,Chenxi,Xupu,Tongdao,Chengbu,Xinning,Suining,Huxingshan,Motang,Dashuitian,Chuansu,Linkou,Shangdong,Xiadong,Fuzhai,Zhoupeng,Datuo,Caoyuan,Yanertang,Baishuidong,Sijiaotian,Qingshanao,Yanxi,Shanbei,Huanglian",
+    status: "COMPLETE"
   },
   {
     name: "Hmu",
@@ -9148,8 +9148,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Shijiazhuang,Baoding,Tangshan",
-    status: "WAITING"
+    b: "Baoding,Tangshan,Qinhuangdao,Handan,Xingtai,Zhangjiakou,Chengde,Cangzhou,Langfang,Hengshui,Jinan,Dezhou,Liaocheng,Binzhou,Dongying,Jining,Heze,Dingzhou,Zhuozhou,Anguo,Gaobeidian,Bazhou,Xinji,Xinle,Zunhua,Nangong,Shenzhou,Botou,Renqiu",
+    status: "COMPLETE"
   },
   {
     name: "Mahan Korean",
@@ -9188,7 +9188,7 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Nam Tu Thuong,Van Ban,Lao Cai",
+    b: "Van Ban,Lao Cai,Nam Xe,Nam Can,Tu Ha",
     status: "WAITING"
   },
   {
@@ -9218,7 +9218,7 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Khanh Long,Khuoi Phu Dao,Cao Minh,Ca Liec,Khuoi Giao,Cai Lieng,Vu Loan,Kim Quan,Khuan He",
+    b: "Khanh Long,Cao Minh,Ca Liec,Khuoi Giao,Cai Lieng,Vu Loan,Kim Quan,Khuan He",
     status: "WAITING"
   },
   {
@@ -9228,8 +9228,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Bangkok,Chiang Mai,Nakhon Ratchasima",
-    status: "WAITING"
+    b: "Chengguan,Dachang,Chehe,Mangchang,Liuzhai,Yueli,Wu'ai,Luofu,Zhongbao,Bawei,Lihu,Liupai,Xiangyang,Bamu,Nazhi,Gengxin,Xialao,Pojie,Sanbao,Bala,Yuping,Chaoyang,Maolan,Jialiang,Jiarong,Xiaoqikong,Yaoshan,Limingguan",
+    status: "COMPLETE"
   },
   {
     name: "North Korean",
@@ -9628,7 +9628,7 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Dasu,Gujjar Banda,Jalkot,Mahirin",
+    b: "Dasu,Jalkot,Mahirin",
     status: "WAITING"
   },
   {
@@ -9658,7 +9658,7 @@ export const asiaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Lerabaing,Wakapsir,Wakapsir Timur,Tribur,Bombaru,Buraga,Moru,Kikilai",
+    b: "Lerabaing,Wakapsir,Tribur,Bombaru,Buraga,Moru,Kikilai",
     status: "WAITING"
   },
   {
@@ -9808,7 +9808,7 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Komolom,Merauke",
+    b: "Komolom,Kimaam,Kolopom,Muli,Frederik,Silam,Tempur,Kate,Bumbel,Yos Sudarso",
     status: "WAITING"
   },
   {
@@ -9858,8 +9858,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Koreat,Naukwate",
-    status: "WAITING"
+    b: "Koreat,Naukwate,Wanigela,Tufi,Collingwood,Nelson,Kerorova,Uiaku,Aisor,Ijivitari,Kewansapsap,Marua,Ganjiga,Rainu,Koreaf,Ajoa,Itoto,Giriwa,Managa,Jebo,Baga,Kwave,Sefoa,Sinei,Berebona,Guruguru,Gobe,Airara,Sinapa,Kewansasap,Gegerau,Reaga,Fofo,Awanen,Wayug,Sarad,Tumari",
+    status: "COMPLETE"
   },
   {
     name: "Pisa",
@@ -9868,8 +9868,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "South Papua,Awyu,Asue Awyu,West Awyu",
-    status: "WAITING"
+    b: "South Papua,Mappi,Asmat,Kampong,Wildeman,Digul,Mapi,Miaro,Kewet,Edera,Juvo Besar,Juvo Kecil,Keru,Khanami,Asaren,Isage,Aboge,Kopi,Kiki,Homang,Amenda,Omuro,Khaibu,Kasima,Amagatsu,Sogope,Katage,Yagatsu",
+    status: "COMPLETE"
   },
   {
     name: "Pitkern",
@@ -9878,8 +9878,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Adamstown,Kingston,Pitcairn,Norfolk,Bounty,Oeno,Anson,Bumboras,Burnt,Cascade,Longridge,Middlegate,Rocky,Steeles,Glenny,Freddie,Hollow,Goat House,Timiti",
-    status: "WAITING"
+    b: "Adamstown,Kingston,Pitcairn,Norfolk,Bounty,Anson,Bumboras,Cascade,Longridge,Middlegate,Down Rope,Tedside,Ginger,The Rope,Edge,Emily,Slaughter,Ball,Philip,Nepean,Rocky Point,Burnt Pine,Headstone,Cockpit,Palm Glen",
+    status: "COMPLETE"
   },
   {
     name: "Puyuma",
@@ -9978,7 +9978,7 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Famba,Paiguna,Pio",
+    b: "Famba,Paiguna,Kotidanga",
     status: "WAITING"
   },
   {
@@ -10068,8 +10068,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Ipakiye,Enarotali",
-    status: "WAITING"
+    b: "Ipakiye,Enarotali,Obano,Bibida,Duma,Siriwo,Kebo,Wotai,Pugo,Muye,Agumaida,Aikai,Awabutu,Dapaiba,Geibu,Geko,Kagupago,Kogekotu,Kopo,Madi,Oyaigo,Papato,Pudotadi,Tuamakida,Ugibutu",
+    status: "COMPLETE"
   },
   {
     name: "Wolio",
@@ -10108,8 +10108,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Okapa,Kainantu",
-    status: "WAITING"
+    b: "Okapa,Kainantu,Goroka,Henganofi,Lufa,Daulo,Asaro,Benna,Lamari,Watabung,Gahuku,Mimanalo,Kafentina,Dunantina,Fayantina,Agarabi,Yagaria,Unavi,Yelia,Kamano,Bena,Adumo,Alekano,Hogimiyau,Benabena",
+    status: "COMPLETE"
   },
   {
     name: "Pyu",
@@ -10178,7 +10178,7 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Tuoluo,Gongxing,Enqi,Jinman,Ega",
+    b: "Tuoluo,Gongxing,Enqi,Jinman,Baodeng,Gejia,Luobenzhuo,Lushui,Lanping,Tuotuo,Xincun",
     status: "WAITING"
   },
   {
@@ -10248,8 +10248,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Malacca,Singapore",
-    status: "WAITING"
+    b: "Malacca,Singapore,Penang,Johor,Selangor,Kelantan,Kedah,Pahang,Perak,Terengganu,Muar,Klang,Kuching,Sibu,Miri,Seremban,Ipoh,Taiping,Sandakan,Tawau,Labuan,Putrajaya,Cyberjaya,Kuantan,Bangi",
+    status: "COMPLETE"
   },
   {
     name: "Atayal",
@@ -10308,7 +10308,7 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Ontenu village,Kainantu",
+    b: "Ontenu,Kainantu",
     status: "WAITING"
   },
   {
@@ -10388,7 +10388,7 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Yapsiei,Telefomin,Sandaun,Ambunti-Dreikikir,East Sepik",
+    b: "Yapsiei,Telefomin,Sandaun,East Sepik,Agweisa,Baita,Barubi,Kaumifi,Kwin,Namauwe,Rafin,Suganga,Wokumo,Sepik",
     status: "WAITING"
   },
   {
@@ -10468,7 +10468,7 @@ export const asiaNameBases: NameBase[] = [
     max: 12,
     d: "lnrt",
     m: 0,
-    b: "Kapotaki",
+    b: "Kapotaki,Biman,Duwagud,Radarada,Ruaba,Wagutat,Waitaro,Goodenough,Gwoira,Simpson",
     status: "WAITING"
   },
   {
@@ -10508,8 +10508,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Merauke,Tanah Miring,Kimaam",
-    status: "WAITING"
+    b: "Merauke,Waniktit,Ukjandit,Inim,Biangkatem,Kukubun,Wombon,Komberengga,Simiram,Jumgubub,Anumjandit,Mirapjandit,Manggelum,Mangga,Kewam,Gaguop,Bayanggop,Awakin,Burunggop,Niop,Awimbon,Klofkamp,Bukit,Anyumka,Uwimerah,Ater,Mandobo,Digul",
+    status: "COMPLETE"
   },
   {
     name: "Wano",
@@ -10598,8 +10598,8 @@ export const asiaNameBases: NameBase[] = [
     max: 20,
     d: "lnrt",
     m: 0.1,
-    b: "Hunza,Yasin,Gilgit,Baltit,Altit,Ganish,Hari Parbat,Gupis,Ghizer,Karakoram,Shimshal,Passu,Gulkin,Chilas,Astore,Skardu,Nagar,Srinagar,Ishkoman,Ataabad,Karimabad,Aliabad,Gulmit,Nasirabad,Duikar,Darkut,Gakuch,Punial,Darkot,Hushe,Khaplu,Shigar,Minapin,Hisper,Hoper,Danyore,Jutial,Naltar,Darel,Tangir,Rondu,Haramosh,Barpu,Sikandarabad,Nagarkot",
-    status: "WAITING"
+    b: "Murtazaabad,Hassanabad,Aliabad,Dorkhan,Shiras,Garelth,Hyderabad,Ganish,Karimabad,Mominabad,Altit,Ahmedabad,Attabad,Khizirabad,Mayoon,Hussainabad,Khana Abad,Nasirabad,Nilt,Minapin,Hoper,Hispar,Sikandarabad,Nagar,Gupis,Yasin,Ishkoman,Gilgit",
+    status: "COMPLETE"
   },
   {
     name: "Kudmali",

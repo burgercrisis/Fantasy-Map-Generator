@@ -18,8 +18,8 @@ export const southAmericaNameBases: NameBase[] = [
     max: 19,
     d: "",
     m: 0,
-    b: "Boa Vista,Manaus,Amazonas,Roraima,Parima,Auaris,Maturacá,Demini,Xamaté,Kasiwa,Wapixana,Macuxi,Ingaricó,Taurepang,Pemon,Makiritare,Ye'kuana,Sanumá,Yanomamö,Namam,Yanomam,Shirianan,Waiká,Yanomami,Sanöma",
-    status: "WAITING"
+    b: "Boa Vista,Amazonas,Roraima,Parima,Auaris,Maturacá,Demini,Alto Alegre,Caracaraí,Barcelos,Catrimani,Uraricaá,Apiaú,Aracá,Marauí,Cauaburis,Padauiri,Negro,Branco,Maicuru,Uraricoera,Neblina,Ajarani,Siapa,São Luiz,São João da Baliza",
+    status: "COMPLETE"
   },
   {
     name: "Cavineña",
@@ -58,8 +58,8 @@ export const southAmericaNameBases: NameBase[] = [
     max: 24,
     d: "",
     m: 0,
-    b: "Boa Vista,Manaus,Amazonas,Roraima,Parima,Auaris,Maturacá,Demini,Xamaté,Kasiwa,Wapixana,Macuxi,Ingaricó,Taurepang,Pemon,Makiritare,Ye'kuana,Sanumá,Yanomamö,Namam,Yanomam,Shirianan,Waiká,Yanomami,Sanöma",
-    status: "WAITING"
+    b: "Boa Vista,Amazonas,Roraima,Parima,Auaris,Maturacá,Demini,Alto Alegre,Caracaraí,Barcelos,Catrimani,Uraricaá,Apiaú,Aracá,Marauí,Cauaburis,Padauiri,Negro,Branco,Maicuru,Uraricoera,Neblina,Ajarani,Siapa,São Luiz,São João da Baliza",
+    status: "COMPLETE"
   },
   {
     name: "Terêna",
@@ -258,8 +258,8 @@ export const southAmericaNameBases: NameBase[] = [
     max: 12,
     d: "lnrt",
     m: 0,
-    b: "Leticia,Iquitos,Bogota",
-    status: "WAITING"
+    b: "Leticia,Iquitos,Pebas,La Chorrera,Ampiyacu,Putumayo,Cahuinari,Carapaná,Loreto,Maynas,Amazonas,Yaguas,Florida,Huapapa,Remanso,El Encanto,Marandúa,Puerto Arica,Puerto Limón,Betania,Corbata,Curinga,El Álamo,Igaraparaná,Tarapacá",
+    status: "COMPLETE"
   },
   {
     name: "Resígaro",
@@ -328,8 +328,8 @@ export const southAmericaNameBases: NameBase[] = [
     max: 12,
     d: "lnrt",
     m: 0,
-    b: "Paramaribo,Albina,Nieuw Nickerie",
-    status: "WAITING"
+    b: "Sandlanding,Wanapan,Lucie,Amotopo,Kasuela,Kamani,Kwamala,Sipaliwini,Alalapadu,Sakuru,Pelelu Tepu,Palumeu,Kampu,Cachoeirinha,Matawaré,Iyaherai,Manau,Coeroeni,Tawainen,Kuxaré,Yaawa,Tumucumaque,Tapanahoni,Paru,Marapi,Corantijn",
+    status: "COMPLETE"
   },
   {
     name: "Xavante",
@@ -478,8 +478,8 @@ export const southAmericaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Bluefields,Corn Island,Rama",
-    status: "WAITING"
+    b: "Bluefields,Rama Cay,Wiring Cay,Samuut Kaat,Bangkukuk,Indian,Graytown,Kukra,Dokuno,Torsuani,Punta Gorda,Maíz,Indio,San Juan,Escondido,Cane Creek,Long Beach,Hallouver,Diamantico,Santa León,Kukra Hill,Corn,Duck Creek,Patchi,Cerro Silva",
+    status: "COMPLETE"
   },
   {
     name: "Chimila",
@@ -488,8 +488,8 @@ export const southAmericaNameBases: NameBase[] = [
     max: 12,
     d: "lnrt",
     m: 0,
-    b: "Santa Marta,Riohacha,Valledupar",
-    status: "WAITING"
+    b: "Santa Marta,Riohacha,Valledupar,Aguachica,Astrea,Becerril,Bosconia,Chimichagua,Chiriguaná,Curumaní,Gamarra,González,Manaure,Pailitas,Pelaya,Tamalameque,Algarrobo,Aracataca,Ariguaní,Chivolo,Ciénaga,Concordia,Fundación,Guamal,Pedraza,Pivijay,Plato,Remolino,Salamina,Sitionuevo,Tenerife,Zapayán",
+    status: "COMPLETE"
   },
   {
     name: "Piaroa",
@@ -628,8 +628,8 @@ export const southAmericaNameBases: NameBase[] = [
     max: 12,
     d: "lnrt",
     m: 0,
-    b: "Panama City,Colon,David",
-    status: "WAITING"
+    b: "Panama,Majé,Platanares,Canaán,Sinaí,Belén,Capetí,Vista Alegre,Aruza,Puerto Lara,Pueblo Nuevo,Chuletí,Anayansi,Boca de Mono,Cémaco,Caña Blanca,Bidoquera,Sambú,Jaqué,Balsas,Membrillo,Tupiza,Tuira,Jingurundo,Sábalo,Darién,Chocó",
+    status: "COMPLETE"
   },
   {
     name: "Ona",
@@ -648,8 +648,8 @@ export const southAmericaNameBases: NameBase[] = [
     max: 12,
     d: "lnrt",
     m: 0,
-    b: "Ushuaia,Punta Arenas,Puerto Williams",
-    status: "WAITING"
+    b: "Ushuaia,Punta Arenas,Hoste,Navarino,Picton,Wollaston,Brecknock,Murray,Beagle,Gable,Nueva,Lennox,Bertrand,Mascart,Hardy,Ukika,Mejillones,Wulaia,Douglas,Tekenika,Puerto Toro,Sloggett,Orange,Nassau,Bayly,Hermite,Róbalo,Yendegaia,Buen Suceso",
+    status: "COMPLETE"
   },
   {
     name: "Qawasqar",
@@ -1088,8 +1088,8 @@ export const southAmericaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Paramaribo,Albina,Nieuw Nickerie",
-    status: "WAITING"
+    b: "Akani Pata,Aloepi,Apetina,Benzdorp,Cottica,Diitabiki,Godo Holo,Kawemhakan,Kumakahpan,Lensidede,Manlobi,Moitaki,Paloemeu,Pelelu Tepu,Poeketi,Tutu Kampu,Alalapadu,Amatopo,Kuruni,Lucie,Wanapan,Sandlanding,Coeroeni,Sipaliwini,Apoera,Washabo",
+    status: "COMPLETE"
   },
   {
     name: "Pidgin Ngarluma",
@@ -1478,8 +1478,8 @@ export const southAmericaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "PuertoEdén,PuntaArenas,PuertoNatales",
-    status: "WAITING"
+    b: "PuertoEdén,PuntaArenas,Porvenir,Wellington,Messier,Trinidad,Fallos,Sarmiento,Baker,Ladrillero,Picton,Europa,Peel,Castillo,Falcon,Pitt,Calvo,Amalia,Miramar,Adalberto,Machado,Andrés,Fuentes,Grappler,Exmouth,Riquelme,Ofhidro,Stewart,Bernardo,Penguin,Covadonga,Asia,Prat,Owen,Aldea,Topar,Kalau,Campana,Angamos,Chatham,Mornington",
+    status: "COMPLETE"
   },
   {
     name: "Southern-Quechua",
