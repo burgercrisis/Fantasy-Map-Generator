@@ -8,7 +8,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Wewak,Vanimo,Aitape,Lormedu,Kini,Nuku,Drewin,Mapun,Kwesten,Maimbo",
+    b: "Ari,Serea",
     status: "WAITING"
   },
   {
@@ -308,8 +308,8 @@ export const oceaniaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Wantoat,Winima,Pema,MUSA,Kandom,Wasu,Kabwum",
-    status: "WAITING"
+    b: "Kaintiba,Waiganda,Gumi,Iki'awa,Kieto,Tekadu,Wapa,Kwamdawati,Kwampiang,Kwadungwi,Menyamya,Aseki,Anandea,Wambapaia,Yeninau,Agaganda,Andarora,Hawate,Kaumanga,Menyi,Naute,Plenkawe,Sepanda,Totomia,Wandini,Yauwipu,Yokua",
+    status: "COMPLETE"
   },
   {
     name: "Menya",
@@ -498,8 +498,8 @@ export const oceaniaNameBases: NameBase[] = [
     max: 25,
     d: "",
     m: 0,
-    b: "Lakateng,Lantoka,Larna,Likara,Lipa,Makamang,Maukuru,PadangPanjang,Pisomu,Pumang,Salawaika,Takala,Watatuku,Watena,Welolo,Welona,Damalupa,Kaipera,Katpisi,Kungwera,Kolana,Kulamang,Kunatena,Alor Besar,Takpala,Alor,Pantar,Ternate,Adonara,Lembata,Lamaholot,Kabola,Klavang,Kalong,Wailolong,Lewoleba,Atadei,Kalabahi,Moru,Alor Timur,Alor Barat,Alor Selatan,Pantar Barat,Pantar Timur,Ternate Barat",
-    status: "WAITING"
+    b: "Lantoka,Maukuru,Takala,Kaipera,Kolana,Kalabahi,Alor,Alor Timur,Padang Panjang,Tanglapui,Peisaka,Waika,Kiralela,Pureman,Irakena,Dukila,Managomo,Paitoko,Kewala,Samuda,Moduda,Kobra,Naumang,Maritaing,Elok,Belemana",
+    status: "COMPLETE"
   },
   {
     name: "Kyaka",
@@ -1248,8 +1248,8 @@ export const oceaniaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Bulagesible,Gilmai,Maima,Temisnowai,Galaku,Klai,Masul,Yalemesi,Yalkomno,Kapma,Woma,Kautabandi,Tabare,Sina Sina,Yonggomugl,Kamtai,Chimbu,Simbu,Sinasina",
-    status: "WAITING"
+    b: "Tabare,Sina Sina,Yonggomugl,Kamtai,Chimbu,Simbu,Sinasina,Sinesine,Suai,Kundiawa,Chuave,Gumine,Kerowagi,Elimbari,Siane,Karimui,Waiye,Niglkande,Kilau,Nomane,Gena-Waugla,Bomai Kumai,Tabare Rural,Mitnande,Salt Rural",
+    status: "COMPLETE"
   },
   {
     name: "Suena",

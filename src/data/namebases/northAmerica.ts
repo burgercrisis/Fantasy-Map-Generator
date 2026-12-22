@@ -328,8 +328,8 @@ export const northAmericaNameBases: NameBase[] = [
     max: 16,
     d: "lnrt",
     m: 0,
-    b: "Syracuse,Onondaga,Nedrow,Jamesville,Manlius,Fayetteville",
-    status: "WAITING"
+    b: "Baldwinsville,Brewerton,Camillus,Cicero,East Syracuse,Elbridge,Fairmount,Fayetteville,Galeville,Jordan,Kirkville,Lakeland,Liverpool,Lyncourt,Manlius,Marcellus,Mattydale,Nedrow,North Syracuse,Onondaga,Seneca Knolls,Skaneateles,Solvay,Syracuse,Westvale",
+    status: "COMPLETE"
   },
   {
     name: "Seneca",
