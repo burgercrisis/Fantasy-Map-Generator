@@ -2138,8 +2138,8 @@ export const europeNameBases: NameBase[] = [
     max: 21,
     d: "lnrt",
     m: 0,
-    b: "Tende,La Brigue,Breil-sur-Roya,Saorge,Fontan,Ventimiglia,Olivetta San Michele,Airole,Moulinet,Piène-Haute,Libre,Morignole,Castérino,Roya",
-    status: "WAITING"
+    b: "Tende,La Brigue,Breil-sur-Roya,Saorge,Fontan,Ventimiglia,Olivetta San Michele,Airole,Moulinet,Piène-Haute,Libre,Morignole,Roya,Briga Alta,Viozene,Triora,Realdo,Verdeggia,Upega,Carnino,Piaggia,Sospel,Sanremo,Pigna,Rocchetta Nervina,Castelvittorio,Isolabona,Menton",
+    status: "COMPLETE"
   },
   {
     name: "Sabino",
@@ -2548,8 +2548,8 @@ export const europeNameBases: NameBase[] = [
     max: 14,
     d: "lnrt",
     m: 0,
-    b: "Kazym,Nizyam,Atlym,Beryozovo,Igrim,Nyaksimvol,Saranpaul,Konda,Vanzhil,Lyamin,Belsky,Surgut,Nizhnevartovsk,Megion,Kogalym,Langepas,Raduzhny,Pokachi,Izluchinsk",
-    status: "WAITING"
+    b: "Kazym,Nizyam,Atlym,Beryozovo,Igrim,Nyaksimvol,Saranpaul,Konda,Lyamin,Surgut,Megion,Kogalym,Langepas,Raduzhny,Pokachi,Izluchinsk,Beloyarsky,Nefteyugansk,Nyagan,Pyt-Yakh,Urai,Yugorsk,Vanzevat,Polnovat,Priobye",
+    status: "COMPLETE"
   },
   {
     name: "Nizyam",
@@ -3358,8 +3358,8 @@ export const europeNameBases: NameBase[] = [
     max: 13,
     d: "lnrt",
     m: 0,
-    b: "Kingisepp,Luga,Gatchina,Tosno,Lomonosov,Kronstadt,Sosnovy Bor,Sertolovo,Volkhov,Kirishi,Chudovo,Novaya Ladoga,Shapki,Ivangorod,Slantsy,Vyborg,Volosovo,Soltsy",
-    status: "WAITING"
+    b: "Kingisepp,Luga,Gatchina,Tosno,Lomonosov,Kronstadt,Sosnovy Bor,Sertolovo,Volkhov,Kirishi,Novaya Ladoga,Ivangorod,Slantsy,Volosovo,Ust-Luga,Koporye,Krakolye,Luzhitsy,Peski,Kotly,Vistino,Opolye,Kerstovo,Alexeyevka,Babino",
+    status: "COMPLETE"
   },
   {
     name: "Enets",
@@ -3818,8 +3818,8 @@ export const europeNameBases: NameBase[] = [
     max: 17,
     d: "lnrt",
     m: 0,
-    b: "Saransk,Ruzaevka,Ardatov",
-    status: "WAITING"
+    b: "Saransk,Ruzaevka,Ardatov,Kovylkino,Temnikov,Krasnoslobodsk,Chamzinka,Romodanovo,Insar,Torbeyevo,Komsomolsky,Lukhovka,Yalga,Yavas,Kadoshkino,Potma,Turgenevo,Atyashevo,Nikolayevka,Zubova Polyana,Elniki,Tengushevo,Kemlya,Aturievo,Lyambir",
+    status: "COMPLETE"
   },
   {
     name: "Western Moksha",
@@ -3828,8 +3828,8 @@ export const europeNameBases: NameBase[] = [
     max: 17,
     d: "lnrt",
     m: 0,
-    b: "Saransk,Ruzaevka,Ardatov",
-    status: "WAITING"
+    b: "Saransk,Ruzaevka,Kovylkino,Komsomolsky,Zubova Polyana,Romodanovo,Krasnoslobodsk,Chamzinka,Torbeyevo,Lyambir,Ardatov,Lukhovka,Yalga,Insar,Yavas,Bolshie Berezniki,Atyashevo,Elniki,Temnikov,Staroe Shaygino,Nikolayevka,Kemlya,Turgenevo,Aturievo,Tengushevo",
+    status: "COMPLETE"
   },
   {
     name: "Syktyvkar",
@@ -4138,8 +4138,8 @@ export const europeNameBases: NameBase[] = [
     max: 16,
     d: "lnrt",
     m: 0,
-    b: "Yoshkar-Ola,Cheboksary,Kazan",
-    status: "WAITING"
+    b: "Yoshkar-Ola,Volzhsk,Kilemary,Kozmodemyansk,Krasnogorsky,Krasnooktyabrsky,Kuzhener,Mari-Turek,Medvedevo,Morki,Novy Torjal,Orshanka,Paranga,Privolzhsky,Sernur,Sovetsky,Suslonger,Zvenigovo,Semenovka,Ruem,Surok,Kokshaysk,Kugusheny,Shulka,Yurino",
+    status: "COMPLETE"
   },
   {
     name: "Ob-Ugric",
@@ -5528,8 +5528,8 @@ export const europeNameBases: NameBase[] = [
     max: 24,
     d: "lnrt",
     m: 0,
-    b: "Petropavlovsk-Kamchatsky,Yelizovo,Vilyuchinsk,Esso,Milkovo,Klyuchi,UstBolsheretsk,Bolsheretsk,Nikolskoye,Sobolev,Tigil,Palana,Kovran,UstKhayryuzovo,Khayryuzovo,Sopochnoye,Moroshechnoye,Utkholok,Sedanka,Anavgay,Atlasovo,Paratunka,Termalny,Zaporozhye,Mutnovsky,YuzhnoKamchatsky,Apacha,Kamenskoye",
-    status: "WAITING"
+    b: "Petropavlovsk-Kamchatsky,Yelizovo,Vilyuchinsk,Esso,Milkovo,Klyuchi,UstBolsheretsk,Bolsheretsk,Nikolskoye,Sobolev,Tigil,Palana,Kovran,UstKhayryuzovo,Khayryuzovo,Sopochnoye,Moroshechnoye,Utkholok,Sedanka,Anavgay,Atlasovo,Paratunka,Termalny,Zaporozhye,Mutnovsky,Apacha,Kamenskoye",
+    status: "COMPLETE"
   },
   {
     name: "Western Itelmen",
@@ -5668,8 +5668,8 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "St. Thomas,St. John,St. Croix,Tutu,Cruz,Coral,Red Hook,Northside,Southside,West End,East End,Anna's Hope,Sion Farm,Grove Place",
-    status: "WAITING"
+    b: "Tutu,Red Hook,Northside,Southside,West End,East End,Anna's Hope,Sion Farm,Grove Place,Contant,Dorothea,Fortuna,Frydendal,Donoe,Golden Rock,Enighed,Carolina,Concordia,Bethany,Bellevue,Emmaus,Bordeaux,Hermitage,Barren Spot,Zootenval",
+    status: "COMPLETE"
   },
   {
     name: "Russenorsk",
@@ -6538,7 +6538,7 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Monaco,Monte Carlo,Condamine,Larvotto,Fontvieille,Moneghetti,Moulins,La Source,Spélugues,Malbousquet,La Rousse,Saint Roman,La Colle,Le Portier,Mareterra,Le Ténao,La Gare,Le Rocher",
+    b: "Monaco,Monte Carlo,Condamine,Larvotto,Fontvieille,Moneghetti,Moulins,La Source,Spélugues,Malbousquet,La Rousse,La Colle,Le Portier,Mareterra,Le Ténao,La Gare,Le Rocher,Menton,Roquebrune",
     status: "WAITING"
   },
   {
@@ -6778,7 +6778,7 @@ export const europeNameBases: NameBase[] = [
     max: 13,
     d: "",
     m: 0,
-    b: "St. Moritz,Silvaplana,Sils,Pontresina,Celerina,Zuoz,La Punt,Madulain,Bever,Samedan,Ftan,Champfèr,Guarda,S-chanf,Cinuos-chel,Vulpera",
+    b: "Silvaplana,Sils,Pontresina,Celerina,Zuoz,La Punt,Madulain,Bever,Samedan,S-chanf,Cinuos-chel,Bernina,Bernina Pass",
     status: "WAITING"
   },
   {
@@ -6838,8 +6838,8 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "nic-GH",
     m: 0,
-    b: "Okapa,Kainantu,Lufa,Henganofi,Goroka",
-    status: "WAITING"
+    b: "Okapa,Kainantu,Lufa,Henganofi,Goroka,Tairora,Oiyana,Onamuga,Ontenu,Irafo,Aiyura,Asaro,Lamari,Benna,Yelia,Oyana,Akuna,Tompena,Arau-Varosia,Arokaara,Saiqora,Arokara,Sai'ora,Usurufa,Kami",
+    status: "COMPLETE"
   },
   {
     name: "Mozarabic",

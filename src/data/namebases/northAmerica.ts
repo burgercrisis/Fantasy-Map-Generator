@@ -918,7 +918,7 @@ export const northAmericaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Aniak,Grayling,Holy Cross,Kalskag,Mission,Chuathbaluk,Shageluk,Innoko,Yukon,Kuskokwim,McGrath,Takotna,Medfra,Nikolai,Telida,Stony,Anvik,Dishkaket,Ophir",
+    b: "Aniak,Grayling,Holy Cross,Kalskag,Chuathbaluk,Shageluk,Innoko,Yukon,Kuskokwim,McGrath,Takotna,Medfra,Nikolai,Telida,Stony,Anvik,Dishkaket,Ophir",
     status: "WAITING"
   },
   {
@@ -1838,8 +1838,8 @@ export const northAmericaNameBases: NameBase[] = [
     max: 13,
     d: "lnrt",
     m: 0,
-    b: "Needles,Bullhead,Havasu,Parker,Mojave",
-    status: "WAITING"
+    b: "Needles,Bullhead,Havasu,Parker,Topock,Davis,Oatman,Kingman,Valentine,Truxton,Peach,Wikieup,Chloride,Blythe,Ehrenberg,Calzona,Yucca,Hackberry,Antares,Metcalf,McConnico,Mesquite,Riviera,Bagdad,Yampai",
+    status: "COMPLETE"
   },
   {
     name: "Dene",

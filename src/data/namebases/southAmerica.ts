@@ -1098,8 +1098,8 @@ export const southAmericaNameBases: NameBase[] = [
     max: 11,
     d: "lnrt",
     m: 0,
-    b: "Pilbara,Karratha,Roebourne,Newman,Marble Bar,Nullagine,Wickham,Dampier,Hedland,Nickol,Cossack,Maitland,Sherlock,Depuch,Balla Balla,Walcott,Harding",
-    status: "WAITING"
+    b: "Pilbara,Karratha,Roebourne,Wickham,Dampier,Hedland,Nickol,Cossack,Maitland,Sherlock,Depuch,Balla Balla,Harding,Millstream,Chichester,Peawah,Burrup,Murujuga,Cheeditha,Weymul,Hearson,Withnell,West Lewis,Gidley,East Lewis,Delambre",
+    status: "COMPLETE"
   },
   {
     name: "Andoque",
