@@ -8,7 +8,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 12,
     d: "",
     m: 0,
-    b: "Ari,Serea",
+    b: "Ari,Serea,Aramia,Fly,Gogodala",
     status: "WAITING"
   },
   {
@@ -1828,7 +1828,7 @@ export const oceaniaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Ali Curung,Elliott",
+    b: "Ali Curung,Elliott,Karlu Karlu,Kunjarra,Warrabri,Frewena,Wuppa,Tingkarli,Kargaru,MarlaMarla,Alroy Downs,Bonney Well,Banka Banka",
     status: "WAITING"
   },
   {

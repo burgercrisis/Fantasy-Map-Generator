@@ -148,8 +148,8 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "nic-GH",
     m: 0,
-    b: "Lashio,Hsipaw,Kyaukme",
-    status: "WAITING"
+    b: "Lashio,Hsipaw,Kyaukme,Namhsan,Mantong,Muse,Kutkai,Hsenwi,Tangyan,Kunlong,Nawnghkio,Namtu,Mongmit,Kengtung,Tachileik,Taunggyi,Kalaw,Loilem,Hopong,Nansang,Yatsauk,Momeik,Mogok,Mongton,Matman",
+    status: "COMPLETE"
   },
   {
     name: "Bustocco-Legnanese",
@@ -3308,8 +3308,8 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "nic-GH",
     m: 0,
-    b: "Goroka,Asaro,UpperAsaro",
-    status: "WAITING"
+    b: "Goroka,Asaro,UpperAsaro,Daulo,Henganofi,Kainantu,Lufa,Okapa,Kafentina,Dunantina,Fayantina,Watabung,Gahuku,Mimanalo,Agarabi,Yagaria,Unavi,Lamari,Yelia,Unggai,Benna,Kamano,Tairora,LowerAsaro,Michael",
+    status: "COMPLETE"
   },
   {
     name: "Eastern Estonian",
@@ -4998,8 +4998,8 @@ export const europeNameBases: NameBase[] = [
     max: 16,
     d: "lnrt",
     m: 0,
-    b: "Syktyvkar,Ukhta,Vorkuta",
-    status: "WAITING"
+    b: "Kudymkar,Gainy,Onyl,Keros,Kebraty,Imasy,Sejva,Churtan,Shordyn,Voyvyl,Gortlyud,Dederuy,Karchoy,Odan,Peklayb,Puksib,Solym,Buzhdyim,Pelim,Serva,Shorsha,Kochevo,Yusva,Yurla,Kasimovka,Egva,Osib",
+    status: "COMPLETE"
   },
   {
     name: "North Vagilsk",
@@ -5048,8 +5048,8 @@ export const europeNameBases: NameBase[] = [
     max: 16,
     d: "lnrt",
     m: 0,
-    b: "Malye Oni,Bolshie Oni,Maksimovka",
-    status: "WAITING"
+    b: "Malye Oni,Bolshie Oni,Kudymkar,Gainy,Yusva,Onyl,Keros,Kebraty,Imasy,Sejva,Churtan,Shordyn,Voyvyl,Gortlyud,Dederuy,Karchoy,Odan,Peklayb,Puksib,Solym,Buzhdyim,Pelim,Serva,Shorsha,Kochevo",
+    status: "COMPLETE"
   },
   {
     name: "Orodezhi",
@@ -5158,8 +5158,8 @@ export const europeNameBases: NameBase[] = [
     max: 12,
     d: "lnrt",
     m: 0,
-    b: "Kiruna,Lulea,Gällivare",
-    status: "WAITING"
+    b: "Gällivare,Jokkmokk,Porjus,Murjek,Stenträsk,Kvikkjokk,Sirges,Slakka,Serri,Udja,Tuorpon,Baste,Sörkaitum,Kaitum,Tjåmatis,Maitum,Karats,Tysfjord,Hamarøy,Sørfold,Steigen,Fauske,Bodø,Alkavare,Girjis",
+    status: "COMPLETE"
   },
   {
     name: "Southeastern Tavastian",
@@ -5908,8 +5908,8 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Syktyvkar,Ukhta,Vorkuta",
-    status: "WAITING"
+    b: "Syktyvkar,Ukhta,Vorkuta,Inta,Pechora,Usinsk,Sosnogorsk,Vuktyl,Mikun,Aikino,Udora,Sysola,Yemva,Izhma,Ilych,Kozhva,Shchugor,Pomozdino,Obyachevo,Ust-Kulom,Ust-Tsilem,Kortkerosky,Izhemsky,Pechorsky,Ust-Vymsky,Koslan,Zheshart",
+    status: "COMPLETE"
   },
   {
     name: "Komi-Zyryan",
@@ -5918,8 +5918,8 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Syktyvkar,Ukhta,Vorkuta",
-    status: "WAITING"
+    b: "Syktyvkar,Ukhta,Vorkuta,Inta,Pechora,Usinsk,Sosnogorsk,Vuktyl,Mikun,Aikino,Udora,Sysola,Yemva,Izhma,Ilych,Kozhva,Shchugor,Pomozdino,Obyachevo,Ust-Kulom,Ust-Tsilem,Kortkerosky,Izhemsky,Pechorsky,Ust-Vymsky,Koslan,Zheshart",
+    status: "COMPLETE"
   },
   {
     name: "Kozymodemyan",
@@ -5958,8 +5958,8 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Syktyvkar,Ukhta,Vorkuta",
-    status: "WAITING"
+    b: "Syktyvkar,Ukhta,Vorkuta,Inta,Pechora,Usinsk,Sosnogorsk,Vuktyl,Mikun,Aikino,Udora,Sysola,Yemva,Izhma,Ilych,Kozhva,Shchugor,Pomozdino,Obyachevo,Ust-Kulom,Ust-Tsilem,Kortkerosky,Izhemsky,Pechorsky,Ust-Vymsky,Koslan,Zheshart",
+    status: "COMPLETE"
   },
   {
     name: "Ludza",
@@ -6278,8 +6278,8 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Syktyvkar,Ukhta,Vorkuta",
-    status: "WAITING"
+    b: "Syktyvkar,Ukhta,Vorkuta,Inta,Pechora,Usinsk,Sosnogorsk,Vuktyl,Mikun,Aikino,Udora,Sysola,Yemva,Izhma,Ilych,Kozhva,Shchugor,Pomozdino,Obyachevo,Ust-Kulom,Ust-Tsilem,Kortkerosky,Izhemsky,Pechorsky,Ust-Vymsky,Koslan,Zheshart",
+    status: "COMPLETE"
   },
   {
     name: "Uralic-Yukaghir",
@@ -6298,8 +6298,8 @@ export const europeNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Syktyvkar,Ukhta,Vorkuta",
-    status: "WAITING"
+    b: "Syktyvkar,Ukhta,Vorkuta,Inta,Pechora,Usinsk,Sosnogorsk,Vuktyl,Mikun,Aikino,Udora,Sysola,Yemva,Izhma,Ilych,Kozhva,Shchugor,Pomozdino,Obyachevo,Ust-Kulom,Ust-Tsilem,Kortkerosky,Izhemsky,Pechorsky,Ust-Vymsky,Koslan,Zheshart",
+    status: "COMPLETE"
   },
   {
     name: "Western Uusimaa",
