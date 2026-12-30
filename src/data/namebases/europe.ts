@@ -2538,8 +2538,8 @@ export const europeNameBases: NameBase[] = [
     max: 13,
     d: "lnrt",
     m: 0,
-    b: "Surgut,Nefteyugansk,Megion,Langepas,Pyt-Yakh,Kogalym,Raduzhny,Uray,Nyagan,Yugorsk,Pokachi,Beloyarsky,Oktyabrskoye,Priobye",
-    status: "WAITING"
+    b: "Surgut,Nefteyugansk,Megion,Langepas,Pyt-Yakh,Kogalym,Raduzhny,Uray,Nyagan,Yugorsk,Pokachi,Beloyarsky,Oktyabrskoye,Priobye,Lyantor,Sovetsky,Izluchinsk,Beryozovo,Igrim,Solnechniy,Poykovskiy,Barsovo,Salym,Agirish,Fedorovskiy",
+    status: "COMPLETE"
   },
   {
     name: "Atlym-Nizyam Khanty",
@@ -6778,8 +6778,8 @@ export const europeNameBases: NameBase[] = [
     max: 13,
     d: "",
     m: 0,
-    b: "Silvaplana,Sils,Pontresina,Celerina,Zuoz,La Punt,Madulain,Bever,Samedan,S-chanf,Cinuos-chel,Bernina,Bernina Pass",
-    status: "WAITING"
+    b: "Silvaplana,Sils,Pontresina,Celerina,Zuoz,La Punt,Madulain,Bever,Samedan,S-chanf,Cinuos-chel,Bernina,Maloja,Surlej,Spinas,Susauna,Roseg,Morteratsch,Diavolezza,Corviglia,Suvretta,Lagalb,Corvatsch,Furtschellas,Julier",
+    status: "COMPLETE"
   },
   {
     name: "Latin",

@@ -1768,8 +1768,8 @@ export const asiaNameBases: NameBase[] = [
     max: 18,
     d: "",
     m: 0,
-    b: "Swat,Dir,Shangla,Alai",
-    status: "WAITING"
+    b: "Swat,Dir,Shangla,Alai,Madyan,Bishigram,Chail,Puran,Chakesar,Tirat,Mingora,Saidu Sharif,Kalam,Bahrain,Matta,Kabal,Barikot,Odigram,Timergara,Chakdara,Munda,Wari,Kanju,Kuza Bandai,Aligrama,Charbagh,Khwazakhela,Utror,Gabral",
+    status: "COMPLETE"
   },
   {
     name: "Tuvan",
@@ -3458,8 +3458,8 @@ export const asiaNameBases: NameBase[] = [
     max: 18,
     d: "",
     m: 0,
-    b: "Kalam,Usho,Utror,Biar,Thal,Lamuti,Matiltan,Barikot,Rajkot,Kalkot,Birikot",
-    status: "WAITING"
+    b: "Kalam,Usho,Utror,Biar,Thal,Lamuti,Matiltan,Barikot,Rajkot,Kalkot,Birikot,Gabral,Ariani,Kumrat,Sheringal,Dojanga,Jandrai,Till,Maindan,Shungah,Slasan,Dilatror,Mahodand,Panjkora,Badgoi,Katora",
+    status: "COMPLETE"
   },
   {
     name: "Gyeonggi-Seoul",
@@ -3868,8 +3868,8 @@ export const asiaNameBases: NameBase[] = [
     max: 19,
     d: "",
     m: 0,
-    b: "Sindh,Umerkot,Nara Dhoro,Tharparkar,Mirpur Khas,Sanghar,Tando Allahyar,Tando Muhammad Khan,Badin,Nawabshah,Dadu,Jamshoro",
-    status: "WAITING"
+    b: "Sindh,Umerkot,Nara Dhoro,Tharparkar,Mirpur Khas,Sanghar,Tando Allahyar,Tando Muhammad Khan,Badin,Nawabshah,Dadu,Jamshoro,Mithi,Chachro,Diplo,Islamkot,Nagarparkar,Chelhar,Kaloi,Dahli,Kunri,Samaro,Pithoro,Chhor,Tando Adam,Shahdadpur,Khipro,Sinjhoro",
+    status: "COMPLETE"
   },
   {
     name: "Koch",
@@ -4178,8 +4178,8 @@ export const asiaNameBases: NameBase[] = [
     max: 24,
     d: "",
     m: 0,
-    b: "Nikolskoye,Preobrazhenskoye,Bering,Medny,Commander,Kamchatka",
-    status: "WAITING"
+    b: "Nikolskoye,Preobrazhenskoye,Bering,Medny,Commander,Kamchatka,Petropavlovsk-Kamchatsky,Yelizovo,Vilyuchinsk,Milkov,Klyuchi,Ust-Kamchatsk,Palana,Ossora,Tilichiki,Esso,Tigil,Sobolevo,Ust-Bolsheretsk,Sedanka,Peschanka,Glinka,Ust-Hayryuzovo,Krapivnaya,Koryaki,Nikolaevka",
+    status: "COMPLETE"
   },
   {
     name: "Lakkia-Kam-Sui",
@@ -4258,8 +4258,8 @@ export const asiaNameBases: NameBase[] = [
     max: 19,
     d: "",
     m: 0,
-    b: "Korlai,Upper Korlai,Chaul,Raigad",
-    status: "WAITING"
+    b: "Korlai,Upper Korlai,Chaul,Raigad,Alibag,Revdanda,Murud,Borli,Salav,Nidi,Cheher,Abitghar,Talavali,Surai,Kolmandala,Barashiv,Mandala,Kakalghar,Amali,Shirgaon,Walake,Wandeli,Bhoighar,Kashid,Mithekhar,Sarane",
+    status: "COMPLETE"
   },
   {
     name: "Koya",
@@ -4348,8 +4348,8 @@ export const asiaNameBases: NameBase[] = [
     max: 14,
     d: "",
     m: 0,
-    b: "Koraput,Rayagada,Gajapati,Kandhamal,Kalahandi,Phulbani,Ganjam,Araku,Sunkarametta,Gudari,Parja Kandha,Dongria Kondh,Kuvi Kandha,Odisha,Andhra Pradesh",
-    status: "WAITING"
+    b: "Koraput,Rayagada,Gajapati,Kandhamal,Kalahandi,Ganjam,Phulbani,Araku,Gudari,Odisha,Jeypore,Sunabeda,Bhawanipatna,Junagarh,Kesinga,Narla,Dharamgarh,Lanjigarh,Golamunda,Karlamunda,Jaipatna,Kalampur,Koksara,Paralakhemundi,Baliguda,Daringibadi,Chakapad,Kotpad",
+    status: "COMPLETE"
   },
   {
     name: "Bagvalal",
@@ -9628,8 +9628,8 @@ export const asiaNameBases: NameBase[] = [
     max: 11,
     d: "",
     m: 0,
-    b: "Dasu,Jalkot,Mahirin",
-    status: "WAITING"
+    b: "Dasu,Jalkot,Mahirin,Seo,Patan,Jijal,Kandia,Duber,Ajalgat,Pashot,Dader,Zharo,Bara,Shilu,Bak,Tial,Pashkare,Mashoane,Harban,Karang,Kareen,Palas,Komila,Dubair,Shatial",
+    status: "COMPLETE"
   },
   {
     name: "Kurmali",
@@ -10578,8 +10578,8 @@ export const asiaNameBases: NameBase[] = [
     max: 24,
     d: "lnrt",
     m: 0,
-    b: "Sedanka,Tigil,Napana,Amanino,Icha,Samzat",
-    status: "WAITING"
+    b: "Sedanka,Tigil,Napana,Amanino,Icha,Samzat,Kovran,Palana,Ust-Khairyuzovo,Khairyuzovo,Voyampolka,Utholok,Sopochnoye,Moroshechnoye,Osedlaya,Belogolovoe,Milkovo,Sobolevo,Dolinovka,Taiga,Zelyoniy,Bereznyaki,Petropavlovsk-Kamchatsky,Yelizovo,Vilyuchinsk,Ust-Kamchatsk,Klyuchi,Esso",
+    status: "COMPLETE"
   },
   {
     name: "Ari (Dardic)",
@@ -10638,7 +10638,7 @@ export const asiaNameBases: NameBase[] = [
     max: 20,
     d: "lnrt",
     m: 0.1,
-    b: "Alor,Kupang,Maumere",
-    status: "WAITING"
+    b: "Alor,Baranusa,Marisa,Pandai,Beangonong,Wailawar,Munaseli,Bana,Kayang,Kalondama,Ilu,Kalabahi,Alor Besar,Alor Kecil,Dulolong,Buaya,Kokar,Kangge,Puntaru,Air Panas,Kakamauta,Alimake,Lauki,Kapas,Ekajaya,Kolihabbang",
+    status: "COMPLETE"
   }
 ];

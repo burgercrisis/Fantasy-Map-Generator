@@ -3198,7 +3198,7 @@ export const africaNameBases: NameBase[] = [
     max: 19,
     d: "lnrt",
     m: 0,
-    b: "San Antonio de Palé,Mabana,Anganchi,Aual",
+    b: "San Antonio de Palé,Mabana,Anganchi,Aual,Toto,Annobon,Quioveo,Mazafin,Adams",
     status: "WAITING"
   },
   {
@@ -6198,8 +6198,8 @@ export const africaNameBases: NameBase[] = [
     max: 18,
     d: "",
     m: 0,
-    b: "Johannesburg,Pretoria,Soweto,Alexandra,Tembisa,Katlehong,Vosloorus,Thokoza,Daveyton,KwaThema,Tsakane,Ratanda,Mamelodi,Soshanguve,Atteridgeville,Mabopane,Ga-Rankuwa",
-    status: "WAITING"
+    b: "Johannesburg,Pretoria,Soweto,Alexandra,Tembisa,Katlehong,Vosloorus,Thokoza,Daveyton,KwaThema,Tsakane,Ratanda,Mamelodi,Soshanguve,Atteridgeville,Mabopane,Ga-Rankuwa,Kagiso,Diepsloot,Sebokeng,Evaton,Boipatong,Duduza,Nigel,Roodepoort,Brakpan,Springs",
+    status: "COMPLETE"
   },
   {
     name: "Tsuvan",
@@ -6568,7 +6568,7 @@ export const africaNameBases: NameBase[] = [
     max: 19,
     d: "lnrt",
     m: 0,
-    b: "Siwa,Aghurmi,Abu Shruf,El-Maraqi,Bahei el-Din,Om el-Serir,Qara,Jaghbub,Shali",
+    b: "Siwa,Aghurmi,Abu Shruf,El-Maraqi,Bahei el-Din,Qara,Shali,Zaitun,Massir,Umm Ubayda,Fatnas,Dakrour,El Gari,Markada,El Hagg Ali,Ain Zahra,Gahayba,Quruyshat,Balad al Rum,Cleopatra",
     status: "WAITING"
   },
   {

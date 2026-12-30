@@ -378,8 +378,8 @@ export const oceaniaNameBases: NameBase[] = [
     max: 25,
     d: "",
     m: 0,
-    b: "Sorong,Aimas,Makbon,Sayosa,Inanwatan,Teminabuan,Ayamaru,Kokas,Klamono,Salawati,Batanta,Waigeo",
-    status: "WAITING"
+    b: "Sorong,Aimas,Makbon,Sayosa,Inanwatan,Teminabuan,Ayamaru,Kokas,Klamono,Salawati,Batanta,Waigeo,Ayfat,Aitinyo,Aifat,Mare,Kebar,Sausapor,Iwur,Ayawasi,Tambrauw,Segun,Sawiat,Kokoda,Kais,Moswaren,Wayer,Seremuk,Matemani,Saifi,Fokour,Salkma",
+    status: "COMPLETE"
   },
   {
     name: "Philippine",
@@ -1698,8 +1698,8 @@ export const oceaniaNameBases: NameBase[] = [
     max: 20,
     d: "lnrt",
     m: 0,
-    b: "Wamena,Hubikiak,Kimbim,Temia,Wonenggulik,Pyramid,Muliama,Warne,Jiwika,Usilimo,Tulem,Wadangku,Pisugi,Bolakme,Wolo,Yalengga,Tagime,Molagalome,Tagineri,Bugi",
-    status: "WAITING"
+    b: "Wamena,Hubikiak,Kimbim,Temia,Pyramid,Muliama,Jiwika,Usilimo,Wadangku,Pisugi,Bolakme,Wolo,Yalengga,Tagime,Molagalome,Tagineri,Bugi,Kurima,Sogokmo,Wesaput,Anemoigi,Kilise,Syokosimo,Hitugi,Seima,Angguruk,Yogosem,Kurulu,Suroba,Aikima",
+    status: "COMPLETE"
   },
   {
     name: "Gaagudju",
@@ -1928,8 +1928,8 @@ export const oceaniaNameBases: NameBase[] = [
     max: 25,
     d: "lnrt",
     m: 0,
-    b: "Wamena,Jayapura,Timika",
-    status: "WAITING"
+    b: "Wamena,Jayapura,Timika,Angguruk,Ninia,Abenaho,Apahapsili,Landikma,Koropun,Holuwon,Yalimo,Yahukimo,Seng,Kurima,Sogokmo,Jiwika,Kilise,Wosilimo,Ovaxak,Jayawijaya,Dekai,Kosarek,Sinakma,Hituma,Sinapuk,Parema,Autakma,Wesaganya",
+    status: "COMPLETE"
   },
   {
     name: "Tiwi",

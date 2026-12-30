@@ -528,8 +528,8 @@ export const northAmericaNameBases: NameBase[] = [
     max: 23,
     d: "",
     m: 0,
-    b: "Chicomuselo,Mazapa de Madero,Chiapas,Huehuetenango,Guatemala,Frontera Comalapa,Yahuahuita",
-    status: "WAITING"
+    b: "Chicomuselo,Mazapa de Madero,Chiapas,Huehuetenango,Guatemala,Frontera Comalapa,Motozintla,El Porvenir,Huixtla,Jacaltenango,Santa Cruz Barillas,San Mateo Ixtatán,Chiantla,La Libertad,Aguacatán,Cacahoatán,Tapachula,Unión Juárez,San Pedro Necta,San Sebastián Coatán,Concepción Huista,San Juan Ixcoy,Colotenango,La Democracia,Malacatancito",
+    status: "COMPLETE"
   },
   {
     name: "Coxoh",
